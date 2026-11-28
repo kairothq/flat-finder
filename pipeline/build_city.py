@@ -21,10 +21,20 @@ import verified
 ROOT = pathlib.Path(__file__).parent
 OUT = ROOT / "out"
 WEB = ROOT.parent / "web" / "public" / "data"
-GENERIC = {"the", "of", "at", "in", "sector", "gurgaon", "gurugram", "residency", "residences", "homes",
+GENERIC = {"the", "of", "at", "in", "sector", "gurgaon", "gurugram", "hyderabad", "residency", "residences", "homes",
            "apartments", "apartment", "towers", "tower", "heights", "city", "phase", "park", "estate",
            "floors", "society", "cghs", "group", "housing", "and", "by", "new", "greens", "green", "plaza"}
+LOCATE_MARGIN = 0.15  # degrees around the city bbox
+PART_LIMIT = 20_000_000  # bytes of JSON per file; Cloudflare Pages refuses files over 25 MiB
 TOWER_H = 55.0  # visual default height (m) for generated apartment towers; shapes are not data
+SMALL_H = 16.0  # visual height (m) for a small standalone building (about five floors)
+
+
+def is_small(s):
+    """A standalone building rather than a society: few units, or nothing listed about its size at all."""
+    if s.get("towers") or s.get("acres"):
+        return bool(s.get("units")) and s["units"] < 50 and (s.get("towers") or 1) <= 1
+    return not s.get("units") or s["units"] < 50
 
 
 def tokens(name):
@@ -155,11 +165,11 @@ def match_verified(v, projects, taken=()):
     return best
 
 
-def events_for(s):
+def events_for(s, city_name="Gurgaon"):
     ev = []
     sid = s["id"]
     src = s.get("url")
-    ev.append({"sid": sid, "step": "Located on map", "finding": f"{s['locality'] or 'Gurgaon'} · {s['lat']:.4f}, {s['lng']:.4f}", "url": src})
+    ev.append({"sid": sid, "step": "Located on map", "finding": f"{s['locality'] or city_name} · {s['lat']:.4f}, {s['lng']:.4f}", "url": src})
     bits = [f"{int(s['towers'])} towers" if s.get("towers") else None, f"{int(s['units']):,} units" if s.get("units") else None,
             f"{s['acres']} acres" if s.get("acres") else None]
     if any(bits):
@@ -208,6 +218,14 @@ def shapes_for(s, area, bld_grid, sid_seed):
                 feats.append({"type": "Feature", "properties": {"sid": s["id"], "role": "bld", "h": h, "shape": "osm"}, "geometry": b["geometry"]})
             return feats, "osm"
         site, shape = ring, "osm-site"
+    elif is_small(s):
+        site, shape = geo.circle((s["lng"], s["lat"]), 25), "generated"
+        feats.append({"type": "Feature", "properties": {"sid": s["id"], "role": "site"}, "geometry": {"type": "Polygon", "coordinates": [site]}})
+        if s["kind"] != "plot":
+            for t in geo.generate_towers(site, 1, seed=sid_seed, w_m=16, d_m=14):
+                feats.append({"type": "Feature", "properties": {"sid": s["id"], "role": "bld", "h": SMALL_H if is_tall else 10.0, "shape": "generated"},
+                              "geometry": {"type": "Polygon", "coordinates": [t]}})
+        return feats, shape
     else:
         r = math.sqrt((s.get("acres") or 3) * 4047 / math.pi) if (s.get("acres") or 0) < 200 else 120
         site, shape = geo.circle((s["lng"], s["lat"]), max(40, min(r, 400))), "generated"
@@ -226,7 +244,9 @@ def main(city="gurgaon"):
     cfg = json.loads((ROOT.parent / "data" / "cities.json").read_text())[city]
     out = OUT / city
     raw = json.loads((out / "mb_projects.json").read_text())
-    located = [p for p in raw if p.get("lat") and p.get("lng") and 28.2 < p["lat"] < 28.7 and 76.7 < p["lng"] < 77.3]
+    south, west, north, east = cfg["bbox"]  # keep projects within ~15 km of the city box; the portal lists some far-off ones
+    located = [p for p in raw if p.get("lat") and p.get("lng")
+               and south - LOCATE_MARGIN < p["lat"] < north + LOCATE_MARGIN and west - LOCATE_MARGIN < p["lng"] < east + LOCATE_MARGIN]
     not_located = len(raw) - len(located)
     projects = dedupe(located)
     areas = json.loads((out / "osm_areas.geojson").read_text())["features"]
@@ -432,7 +452,7 @@ def main(city="gurgaon"):
         f, shape = shapes_for(s, area, bld_grid, i)
         s["shape"] = shape
         shapes.extend(f)
-        events.extend(events_for(s))
+        events.extend(events_for(s, cfg["name"]))
 
     WEB.mkdir(parents=True, exist_ok=True)
     doc = {"city": {"id": city, "name": cfg["name"], "center": cfg["center"], "zoom": cfg["zoom"]},
@@ -442,26 +462,126 @@ def main(city="gurgaon"):
                        "ai_read": sum(1 for s in societies if s.get("ai_read")),
                        "for_sale": sum(s["sale_count"] or 0 for s in societies), "for_rent": sum(s["rent_count"] or 0 for s in societies),
                        "verified": sum(s["verified"] for s in societies)},
-            "sources": ["Magicbricks project pages", "OpenStreetMap contributors", "HRERA Gurugram", "Builder brochures (verified rows)"],
+            "sources": ["Magicbricks project pages", "OpenStreetMap contributors"] + ([cfg["rera"]] if cfg.get("rera") else [])
+                       + (["Builder brochures (verified rows)"] if ver or brochures else []),
             "societies": societies, "events": events}
     details = {}
-    for s in societies:  # heavy per-society text, loaded only when a card opens
-        details[s["id"]] = {k: s.pop(k) for k in ("reviews", "description", "trend", "ratings", "images")}
-    (WEB / f"{city}.json").write_text(json.dumps(doc, separators=(",", ":")))
-    (WEB / f"{city}-details.json").write_text(json.dumps(details, separators=(",", ":")))
+    for s in societies:  # heavy per-society text and card-only links, loaded only when a card opens
+        details[s["id"]] = {k: s.pop(k) for k in CARD_ONLY}
+    by_soc = defaultdict(list)
+    for e in events:
+        by_soc[e["sid"]].append(e)
+    for sid, evs in by_soc.items():  # each society's research log opens with its card
+        details[sid]["events"] = evs
+    doc["events"] = ambient_events(events)
+    doc["events_in_details"] = True
     for s in societies:
-        s.update(details[s["id"]])
+        compact_units(s)
+    buckets = details_buckets(details)
+    if len(buckets) > 1:
+        doc["details_parts"] = len(buckets)
+    clear_parts(WEB / f"{city}-details.json")
+    for k, b in enumerate(buckets):
+        (WEB / (f"{city}-details-{k}.json" if len(buckets) > 1 else f"{city}-details.json")).write_text(dumps(b))
+    write_split(WEB / f"{city}.json", doc, ["societies", "events"])
+    for s in societies:
+        s.update({k: v for k, v in details[s["id"]].items() if k != "events"})
     write_csv(WEB / f"{city}-societies.csv", WEB / f"{city}-units.csv", societies)
     for f in shapes:
         f["geometry"]["coordinates"] = [[[round(x, 5), round(y, 5)] for x, y in r] for r in f["geometry"]["coordinates"]]
         if "h" in f["properties"]:
             f["properties"]["h"] = round(f["properties"]["h"])
-    (WEB / f"{city}-shapes.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": shapes}, separators=(",", ":")))
+    write_split(WEB / f"{city}-shapes.geojson", {"type": "FeatureCollection", "features": shapes}, ["features"])
     from collections import Counter
-    built = sorted(p.stem for p in WEB.glob("*.json") if p.stem != "cities")
+    built = sorted(p.stem for p in WEB.glob("*.json") if p.stem != "cities")  # parts like hyderabad-1 are not in the config
     all_cfg = json.loads((ROOT.parent / "data" / "cities.json").read_text())
     (WEB / "cities.json").write_text(json.dumps({c: {"name": all_cfg[c]["name"]} for c in built if c in all_cfg}))
     print(doc["counts"], Counter(s["shape"] for s in societies), Counter(s["kind"] for s in societies), "features", len(shapes))
+
+
+CARD_ONLY = ("reviews", "description", "trend", "ratings", "images", "plan_links", "brochure_url")
+AMBIENT_EVENTS = 600  # research log lines kept in the city file for the idle replay
+
+
+def ambient_events(events, n=AMBIENT_EVENTS):
+    """A spread of real events for the idle replay: verified ones first, then every k-th of the rest."""
+    def spread(xs, m):
+        m = min(m, len(xs))
+        return [xs[i * len(xs) // m] for i in range(m)]
+    ver = [e for e in events if e.get("verified")]
+    rest = [e for e in events if not e.get("verified")]
+    return spread(ver, n) + spread(rest, n - min(n, len(ver)))
+
+
+def compact_units(s):
+    """Portal units point at the project page the society already links: leave that out (readers fall back to s.url)."""
+    for u in s["unit_types"]:
+        if u.get("source") == s["url"]:
+            del u["source"]
+        if u.get("page") is None:
+            u.pop("page", None)
+
+
+def dumps(o):
+    return json.dumps(o, separators=(",", ":"))
+
+
+def _chunks(items, limit):
+    """Consecutive runs of items, each under limit bytes of JSON (one oversized item still gets its own run)."""
+    out, cur, size = [], [], 0
+    for it in items:
+        n = len(dumps(it)) + 1
+        if cur and size + n > limit:
+            out.append(cur)
+            cur, size = [], 0
+        cur.append(it)
+        size += n
+    out.append(cur)
+    return out
+
+
+def part_path(path, k):
+    return path if k == 0 else path.with_name(f"{path.stem}-{k}{path.suffix}")
+
+
+def clear_parts(path):
+    """Remove parts left by an earlier, bigger build (x-1.json, x-2.json ...; also x-details-0.json style buckets)."""
+    pat = re.compile(rf"^{re.escape(path.stem)}-\d+{re.escape(path.suffix)}$")
+    for p in path.parent.glob(f"{path.stem}-*{path.suffix}"):
+        if pat.match(p.name):
+            p.unlink()
+    if path.exists():
+        path.unlink()
+
+
+def write_split(path, doc, keys, limit=PART_LIMIT):
+    """Write doc as one file, or, when too big, spill the lists under keys into path-1, path-2 ...
+    The first file then carries "parts": n. web/src/citydata.js joins them back in order."""
+    clear_parts(path)
+    if len(dumps(doc)) <= limit:
+        path.write_text(dumps(doc))
+        return 1
+    per_key = {k: _chunks(doc[k], limit // len(keys)) for k in keys}
+    n = max(len(c) for c in per_key.values())
+    for i in range(n):
+        part = {k: (per_key[k][i] if i < len(per_key[k]) else []) for k in keys}
+        if i == 0:
+            part = {**{k: v for k, v in doc.items() if k not in keys}, "parts": n, **part}
+        part_path(path, i).write_text(dumps(part))
+    return n
+
+
+def details_buckets(details, limit=PART_LIMIT):
+    """One details file, or n buckets keyed by the number in the society id (id % n), each under limit."""
+    total = len(dumps(details))
+    n = 1 if total <= limit else -(-total // limit) + 1
+    while True:
+        buckets = [{} for _ in range(n)]
+        for sid, d in details.items():
+            buckets[int(sid[1:]) % n][sid] = d
+        if n == 1 or all(len(dumps(b)) <= limit for b in buckets):
+            return buckets
+        n += 1
 
 
 def write_csv(soc_path, unit_path, societies):
@@ -496,7 +616,7 @@ def write_csv(soc_path, unit_path, societies):
                 w.writerow([s["id"], s["name"], u["label"], u.get("bhk"), u.get("super_sqft"), u.get("carpet_sqft"), u.get("size_sqft"),
                             "; ".join(f"{a:.2f} x {b:.2f}" for a, b in u.get("bedrooms") or []), u.get("rooms_complete"),
                             (u.get("ai") or {}).get("min_short"), (u.get("ai") or {}).get("long_lb"), (u.get("ai") or {}).get("area_lb"),
-                            u.get("confidence"), u.get("source"), u.get("page")])
+                            u.get("confidence"), u.get("source") or s["url"], u.get("page")])
 
 
 if __name__ == "__main__":

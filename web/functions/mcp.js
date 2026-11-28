@@ -2,6 +2,7 @@
 // Runs as a Cloudflare Pages Function at /mcp and reads the same static data the website uses.
 import { DEFAULT_CRITERIA, NEAR, feetLabel, formatINR, hasAmenity, matchSociety, priceFor, unitSize } from '../src/filters.js';
 import { searchSocieties } from '../src/search.js';
+import { detailsPath, loadSplit } from '../src/citydata.js';
 
 const PROTOCOL = '2025-06-18';
 const SITE = 'https://flat-finder.pages.dev';
@@ -9,9 +10,12 @@ const cache = new Map();
 
 async function city(env, origin, id) {
   if (!cache.has(id)) {
-    const res = await env.ASSETS.fetch(new Request(`${origin}/data/${id}.json`));
-    if (!res.ok) throw new Error(`Unknown city "${id}"`);
-    cache.set(id, await res.json());
+    const getJson = async (path) => {
+      const res = await env.ASSETS.fetch(new Request(`${origin}${path}`));
+      if (!res.ok) throw new Error(`Unknown city "${id}"`);
+      return res.json();
+    };
+    cache.set(id, await loadSplit(getJson, `/data/${id}.json`, ['societies', 'events']));
   }
   return cache.get(id);
 }
@@ -196,9 +200,10 @@ function groupKeys(s, by, crit) {
 
 let detailsCache = null;
 async function details(env, origin, id, sid) {
-  if (!detailsCache || detailsCache.id !== id) {
-    const res = await env.ASSETS.fetch(new Request(`${origin}/data/${id}-details.json`));
-    detailsCache = { id, data: res.ok ? await res.json() : {} };
+  const path = detailsPath(id, sid, (await city(env, origin, id)).details_parts);
+  if (!detailsCache || detailsCache.path !== path) {
+    const res = await env.ASSETS.fetch(new Request(`${origin}${path}`));
+    detailsCache = { path, data: res.ok ? await res.json() : {} };
   }
   return detailsCache.data[sid] || null;
 }
@@ -212,12 +217,12 @@ function detail(s, extra) {
       estimated_smallest_bedroom: u.est_short ? `at least ${feetLabel(u.est_short)} wide, ~${u.est_area} sq ft (estimate)` : null,
       read_by_ai_from_plan: u.ai ? { narrowest_bedroom: u.ai.min_short != null ? feetLabel(u.ai.min_short) : null,
         every_bedroom_long_side_at_least: u.ai.long_lb != null ? feetLabel(u.ai.long_lb) : null, every_bedroom_area_at_least_sqft: u.ai.area_lb } : null,
-      source: u.source, page: u.page })),
+      source: u.source || s.url, page: u.page ?? null })),
     prices: s.prices, score: s.score, score_parts: s.score_parts, resident_rating: s.rating, rating_count: s.rating_count,
     ratings_by_category: extra?.ratings || null,
     reviews: (extra?.reviews || []).slice(0, 8).map((r) => ({ title: r.title, text: r.text, date: r.date, by: r.by })),
     description: extra?.description || null,
-    nearby: s.nearby, amenities: s.amenities, brochure: s.brochure_url, magicbricks: s.url, google_maps: s.gmaps, flat_finder: `${SITE}/?open=${s.id}`,
+    nearby: s.nearby, amenities: s.amenities, brochure: s.brochure_url || extra?.brochure_url || null, magicbricks: s.url, google_maps: s.gmaps, flat_finder: `${SITE}/?open=${s.id}`,
   };
 }
 

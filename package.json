@@ -4,7 +4,7 @@
   "description": "Find housing societies by the smallest bedroom you can live with. CLI for flat-finder.pages.dev",
   "type": "module",
   "bin": { "flatfinder": "cli/flatfinder.mjs" },
-  "files": ["cli", "web/src/filters.js"],
+  "files": ["cli", "web/src/filters.js", "web/src/citydata.js"],
   "license": "MIT",
   "repository": "github:kairothq/flat-finder"
 }

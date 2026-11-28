@@ -3,6 +3,7 @@
 usage: python osm_fetch.py <city>  -> out/<city>/osm_areas.geojson, out/<city>/osm_buildings.geojson
 """
 import json
+import math
 import pathlib
 import sys
 import time
@@ -102,18 +103,34 @@ def main():
     (OUT / "osm_areas.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": feats}))
     print("areas", len(feats))
 
-    blds = overpass(f'[out:json][timeout:280];way["building"]{bb};out geom;', "buildings")
-    bf = []
+    bf, seen = [], set()
+    for name, tile in building_tiles(s, w, n, e):
+        blds = overpass(f'[out:json][timeout:280];way["building"]{tile};out geom;', name)
+        _add_buildings(blds, bf, seen)
+    (OUT / "osm_buildings.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": bf}))
+    print("buildings", len(bf))
+
+
+def building_tiles(s, w, n, e, max_side=0.3):
+    """One query for a small city; a grid of queries for a big one, so each stays within Overpass limits."""
+    rows, cols = math.ceil((n - s) / max_side), math.ceil((e - w) / max_side)
+    if rows * cols == 1:
+        return [("buildings", f"({s},{w},{n},{e})")]
+    dy, dx = (n - s) / rows, (e - w) / cols
+    return [(f"buildings_{i}_{j}", f"({s + i * dy:.5f},{w + j * dx:.5f},{s + (i + 1) * dy:.5f},{w + (j + 1) * dx:.5f})")
+            for i in range(rows) for j in range(cols)]
+
+
+def _add_buildings(blds, bf, seen):
     for el in blds["elements"]:
-        if "geometry" not in el:
+        if "geometry" not in el or el["id"] in seen:  # a building on a tile edge comes back from both tiles
             continue
+        seen.add(el["id"])
         r = _pts(el["geometry"])
         if r[0] != r[-1]:
             r.append(r[0])
         bf.append({"type": "Feature", "properties": {"osm": el["id"], "h": height_of(el.get("tags", {}))},
                    "geometry": {"type": "Polygon", "coordinates": [r]}})
-    (OUT / "osm_buildings.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": bf}))
-    print("buildings", len(bf))
 
 
 POI_QUERY = """[out:json][timeout:280];(

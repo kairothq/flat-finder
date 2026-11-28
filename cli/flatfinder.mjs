@@ -3,6 +3,7 @@
 import { readFile, realpath } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { DEFAULT_CRITERIA, feetLabel, formatINR, matchSociety, priceFor } from '../web/src/filters.js';
+import { loadSplit } from '../web/src/citydata.js';
 
 const SITE = 'https://flat-finder.pages.dev';
 
@@ -83,13 +84,15 @@ const money = (p, mode) => (p ? `${p.estimated ? '~' : ''}${formatINR(p.value)}$
 async function main() {
   const o = parseArgs(process.argv.slice(2));
   if (o.help) return console.log(HELP);
-  const city = o.data ? JSON.parse(await readFile(o.data, 'utf8')) : await (await fetch(`${SITE}/data/${o.city}.json`)).json();
+  // a big city comes in parts (hyderabad.json, hyderabad-1.json, ...), on the website or next to a local --data file
+  const getJson = o.data ? async (p) => JSON.parse(await readFile(p, 'utf8')) : async (p) => (await fetch(SITE + p)).json();
+  const city = await loadSplit(getJson, o.data || `/data/${o.city}.json`, ['societies', 'events']);
   const rows = search(city, o);
   if (o.json) return console.log(JSON.stringify(rows.slice(0, o.limit).map(({ s, v }) => ({ verdict: v, ...s })), null, 2));
   console.log(`${rows.length} societies in ${city.city.name}${o.likely ? ' (including likely)' : ''}\n`);
   const table = rows.slice(0, o.limit).map(({ s, v }) => ({
     society: s.name.slice(0, 32), area: (s.locality || '').slice(0, 22), verdict: v + (s.verified ? '*' : ''),
-    'smallest bedroom': smallestRoom(s), [o.crit.mode === 'rent' ? 'rent from' : 'price from']: money(priceFor(s, o.crit.mode, o.crit.bhk), o.crit.mode), link: `${SITE}/?city=${o.city}&open=${s.id}`,
+    'smallest bedroom': smallestRoom(s), [o.crit.mode === 'rent' ? 'rent from' : 'price from']: money(priceFor(s, o.crit.mode, o.crit.bhk), o.crit.mode), link: `${SITE}/?city=${city.city.id}&open=${s.id}`,
   }));
   console.table(table);
   console.log('~ = our estimate from the rent-to-price ratio, not a listing.');
