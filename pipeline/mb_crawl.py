@@ -3,6 +3,10 @@
 usage: python mb_crawl.py list <city>      # all list pages -> out/<city>/mb_index.json
        python mb_crawl.py projects <city>  # every project page -> out/<city>/mb_projects.json
 <city> is a key in data/cities.json (default gurgaon).
+
+For a city too big to crawl whole, "projects" takes two optional filters on the list data:
+  --kinds apartment,villa   only projects the list shows as these kinds (see build_city.kind_of)
+  --min-units 50            only projects listing at least this many units (no unit count = skipped)
 """
 import gzip
 import hashlib
@@ -61,8 +65,25 @@ def crawl_list():
     print("total reported", total, "collected", len(projects))
 
 
+def flag(name, default=None):
+    return sys.argv[sys.argv.index(name) + 1] if name in sys.argv else default
+
+
+def select(index, kinds=None, min_units=0):
+    """The projects worth a page fetch. With no filters, all of them."""
+    if kinds:
+        from build_city import kind_of
+        index = [p for p in index if kind_of(p).rstrip("~") in kinds]
+    if min_units:
+        index = [p for p in index if (p.get("units") or 0) >= min_units]
+    return index
+
+
 def crawl_projects():
-    index = json.loads((OUT / "mb_index.json").read_text())
+    listed = json.loads((OUT / "mb_index.json").read_text())
+    index = select(listed, set(flag("--kinds", "").split(",")) - {""}, int(flag("--min-units", 0)))
+    if len(index) < len(listed):
+        print(f"selected {len(index)} of {len(listed)} listed projects", flush=True)
     from concurrent.futures import ThreadPoolExecutor
 
     def one(p):

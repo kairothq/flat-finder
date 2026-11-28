@@ -27,11 +27,11 @@ export function createFeed(el, modeEl, { events, byId }) {
     timer = setInterval(() => push(ambientPool[i++ % ambientPool.length]), 1900);
   }
 
-  function play(sid, onEach) {
+  function play(sid, onEach, own) {
     stop();
     el.innerHTML = '';
     modeEl.textContent = 'this society';
-    const list = events.filter((e) => e.sid === sid);
+    const list = own || events.filter((e) => e.sid === sid);
     let i = 0;
     timer = setInterval(() => {
       if (i >= list.length) { stop(); return; }
