@@ -41,6 +41,10 @@ Explain the verdicts: **match** (every bedroom read and passes), **likely** (roo
 4. Run tests: `cd pipeline && uv run --with pytest pytest` and `cd web && npx vitest run --root .. cli web/src`.
 5. Open a pull request with the new data files. Do not commit `pipeline/cache/` or `osm_buildings.geojson`.
 
+### Job 2, rent-only route (Dhaka)
+
+For a Bangladeshi city there is no Magicbricks. Use The Tolet: give the city a `tolet` entry (`division`, `district` as in `thetolet.com/bd/property-district/<division>/<district>`, and `min_id`, the listing id posted about a year ago: open a few listings and read "Updated At"), `"currency": "BDT"`, then run `tolet_crawl.py`, `overture_places.py` and `build_tolet_city.py` (see the README, "Dhaka"). Check the printed `approx_located` count: neighbourhoods not on OSM are drawn near their thana. Never log in to The Tolet, and never store owner names or phone numbers.
+
 ## Job 2a: read every floor plan, brochure and HRERA filing with local OCR (free)
 
 On a Mac (uses the built-in Vision framework, no upload):

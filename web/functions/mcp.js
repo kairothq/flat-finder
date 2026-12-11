@@ -1,6 +1,6 @@
 // Flat Finder MCP server (Streamable HTTP, JSON responses), so people can add Flat Finder to Claude as a connector.
 // Runs as a Cloudflare Pages Function at /mcp and reads the same static data the website uses.
-import { DEFAULT_CRITERIA, NEAR, feetLabel, formatINR, hasAmenity, matchSociety, priceFor, unitSize } from '../src/filters.js';
+import { DEFAULT_CRITERIA, NEAR, feetLabel, formatINR, hasAmenity, matchSociety, priceFor, setCurrency, unitSize } from '../src/filters.js';
 import { searchSocieties } from '../src/search.js';
 
 const PROTOCOL = '2025-06-18';
@@ -11,7 +11,9 @@ async function city(env, origin, id) {
   if (!cache.has(id)) {
     const res = await env.ASSETS.fetch(new Request(`${origin}/data/${id}.json`));
     if (!res.ok) throw new Error(`Unknown city "${id}"`);
-    cache.set(id, await res.json());
+    const data = await res.json();
+    for (const s of data.societies) s.link = `${SITE}/?${id === 'gurgaon' ? '' : `city=${id}&`}open=${s.id}`;
+    cache.set(id, data);
   }
   return cache.get(id);
 }
@@ -19,8 +21,8 @@ async function city(env, origin, id) {
 const KINDS = ['apartment', 'builder floor', 'villa', 'plot', 'commercial', 'other'];
 const PLACES = ['park', 'metro', 'rail', 'school', 'hospital', 'shopping'];
 const FILTERS = {
-  city: { type: 'string', description: 'City id, e.g. "gurgaon"', default: 'gurgaon' },
-  mode: { type: 'string', enum: ['buy', 'rent'], default: 'buy', description: 'Which price the budget and price sorting use' },
+  city: { type: 'string', description: 'City id: "gurgaon" (Gurugram, buy and rent) or "dhaka" (Dhaka: rent only, one entry per neighbourhood, prices in taka)', default: 'gurgaon' },
+  mode: { type: 'string', enum: ['buy', 'rent'], description: 'Which price the budget and price sorting use. Default buy, or rent for a rent-only city such as dhaka' },
   localities: { type: 'array', items: { type: 'string' }, description: 'Sectors or localities, e.g. ["Sector 56", "Golf Course Road"] or ["56", "57"]. Matches the locality exactly, or as its start ("Sohna" also matches "Sohna Road"). Use list_localities to see names.' },
   name_contains: { type: 'string', description: 'Words that must appear in the society name, developer or locality, e.g. "DLF" or "Ireo"' },
   within_km_of: { type: 'object', properties: { lat: { type: 'number' }, lng: { type: 'number' }, km: { type: 'number' } }, required: ['lat', 'lng', 'km'], description: 'Only societies within km of a point, e.g. an office. Results then show distance_km.' },
@@ -29,8 +31,8 @@ const FILTERS = {
   min_bedroom_sqft: { type: 'number', description: 'Smallest bedroom area in sq ft (1 gaj = 9 sq ft). Use instead of min_bedroom_ft.' },
   min_home_sqft: { type: 'number' },
   max_home_sqft: { type: 'number' },
-  min_price_inr: { type: 'number' }, max_price_inr: { type: 'number', description: 'Buy budget in rupees' },
-  min_rent_inr: { type: 'number' }, max_rent_inr: { type: 'number', description: 'Monthly rent budget in rupees' },
+  min_price_inr: { type: 'number' }, max_price_inr: { type: 'number', description: 'Buy budget in the city\'s currency (rupees; taka for dhaka)' },
+  min_rent_inr: { type: 'number' }, max_rent_inr: { type: 'number', description: 'Monthly rent budget in the city\'s currency (rupees; taka for dhaka)' },
   amenities: { type: 'array', items: { type: 'string' }, description: 'All must be present: "squash","pool","gym","club","tennis","badminton","jogging","kids", or any exact amenity name' },
   nearby: { type: 'array', items: { type: 'string', enum: Object.keys(NEAR) }, description: 'Default distances: park 500 m, metro 1.5 km, school 1 km, hospital 2 km, shopping 1.5 km' },
   nearby_within_m: { type: 'object', additionalProperties: { type: 'number' }, description: `Custom distances in metres, e.g. {"metro": 800, "school": 2000}. Keys: ${PLACES.join(', ')}` },
@@ -43,7 +45,7 @@ const FILTERS = {
 const TOOLS = [
   {
     name: 'search_societies',
-    description: 'List housing societies in an Indian city that fit any mix of filters: sector/locality, distance from a point, BHK, smallest bedroom, home size, buy or rent range, amenities, distance to park/metro/school/hospital/mall, rating. With no filters but a locality it lists every society there. Each result has per-BHK buy and rent (median of live listings, or a marked estimate), sizes, smallest bedroom, distances to nearby places and key amenities. Paginate with offset; total says how many matched. Verdict: match = bedrooms read from plans and all pass (or no room filter used); likely = rooms read so far pass; probable = estimated from unit size.',
+    description: 'List housing societies in an Indian city (or, for dhaka, neighbourhoods with their median family-flat rents) that fit any mix of filters: sector/locality, distance from a point, BHK, smallest bedroom, home size, buy or rent range, amenities, distance to park/metro/school/hospital/mall, rating. With no filters but a locality it lists every society there. Each result has per-BHK buy and rent (median of live listings, or a marked estimate), sizes, smallest bedroom, distances to nearby places and key amenities. Paginate with offset; total says how many matched. Verdict: match = bedrooms read from plans and all pass (or no room filter used); likely = rooms read so far pass; probable = estimated from unit size.',
     inputSchema: { type: 'object', properties: { ...FILTERS,
       sort_by: { type: 'string', enum: ['best', 'price', 'rent', 'rating', 'score', 'size', 'metro', 'distance', 'name'], default: 'best', description: 'best = verdict, then verified, then Flat Finder score. price/rent/size/metro/distance ascending, rating/score descending.' },
       offset: { type: 'integer', default: 0 },
@@ -160,7 +162,7 @@ function summary(s, st, crit, d, allAmenities) {
     nearby: nearbyOut(s),
     amenities: allAmenities ? s.amenities : KEY_AMENITIES.filter((k) => hasAmenity(s, k)),
     towers: s.towers, units: s.units, acres: s.acres,
-    link: `${SITE}/?open=${s.id}`,
+    link: s.link,
   };
 }
 
@@ -217,13 +219,15 @@ function detail(s, extra) {
     ratings_by_category: extra?.ratings || null,
     reviews: (extra?.reviews || []).slice(0, 8).map((r) => ({ title: r.title, text: r.text, date: r.date, by: r.by })),
     description: extra?.description || null,
-    nearby: s.nearby, amenities: s.amenities, brochure: s.brochure_url, magicbricks: s.url, google_maps: s.gmaps, flat_finder: `${SITE}/?open=${s.id}`,
+    nearby: s.nearby, amenities: s.amenities, brochure: s.brochure_url, magicbricks: s.url, google_maps: s.gmaps, flat_finder: s.link, source: s.source_name || 'Magicbricks', listing_links: s.listing_links,
   };
 }
 
 async function callTool(name, args, env, origin) {
   const id = args.city || 'gurgaon';
   const data = await city(env, origin, id);
+  setCurrency(data.city.currency);
+  if (!args.mode && data.city.modes && !data.city.modes.includes('buy')) args = { ...args, mode: 'rent' };
   if (name === 'search_societies' || name === 'breakdown') {
     const crit = criteria(args);
     const hits = filtered(data, args, crit);
@@ -298,7 +302,7 @@ export async function onRequest({ request, env }) {
       case 'initialize':
         return reply({ protocolVersion: msg.params?.protocolVersion || PROTOCOL, capabilities: { tools: {} },
           serverInfo: { name: 'flat-finder', version: '0.2.0' },
-          instructions: 'Search Indian housing societies by sector, real bedroom sizes, buy or rent budget, amenities and what is nearby. search_societies lists every match (paginate with offset, up to 200 per call); breakdown groups them by locality, BHK, amenity, metro distance or rent/price band; list_localities gives exact sector names. Always say which results are verified, likely or estimated, and share the Flat Finder link for each society.' });
+          instructions: 'Search housing societies in Gurugram (city "gurgaon") by sector, or Dhaka neighbourhood rents (city "dhaka", in taka, rent only), real bedroom sizes, buy or rent budget, amenities and what is nearby. search_societies lists every match (paginate with offset, up to 200 per call); breakdown groups them by locality, BHK, amenity, metro distance or rent/price band; list_localities gives exact sector names. Always say which results are verified, likely or estimated, and share the Flat Finder link for each society.' });
       case 'notifications/initialized':
         return new Response(null, { status: 202 });
       case 'ping':

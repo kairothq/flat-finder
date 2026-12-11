@@ -4,6 +4,24 @@ Every housing society in a city on one night map. Set the smallest bedroom you c
 
 Gurugram is first: about 2,700 projects from Magicbricks, building outlines from OpenStreetMap, and a set of societies verified by reading builder brochures and HRERA plans.
 
+## Dhaka (rent only)
+
+Dhaka is built differently, because no Bangladeshi portal publishes housing projects the way Magicbricks does. Rents come from [The Tolet](https://www.thetolet.com/bd), whose robots.txt allows crawling. It lists single flats with bedrooms, bathrooms, rent and neighbourhood, but no size, no floor plan and no address (those sit behind a login, which this project never uses). So:
+
+- each map entry is a **neighbourhood**, not a building: The Tolet's "sub area", grouped inside its thana;
+- it shows the **median asking rent of family flats by bedroom count**, with range and count, from listings posted in the last year (The Tolet's ids rise with the posting date; `min_id` in `data/cities.json` is the cutoff);
+- it sits on the neighbourhood's place point from [Overture Maps](https://overturemaps.org) divisions (built from OpenStreetMap). A neighbourhood that is not on the map yet sits on a small ring around its thana's point, and its card says it is approximate;
+- prices are in taka (৳), and buy mode is off. Room and size filters show every Dhaka entry as "not checked yet": nothing is estimated.
+
+```bash
+cd pipeline
+python3 tolet_crawl.py dhaka                          # list pages only, 1 request a second, cached
+uv run --with pyarrow python overture_places.py dhaka  # place names: a few MB of range reads from S3
+python3 build_tolet_city.py dhaka                     # -> web/public/data/dhaka.json and friends
+```
+
+Open `/?city=dhaka`. Downloads: `/data/dhaka-societies.csv` (one row per neighbourhood) and `/data/dhaka-units.csv` (one row per neighbourhood and bedroom count). No owner names or phone numbers are collected.
+
 ## What the colours mean
 
 - **Bright**: matches your search.
@@ -69,7 +87,7 @@ cd ../web && npm install && npm run dev
 
 Tests: `cd pipeline && uv run --with pytest pytest` and `cd web && npx vitest run --root .. cli web/src`.
 
-Cities live in `data/cities.json`. Gurugram is built; Bengaluru and Mumbai are configured and need the pipeline run (see the skill, Job 2).
+Cities live in `data/cities.json`. Gurugram and Dhaka are built; Bengaluru and Mumbai are configured and need the pipeline run (see the skill, Job 2).
 
 Press `/` to search for a society. The Streets button switches to a street map with road and sector names.
 
@@ -81,4 +99,4 @@ Verified rows live in `data/verified/<city>.json`. Each unit type lists its bedr
 
 ## Sources
 
-Magicbricks project pages (listing facts, live sale and rent listings, resident ratings and reviews), OpenStreetMap contributors (outlines, ODbL), Esri World Imagery (basemap), OpenFreeMap (roads and city buildings), HRERA Gurugram and builder brochures (verified rows).
+Magicbricks project pages (listing facts, live sale and rent listings, resident ratings and reviews), The Tolet (Dhaka rental listings), Overture Maps divisions (Dhaka place names, from OpenStreetMap, ODbL), OpenStreetMap contributors (outlines, ODbL), Esri World Imagery (basemap), OpenFreeMap (roads and city buildings), HRERA Gurugram and builder brochures (verified rows).
