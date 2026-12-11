@@ -1,0 +1,64 @@
+id,neighbourhood,thana,lat,lng,located_by,family_flats_for_rent,rent_1bed_median_bdt,rent_2bed_median_bdt,rent_3bed_median_bdt,rent_4bed_median_bdt,rent_5bed_median_bdt,rent_6bed_median_bdt,source
+dmirpur-mirpur,Mirpur,Mirpur,23.812365,90.364082,osm place,721,10000,15000,22000,26000,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mirpur
+dmohammadpur-chandrima-model-town,Chandrima Model Town,Mohammadpur,23.757185,90.340778,osm place,338,6750,11500,14000,20000,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mohammadpur
+dbadda-aftabnagar,Aftabnagar,Badda,23.765751,90.445194,osm place,319,11000,16350,25000,33000,34500,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/badda
+dbadda-badda,Badda,Badda,23.784214,90.430511,osm place,314,8600,14000,20000,20000,67500,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/badda
+dmohammadpur-shekhertek,Shekhertek,Mohammadpur,23.770462,90.351494,osm place,300,11000,15500,21000,28500,60000,80000,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mohammadpur
+dmohammadpur-mohammadpur-rest-of-thana,Mohammadpur (rest of thana),Mohammadpur,23.76367,90.363251,thana centre,274,9500,16000,25000,34000,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mohammadpur
+dmohammadpur-mohammadia-housing-ltd,Mohammadia Housing Ltd.,Mohammadpur,23.760241,90.354607,osm place,233,9000,15000,22000,30000,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mohammadpur
+ddhanmondi-west-dhanmondi,West Dhanmondi,Dhanmondi,23.745775,90.36969,osm place,227,14000,17000,33000,38000,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/dhanmondi
+dmohammadpur-town-hall,Town Hall,Mohammadpur,23.76367,90.36980683400546,thana centre,194,11000,17000,28000,50000,39500,60000,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mohammadpur
+dmohammadpur-bosila,Bosila,Mohammadpur,23.748501,90.343105,osm place,157,7000,10000,15000,20000,26000,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mohammadpur
+dbadda-middle-badda,Middle Badda,Badda,23.780794,90.426262,osm place,146,9000,15000,24000,37500,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/badda
+dmirpur-east-monipur,East Monipur,Mirpur,23.802153,90.368599,osm place,146,8000,16000,22000,33500,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mirpur
+dmohammadpur-dhaka-uddyan,Dhaka Uddyan,Mohammadpur,23.763313,90.343918,osm place,127,8250,11750,15000,20000,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mohammadpur
+ddhanmondi-jigatola,Jigatola,Dhanmondi,23.740318,90.372051,osm place,117,11750,17000,26750,45000,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/dhanmondi
+dbadda-badda-dit-project,Badda DIT Project,Badda,23.784214,90.43706786957625,thana centre,115,11000,17000,25000,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/badda
+dmohammadpur-shyamoli,Shyamoli,Mohammadpur,23.774397,90.365433,osm place,114,10000,15000,24000,30000,50000,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mohammadpur
+ddhanmondi-dhanmondi-rest-of-thana,Dhanmondi (rest of thana),Dhanmondi,23.745775,90.36969,thana centre,113,12000,20000,35000,75000,55000,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/dhanmondi
+dmirpur-north-pirerbag,North Pirerbag,Mirpur,23.791927,90.36536,osm place,104,7500,14000,22000,25000,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mirpur
+dmohammadpur-noboudoy-housing,Noboudoy Housing,Mohammadpur,23.767196711513755,90.3579472188773,thana centre,104,7200,14000,19500,21500,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mohammadpur
+dmohammadpur-tikkapara,Tikkapara,Mohammadpur,23.770023,90.359787,osm place,99,9000,16000,24500,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mohammadpur
+dmirpur-east-shewrapara,East Shewrapara,Mirpur,23.794275,90.377041,osm place,96,10500,14000,24000,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mirpur
+dmohammadpur-kaderabad-housing-society,Kaderabad Housing Society,Mohammadpur,23.76937633909777,90.36527686411999,thana centre,93,10000,16000,22000,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mohammadpur
+dmirpur-paikpara,Paikpara,Mirpur,23.788439,90.361099,osm place,79,7500,14000,20000,25000,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mirpur
+dmirpur-west-kazipara,West Kazipara,Mirpur,23.798721,90.370308,osm place,69,11000,15500,24000,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mirpur
+dbadda-badda-rest-of-thana,Badda (rest of thana),Badda,23.784214,90.430511,thana centre,63,9000,12500,19000,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/badda
+dmohammadpur-mohammadia-housing-society,Mohammadia Housing Society,Mohammadpur,23.763172,90.355721,osm place,61,7800,16500,25000,,65000,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mohammadpur
+dmohammadpur-katasur,Katasur,Mohammadpur,23.755623,90.360493,osm place,58,8250,15000,22500,30000,70000,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mohammadpur
+ddhanmondi-elephant-road,Elephant Road,Dhanmondi,23.745775,90.37624493291717,thana centre,57,10000,23000,32000,50000,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/dhanmondi
+ddhanmondi-vuter-goli,Vuter Goli,Dhanmondi,23.745775,90.36313506708284,thana centre,55,10000,22000,32000,40000,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/dhanmondi
+ddhanmondi-shankar,Shankar,Dhanmondi,23.749617,90.366104,osm place,53,10000,18000,29000,35500,40000,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/dhanmondi
+dmohammadpur-chanmia-housing,Chanmia Housing,Mohammadpur,23.759901,90.35807,osm place,53,11000,15000,19000,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mohammadpur
+dmirpur-kallyanpur,Kallyanpur,Mirpur,23.780684,90.361328,osm place,52,8000,14500,23000,28000,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mirpur
+ddhanmondi-sobhanbag,Sobhanbag,Dhanmondi,23.755951,90.377518,osm place,47,,22000,30000,67500,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/dhanmondi
+dmohammadpur-lalmatia,Lalmatia,Mohammadpur,23.756702,90.369152,osm place,45,,20000,40000,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mohammadpur
+dmirpur-rupnagar,Rupnagar,Mirpur,23.814671,90.354565,osm place,42,8900,17000,17500,45000,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mirpur
+dbadda-merul-badda,Merul Badda,Badda,23.772213,90.426071,osm place,35,7000,13250,30000,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/badda
+dbadda-khilbarirtek,Khilbarirtek,Badda,23.793188,90.429138,osm place,34,,12750,21800,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/badda
+dmirpur-senpara-parbata,Senpara Parbata,Mirpur,23.812365,90.37064029049756,thana centre,34,12000,16500,22000,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mirpur
+dbadda-satarkul,Satarkul,Badda,23.786064,90.445992,osm place,31,7000,11000,17500,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/badda
+dkalabagan-kalabagan-rest-of-thana,Kalabagan (rest of thana),Kalabagan,23.748896,90.382126,thana centre,24,6500,20000,30000,71500,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/kalabagan
+dmohammadpur-nabinagar-housing,Nabinagar Housing,Mohammadpur,23.760199,90.346706,osm place,24,,12000,15000,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mohammadpur
+dmohammadpur-japan-garden-city,Japan Garden City,Mohammadpur,23.764704,90.357784,osm place,24,13500,17250,26500,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mohammadpur
+dmohammadpur-rayer-bazar,Rayer Bazar,Mohammadpur,23.745005,90.362961,osm place,23,7500,16500,22000,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mohammadpur
+dbadda-adarsha-nagar,Adarsha Nagar,Badda,23.784214,90.42395413042374,thana centre,22,,14250,15000,33000,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/badda
+dmirpur-eastern-housing,Eastern Housing,Mirpur,23.830582,90.350788,osm place,22,12500,15000,18500,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mirpur
+dmirpur-mirpur-rest-of-thana,Mirpur (rest of thana),Mirpur,23.812365,90.364082,thana centre,22,11000,13500,25000,40000,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mirpur
+dshahjahanpur-malibagh,Malibagh,Shahjahanpur,23.747068,90.413765,osm place,22,12750,16000,26750,24000,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/shahjahanpur
+dmohammadpur-chand-uddan,Chand Uddan,Mohammadpur,23.755239,90.353348,osm place,20,7000,11500,15500,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mohammadpur
+dmohammadpur-geneva-camp,Geneva Camp,Mohammadpur,23.768398,90.365448,osm place,19,13250,15501,32000,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mohammadpur
+dmohammadpur-dhaka-housing,Dhaka Housing,Mohammadpur,23.776377,90.359596,osm place,19,11500,14500,20000,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mohammadpur
+dkalabagan-lake-circus,Lake Circus,Kalabagan,23.750923,90.381062,osm place,18,,23000,30000,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/kalabagan
+dmirpur-60-feet-road,60 Feet Road,Mirpur,23.812365,90.35752370950243,thana centre,16,,14000,25000,40000,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mirpur
+dmohammadpur-future-town-housing,Future Town Housing,Mohammadpur,23.75796366090223,90.36527686411999,thana centre,16,,13000,14000,20000,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mohammadpur
+dmohammadpur-zafarabad,Zafarabad,Mohammadpur,23.749247,90.362038,osm place,15,,17000,27000,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mohammadpur
+dmohammadpur-40-feet,40 Feet,Mohammadpur,23.760143288486248,90.3579472188773,thana centre,14,8000,12500,14000,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mohammadpur
+dmirpur-pallabi,Pallabi,Mirpur,23.824995,90.357975,osm place,13,,15000,22500,25000,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mirpur
+dkalabagan-kathalbagan,Kathalbagan,Kalabagan,23.747818,90.388973,osm place,11,13000,19250,30000,50000,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/kalabagan
+dkalabagan-hatirpul,Hatirpul,Kalabagan,23.741047,90.390987,osm place,9,,16000,32500,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/kalabagan
+ddhanmondi-modhubazar,Modhubazar,Dhanmondi,23.746164,90.36821,osm place,6,,26000,22000,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/dhanmondi
+dmohammadpur-sat-masjid-housing,Sat Masjid Housing,Mohammadpur,23.75774,90.350967,osm place,4,,11750,17500,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mohammadpur
+dmirpur-mirpur-dohs,Mirpur DOHS,Mirpur,23.836981,90.369358,osm place,3,,,27500,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/mirpur
+dkalabagan-panthopath,Panthopath,Kalabagan,23.750706,90.386467,osm place,2,12000,,27000,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/kalabagan
+dshahbag-shahbag-rest-of-thana,Shahbag (rest of thana),Shahbag,23.737337,90.396179,thana centre,2,,,28500,,,,https://www.thetolet.com/bd/property-area/dhaka/dhaka/shahbag

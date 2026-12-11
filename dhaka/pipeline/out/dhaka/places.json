@@ -1,0 +1,7797 @@
+{
+"source": "Overture Maps divisions 2026-11-18.0 (OpenStreetMap contributors, ODbL)",
+"places": [
+{
+"id": "f4c0d216-79a3-4a9a-afab-0e160c644586",
+"subtype": "locality",
+"name": "Borpa",
+"name_local": "বরপা",
+"lat": 23.747297,
+"lng": 90.545151
+},
+{
+"id": "fd23e2a3-e221-44c7-9c12-af32456b0822",
+"subtype": "macrohood",
+"name": "Chanpara",
+"name_local": "চনপাড়া",
+"lat": 23.733717,
+"lng": 90.49778
+},
+{
+"id": "f4ef9f45-cfc6-43be-98dc-7c11b7b2b711",
+"subtype": "macrohood",
+"name": "Mugrakul",
+"name_local": "মুগরাকুল",
+"lat": 23.727478,
+"lng": 90.524292
+},
+{
+"id": "fd95f1bc-a91b-42f8-b867-7f59fdc3dafb",
+"subtype": "microhood",
+"name": "Chanpara Punorbasan",
+"name_local": "চনপাড়া পুনর্বাসন",
+"lat": 23.732248,
+"lng": 90.503281
+},
+{
+"id": "6af498c1-6426-4144-90c4-cd72378e5e73",
+"subtype": "macrohood",
+"name": "Demra",
+"name_local": "ডেমরা",
+"lat": 23.728493,
+"lng": 90.497398
+},
+{
+"id": "9a5105d9-7fe6-4da4-9dad-4721e67cfb85",
+"subtype": "microhood",
+"name": "Staff Quarter",
+"name_local": "স্টাফ কোয়ার্টার",
+"lat": 23.72261,
+"lng": 90.491409
+},
+{
+"id": "913e6767-a50f-4af4-8c48-c9344143f491",
+"subtype": "locality",
+"name": "Tarabo",
+"name_local": "তারাবো",
+"lat": 23.721565,
+"lng": 90.503956
+},
+{
+"id": "d9c4d68a-dd0b-4498-9463-ea234ca29a2a",
+"subtype": "microhood",
+"name": "Hajinagar",
+"name_local": "হাজীনগর",
+"lat": 23.717293,
+"lng": 90.49086
+},
+{
+"id": "f5d2ea36-225a-4cd7-9f68-07adc6857ea9",
+"subtype": "microhood",
+"name": "Bamoil",
+"name_local": "বামৈল",
+"lat": 23.715483,
+"lng": 90.484154
+},
+{
+"id": "ed598fa7-6585-47b8-9d02-4bc6f116f818",
+"subtype": "macrohood",
+"name": "Sarulia",
+"name_local": "সারুলিয়া",
+"lat": 23.712931,
+"lng": 90.495823
+},
+{
+"id": "cf558bd1-b90c-40d8-bb5d-13abe1931eea",
+"subtype": "locality",
+"name": "Sonapur",
+"name_local": "সোনাপুর",
+"lat": 23.711828,
+"lng": 90.525246
+},
+{
+"id": "02eaf68c-f968-4f04-a53b-8c045c08cbd1",
+"subtype": "macrohood",
+"name": "Chengail",
+"name_local": "চেঙ্গাইল",
+"lat": 23.714808,
+"lng": 90.554066
+},
+{
+"id": "298d4603-6ee4-47a4-9131-340461c9090a",
+"subtype": "neighborhood",
+"name": "Nanakhi Bazar",
+"name_local": "নানাখি বাজার",
+"lat": 23.702845,
+"lng": 90.584946
+},
+{
+"id": "07569bad-2ce7-4160-b1f8-d93bfc5155c0",
+"subtype": "microhood",
+"name": "Senpara",
+"name_local": "সেনপাড়া",
+"lat": 23.703783,
+"lng": 90.519829
+},
+{
+"id": "e084868a-22dd-4bf9-bd96-89980c39e617",
+"subtype": "microhood",
+"name": "Box Nagar",
+"name_local": "বক্স নগর",
+"lat": 23.70557,
+"lng": 90.49707
+},
+{
+"id": "db7e725e-d560-4e43-be30-353008940126",
+"subtype": "microhood",
+"name": "Noya Ati",
+"name_local": "নয়া আটি",
+"lat": 23.700686,
+"lng": 90.504036
+},
+{
+"id": "fe5686a8-a06d-4a28-96ec-b5dcbc82c3d7",
+"subtype": "macrohood",
+"name": "Sanarpar",
+"name_local": "সানারপাড়",
+"lat": 23.696911,
+"lng": 90.490326
+},
+{
+"id": "332a031f-51c0-465a-adfa-922e64d963ef",
+"subtype": "neighborhood",
+"name": "Madaninagar",
+"name_local": "মাদানীনগর",
+"lat": 23.697813,
+"lng": 90.500706
+},
+{
+"id": "347a3a5b-0d74-424d-a7c7-d1a2978b4bd8",
+"subtype": "macrohood",
+"name": "Shimrail",
+"name_local": "শিমরাইল",
+"lat": 23.702473,
+"lng": 90.51059
+},
+{
+"id": "40d706ad-a1c4-472d-bd74-626e8f2f5993",
+"subtype": "locality",
+"name": "Katchpur",
+"name_local": "কাঁচপুর",
+"lat": 23.702147,
+"lng": 90.52562
+},
+{
+"id": "4ab50c3f-8de5-4b46-81d7-5446fc495054",
+"subtype": "microhood",
+"name": "Ati",
+"name_local": "আটি",
+"lat": 23.695959,
+"lng": 90.517456
+},
+{
+"id": "c64099fd-da79-445c-9ace-31ee0bc64720",
+"subtype": "neighborhood",
+"name": "Bhumi Polly Abason",
+"name_local": "ভূমি পল্লী আবাসন",
+"lat": 23.696592,
+"lng": 90.512367
+},
+{
+"id": "96603dcd-8ce3-4d1b-9bd0-1223db4a481e",
+"subtype": "microhood",
+"name": "Mouchak",
+"name_local": "মৌচাক",
+"lat": 23.694679,
+"lng": 90.495163
+},
+{
+"id": "195063d9-5db1-4870-872a-088572269486",
+"subtype": "macrohood",
+"name": "Mijmiji",
+"name_local": "মিজমিজি",
+"lat": 23.689426,
+"lng": 90.491989
+},
+{
+"id": "f0e0bf02-d7b0-41d0-93e1-6cda3f5ee61e",
+"subtype": "macrohood",
+"name": "Shiddhirganj",
+"name_local": "সিদ্ধিরগঞ্জ",
+"lat": 23.688686,
+"lng": 90.510109
+},
+{
+"id": "9af0504c-5067-4350-8941-2291388d8e05",
+"subtype": "locality",
+"name": "Madanpur",
+"name_local": "মদনপুর",
+"lat": 23.692249,
+"lng": 90.547035
+},
+{
+"id": "4fe12ecd-c3f6-43a0-ab20-61bbd1a9395d",
+"subtype": "locality",
+"name": "Char Syedpur",
+"name_local": "চর সৈয়দপুর",
+"lat": 23.582672,
+"lng": 90.506218
+},
+{
+"id": "bf1c47ff-8854-46e8-af7d-b7fda8752560",
+"subtype": "locality",
+"name": "Kalagachhia",
+"name_local": "কলাগাছিয়া",
+"lat": 23.601301,
+"lng": 90.516304
+},
+{
+"id": "d169fe68-6ae1-46bb-bf6b-31f417131e61",
+"subtype": "locality",
+"name": "Kadamrasul",
+"name_local": "কদমরসুল",
+"lat": 23.599531,
+"lng": 90.514008
+},
+{
+"id": "f56da756-f49e-4840-a38b-a72390d5197f",
+"subtype": "neighborhood",
+"name": "Paikpara",
+"name_local": "পাইকপাড়া",
+"lat": 23.606079,
+"lng": 90.498161
+},
+{
+"id": "0d50c42d-2187-4668-a0f0-e9e3a96ab826",
+"subtype": "microhood",
+"name": "Nitaiganj",
+"name_local": "নিতাইগঞ্জ",
+"lat": 23.605701,
+"lng": 90.504318
+},
+{
+"id": "1cea2bd6-0c0f-47b3-98ba-27e770d54bdb",
+"subtype": "neighborhood",
+"name": "Aamhatta (Jallarpar)",
+"name_local": "আমহট্ট",
+"lat": 23.609158,
+"lng": 90.499916
+},
+{
+"id": "242ad23d-29aa-4fb4-9b9e-3612951f5fcd",
+"subtype": "neighborhood",
+"name": "Mondol Para",
+"name_local": "মণ্ডল পাড়া",
+"lat": 23.610629,
+"lng": 90.502563
+},
+{
+"id": "40a21ed5-9bba-4170-8478-b8e616b80032",
+"subtype": "neighborhood",
+"name": "Dighu Babur Bazaar",
+"name_local": "দিঘু বাবুর বাজার",
+"lat": 23.616879,
+"lng": 90.502762
+},
+{
+"id": "b5e85fd1-3353-4f03-bc97-915032a0da9d",
+"subtype": "neighborhood",
+"name": "Noyamati",
+"name_local": "নয়ামাটি",
+"lat": 23.613293,
+"lng": 90.504028
+},
+{
+"id": "3f741564-7cda-483b-82c3-8408554cb4e1",
+"subtype": "neighborhood",
+"name": "Bihari Camp",
+"name_local": "বিহারি ক্যাম্প",
+"lat": 23.612546,
+"lng": 90.503769
+},
+{
+"id": "058f904a-b061-450b-bdb0-c74c1118bec1",
+"subtype": "locality",
+"name": "Bandar",
+"name_local": "বন্দর",
+"lat": 23.616982,
+"lng": 90.512802
+},
+{
+"id": "827c3328-b94f-4d90-8d6b-275de627f363",
+"subtype": "locality",
+"name": "Narayanganj",
+"name_local": "নারায়ণগঞ্জ",
+"lat": 23.623674,
+"lng": 90.498802
+},
+{
+"id": "f983c150-3e48-46c3-8dfa-768c67a593d1",
+"subtype": "locality",
+"name": "Mission Para",
+"name_local": "মিশন পারা",
+"lat": 23.624955,
+"lng": 90.502331
+},
+{
+"id": "568b50d1-3820-466a-a1bf-ef8d22d381ea",
+"subtype": "locality",
+"name": "Nobigonj",
+"name_local": "নবীগঞ্জ",
+"lat": 23.631857,
+"lng": 90.519974
+},
+{
+"id": "82f8b76a-f381-4a43-b604-ddaa897ef7ad",
+"subtype": "locality",
+"name": "Chowdhuri Gao",
+"name_local": "চৌধুরীগাঁও",
+"lat": 23.623661,
+"lng": 90.574493
+},
+{
+"id": "c05d4f07-fa4c-4131-b2e8-c30317e12373",
+"subtype": "locality",
+"name": "Menikhali",
+"name_local": "মেনিখালী",
+"lat": 23.619301,
+"lng": 90.572411
+},
+{
+"id": "4035f8a3-2450-4614-8dd4-faadab3ee4e5",
+"subtype": "locality",
+"name": "Mirkundi",
+"name_local": "মীরকুন্ডি",
+"lat": 23.615467,
+"lng": 90.556145
+},
+{
+"id": "f4785a07-43ab-4ea2-b3b7-74ae941ae839",
+"subtype": "locality",
+"name": "Bibijhora",
+"name_local": "বিবি জোহরা",
+"lat": 23.616838,
+"lng": 90.55204
+},
+{
+"id": "5b17f9db-5ba9-4d6c-80c1-ffc25e3a11a6",
+"subtype": "locality",
+"name": "Mugar Chor",
+"name_local": "মুগার চর",
+"lat": 23.617142,
+"lng": 90.576744
+},
+{
+"id": "7b2d0028-f040-454a-a781-33a918197d17",
+"subtype": "microhood",
+"name": "Mograpara",
+"name_local": "মোগরাপাড়া",
+"lat": 23.635498,
+"lng": 90.592018
+},
+{
+"id": "4ad36636-e91e-458a-82f4-32d246938d17",
+"subtype": "locality",
+"name": "Sonargaon",
+"name_local": "সোনারগাঁও",
+"lat": 23.638247,
+"lng": 90.599236
+},
+{
+"id": "0d8288ef-4100-456b-9dbe-e0e4af46a7b7",
+"subtype": "locality",
+"name": "Langalbandh",
+"name_local": "লাঙ্গলবন্ধ",
+"lat": 23.656736,
+"lng": 90.565651
+},
+{
+"id": "76157a1b-739f-4f17-9f6e-b3b7999273a9",
+"subtype": "locality",
+"name": "Pangaon",
+"name_local": "পানগাঁও",
+"lat": 23.658821,
+"lng": 90.44709
+},
+{
+"id": "dc86ef00-790d-4a3d-87d2-d59c84bff78c",
+"subtype": "macrohood",
+"name": "Fatullah",
+"name_local": "ফতুল্লা",
+"lat": 23.650352,
+"lng": 90.475792
+},
+{
+"id": "5cb11f66-59e0-4523-a992-019c097f665e",
+"subtype": "locality",
+"name": "Rajanagar",
+"name_local": "রাজানগর",
+"lat": 23.637527,
+"lng": 90.309673
+},
+{
+"id": "e2d09fd5-d161-4ed2-94ab-641580f0d8ec",
+"subtype": "locality",
+"name": "Basail",
+"name_local": "বাসাইল",
+"lat": 23.620857,
+"lng": 90.365204
+},
+{
+"id": "71059de9-eb7b-4c1f-983a-a0dca3fb4421",
+"subtype": "locality",
+"name": "Latabdi",
+"name_local": "লতব্দী",
+"lat": 23.603241,
+"lng": 90.396713
+},
+{
+"id": "3f71331a-14d9-4fd6-94ae-be9d1f8eb7d1",
+"subtype": "locality",
+"name": "Rasunia",
+"name_local": "রশুনিয়া",
+"lat": 23.582476,
+"lng": 90.369247
+},
+{
+"id": "4281c877-683e-403b-8047-51048a80dca4",
+"subtype": "locality",
+"name": "Hasara",
+"name_local": "হাসাড়া",
+"lat": 23.600721,
+"lng": 90.310112
+},
+{
+"id": "9beaf720-39ed-44ea-91b7-fdaf9764069c",
+"subtype": "locality",
+"name": "Churian",
+"name_local": "চুড়াইন",
+"lat": 23.610553,
+"lng": 90.203423
+},
+{
+"id": "8c57d152-61ff-4d57-80bf-14bbee2b9c02",
+"subtype": "locality",
+"name": "Shekharnagar",
+"name_local": "শেখর নগর",
+"lat": 23.627146,
+"lng": 90.26239
+},
+{
+"id": "a1c92721-7e09-477b-a0ef-5b59cc0a435c",
+"subtype": "locality",
+"name": "Agla",
+"name_local": "আগলা",
+"lat": 23.649004,
+"lng": 90.230118
+},
+{
+"id": "4d46311a-6fec-4335-9a7e-9d5f354b02e0",
+"subtype": "locality",
+"name": "Barrah",
+"name_local": "বাহ্রা",
+"lat": 23.677465,
+"lng": 90.193466
+},
+{
+"id": "a35e9a81-6dd5-487c-94f8-ca41325946c9",
+"subtype": "locality",
+"name": "Kailail",
+"name_local": "কৈলাইল",
+"lat": 23.686895,
+"lng": 90.249161
+},
+{
+"id": "5a51c0d2-7956-42c5-a3ae-9bd80763a214",
+"subtype": "macrohood",
+"name": "South Town",
+"name_local": "সাউথ টাউন",
+"lat": 23.664968,
+"lng": 90.373329
+},
+{
+"id": "ccc16985-f5fc-40b9-81d7-823ee886062d",
+"subtype": "macrohood",
+"name": "Basundhara Riverview",
+"name_local": "বসুন্ধরা রিভারভিউ",
+"lat": 23.669998,
+"lng": 90.42807
+},
+{
+"id": "503e3dd3-605e-4b34-840d-352a598af447",
+"subtype": "locality",
+"name": "Doleshwar",
+"name_local": "দোলেশ্বর",
+"lat": 23.673105,
+"lng": 90.438789
+},
+{
+"id": "007eccda-dc6f-49e0-8f09-1f2f465ed78c",
+"subtype": "macrohood",
+"name": "Pagla",
+"name_local": "পাগলা",
+"lat": 23.672314,
+"lng": 90.457916
+},
+{
+"id": "107bd307-903b-4af6-8a06-8af05560d950",
+"subtype": "macrohood",
+"name": "Bhuigar",
+"name_local": "ভুঁইগড়",
+"lat": 23.677774,
+"lng": 90.478592
+},
+{
+"id": "a384da95-94fc-41a6-a68c-89d008bd833d",
+"subtype": "locality",
+"name": "Hasnabad",
+"name_local": "হাসনাবাদ",
+"lat": 23.682638,
+"lng": 90.426617
+},
+{
+"id": "70b01835-9b8b-4645-8597-4dffda25faac",
+"subtype": "macrohood",
+"name": "Ekuria",
+"name_local": "ইকুরিয়া",
+"lat": 23.683111,
+"lng": 90.419586
+},
+{
+"id": "d609f8eb-6064-49ba-a4a9-5f64c443a110",
+"subtype": "macrohood",
+"name": "Jhilmil Residential",
+"name_local": "ঝিলমিল আবাসিক",
+"lat": 23.678207,
+"lng": 90.399231
+},
+{
+"id": "d040bfcd-0315-4f2c-a94a-02ed160eb144",
+"subtype": "locality",
+"name": "Shuvadda",
+"name_local": "শুভাড্ডা",
+"lat": 23.689995,
+"lng": 90.392456
+},
+{
+"id": "00fe2ec8-c25b-42a7-be1b-88b645c6b2e2",
+"subtype": "macrohood",
+"name": "Nazirabag",
+"name_local": "নাজিরাবাগ",
+"lat": 23.693766,
+"lng": 90.401848
+},
+{
+"id": "30324d7f-110f-47ca-b7a8-176551dbda57",
+"subtype": "macrohood",
+"name": "Khejurbag",
+"name_local": "খেজুরবাগ",
+"lat": 23.695766,
+"lng": 90.409683
+},
+{
+"id": "b1860ca1-e42e-4c8e-9a6b-0c5485706258",
+"subtype": "microhood",
+"name": "West Jurain",
+"name_local": "পশ্চিম জুরাইন",
+"lat": 23.695766,
+"lng": 90.429737
+},
+{
+"id": "a9614f99-a613-41f8-9dac-9288087b2942",
+"subtype": "macrohood",
+"name": "Jurain",
+"name_local": "জুরাইন",
+"lat": 23.696247,
+"lng": 90.434319
+},
+{
+"id": "346b969a-27e8-4aaf-a8be-3e033b55b44d",
+"subtype": "macrohood",
+"name": "Postogola",
+"name_local": "পোস্তগোলা",
+"lat": 23.69178,
+"lng": 90.428711
+},
+{
+"id": "05a99487-7262-49f7-9a16-eef7b9a34114",
+"subtype": "microhood",
+"name": "New Jurain",
+"name_local": "নতুন জুরাইন",
+"lat": 23.690926,
+"lng": 90.435425
+},
+{
+"id": "a8e30b15-380c-436c-917a-e6a1b2e0a91a",
+"subtype": "locality",
+"name": "Mirerbag",
+"name_local": "মিরেরবাগ",
+"lat": 23.689041,
+"lng": 90.418663
+},
+{
+"id": "2d3bdef0-9149-4984-8e4d-6d5c4d3cb860",
+"subtype": "neighborhood",
+"name": "Mokampara",
+"name_local": "মোকামপাড়া",
+"lat": 23.686342,
+"lng": 90.423668
+},
+{
+"id": "81ab8eb6-8522-44dc-8cfb-e18fbeccfdbf",
+"subtype": "microhood",
+"name": "Tilabari",
+"name_local": "টিলাবাড়ী",
+"lat": 23.685047,
+"lng": 90.413353
+},
+{
+"id": "b7d00334-9cbd-4f1f-95b3-7633fd48c1a5",
+"subtype": "microhood",
+"name": "Alibohar",
+"name_local": "আলীবহর",
+"lat": 23.687031,
+"lng": 90.433495
+},
+{
+"id": "a1ca394b-7705-4b8b-ad4b-fda796367b84",
+"subtype": "macrohood",
+"name": "Shyampur",
+"name_local": "শ্যামপুর",
+"lat": 23.686188,
+"lng": 90.439087
+},
+{
+"id": "dbc746f3-aa61-459d-a72c-13105e578497",
+"subtype": "microhood",
+"name": "Alambagh",
+"name_local": "আলমবাগ",
+"lat": 23.688169,
+"lng": 90.437012
+},
+{
+"id": "b1a9df04-560a-4266-9333-ed09089f4688",
+"subtype": "microhood",
+"name": "Mohammadbag",
+"name_local": "মোহাম্মদবাগ",
+"lat": 23.686258,
+"lng": 90.455948
+},
+{
+"id": "4995d82d-31d3-4b98-8e52-6738eb04eb2e",
+"subtype": "macrohood",
+"name": "Kadamtali",
+"name_local": "কদমতলী",
+"lat": 23.685183,
+"lng": 90.448967
+},
+{
+"id": "915fe988-1006-4de9-8465-6b0dc8fb0883",
+"subtype": "microhood",
+"name": "Munshibag",
+"name_local": "মুন্সিবাগ",
+"lat": 23.686697,
+"lng": 90.460423
+},
+{
+"id": "bbb1c49d-e3dd-4d7f-b04c-0c5639fa944c",
+"subtype": "microhood",
+"name": "Tushardhara",
+"name_local": "তুষারধারা",
+"lat": 23.690317,
+"lng": 90.470417
+},
+{
+"id": "9c3a4bec-c3ef-4f1a-8f73-6c649d0387e3",
+"subtype": "microhood",
+"name": "Giridhara",
+"name_local": "গিরিধারা",
+"lat": 23.690651,
+"lng": 90.475266
+},
+{
+"id": "5c0e5a30-315a-4f94-9f53-29ea683eb3d9",
+"subtype": "microhood",
+"name": "Signboard",
+"name_local": "সাইনবোর্ড",
+"lat": 23.693434,
+"lng": 90.480782
+},
+{
+"id": "8b0e7326-726e-4336-88ff-0287892d0050",
+"subtype": "microhood",
+"name": "Matuail Newtown",
+"name_local": "মাতুয়াইল নিউটাউন",
+"lat": 23.694958,
+"lng": 90.475479
+},
+{
+"id": "69fabad3-e0a1-441d-9c37-37e09cd39668",
+"subtype": "neighborhood",
+"name": "Mahmudnagar",
+"name_local": "মাহমুদনগর",
+"lat": 23.695551,
+"lng": 90.478794
+},
+{
+"id": "36cadca8-5c58-49a0-9271-77816b0e3c1c",
+"subtype": "microhood",
+"name": "Habib Nagar",
+"name_local": "হাবিব নগর",
+"lat": 23.693758,
+"lng": 90.461288
+},
+{
+"id": "67af9075-b8b9-4fd1-a48d-c6690be9fb64",
+"subtype": "microhood",
+"name": "Mujahid Nagar",
+"name_local": "মুজাহিদ নগর",
+"lat": 23.696486,
+"lng": 90.459175
+},
+{
+"id": "65de52af-4cff-42ac-98c8-497b421da719",
+"subtype": "macrohood",
+"name": "Merajnagar",
+"name_local": "মেরাজনগর",
+"lat": 23.691881,
+"lng": 90.457886
+},
+{
+"id": "e0f4acc4-6261-47d9-b60d-505f3ad148d8",
+"subtype": "macrohood",
+"name": "Smritidhara",
+"name_local": "স্মৃতিধারা",
+"lat": 23.692112,
+"lng": 90.451702
+},
+{
+"id": "35982e1b-ad6b-46da-b755-b4390c906d6d",
+"subtype": "microhood",
+"name": "East Jurain",
+"name_local": "পূর্ব জুরাইন",
+"lat": 23.693638,
+"lng": 90.437653
+},
+{
+"id": "47fdc89f-9b50-4727-b3ae-dc4671ac2122",
+"subtype": "microhood",
+"name": "Muradpur",
+"name_local": "মুরাদপুর",
+"lat": 23.695658,
+"lng": 90.439289
+},
+{
+"id": "88a99a96-db85-49cc-90eb-6ff9cd7d36cc",
+"subtype": "neighborhood",
+"name": "Janata Market",
+"name_local": "জনতা মার্কেট",
+"lat": 23.69722,
+"lng": 90.439301
+},
+{
+"id": "7d29b525-605f-41a2-b986-e1c85ef730cb",
+"subtype": "microhood",
+"name": "Sorai",
+"name_local": "সরাই",
+"lat": 23.700287,
+"lng": 90.44165
+},
+{
+"id": "99cfa24b-943e-4fb1-9569-286087bf1d30",
+"subtype": "microhood",
+"name": "East Dholairpar",
+"name_local": "পূর্ব ধোলাইরপাড়",
+"lat": 23.701761,
+"lng": 90.437477
+},
+{
+"id": "7f6c2df7-95c7-4ab9-b767-a0dca8b55e06",
+"subtype": "neighborhood",
+"name": "Nurbag",
+"name_local": "নুরবাগ",
+"lat": 23.701666,
+"lng": 90.439835
+},
+{
+"id": "bb76b917-d029-49b0-b78c-c2239036d6cf",
+"subtype": "neighborhood",
+"name": "Daspara",
+"name_local": "দাসপাড়া",
+"lat": 23.702177,
+"lng": 90.445717
+},
+{
+"id": "5e21175b-4e2a-43da-84d5-7019ca230e42",
+"subtype": "macrohood",
+"name": "Donia",
+"name_local": "দনিয়া",
+"lat": 23.701105,
+"lng": 90.445145
+},
+{
+"id": "acf710bc-6510-4ab7-8390-9618e7c79cea",
+"subtype": "microhood",
+"name": "Polashpur",
+"name_local": "পলাশপুর",
+"lat": 23.699959,
+"lng": 90.451866
+},
+{
+"id": "7a34dae6-e1a1-4b21-a8cc-9f2f95cb7468",
+"subtype": "microhood",
+"name": "Noorpur",
+"name_local": "নূরপুর",
+"lat": 23.700613,
+"lng": 90.44944
+},
+{
+"id": "165b7257-3296-4893-8fd7-568910b650a0",
+"subtype": "microhood",
+"name": "Noyapara",
+"name_local": "নয়াপাড়া",
+"lat": 23.702511,
+"lng": 90.448715
+},
+{
+"id": "12c56ef7-2712-4d17-83b6-c0302c52563d",
+"subtype": "neighborhood",
+"name": "Rashidbagh",
+"name_local": "রশিদবাগ",
+"lat": 23.700993,
+"lng": 90.457829
+},
+{
+"id": "db7771d4-dfa2-4193-b357-b1844cb1baba",
+"subtype": "microhood",
+"name": "Janatabag",
+"name_local": "জনতাবাগ",
+"lat": 23.698599,
+"lng": 90.454899
+},
+{
+"id": "4e4de86d-972a-4101-9ae7-d4699dd4882a",
+"subtype": "macrohood",
+"name": "Rayerbag",
+"name_local": "রায়েরবাগ",
+"lat": 23.69805,
+"lng": 90.457108
+},
+{
+"id": "d5686a3d-4315-4a0d-bb12-e54384c2945a",
+"subtype": "microhood",
+"name": "Madinabag",
+"name_local": "মদিনাবাগ",
+"lat": 23.69722,
+"lng": 90.456398
+},
+{
+"id": "e5c3e977-2d37-4d10-b21a-cc765198d67c",
+"subtype": "microhood",
+"name": "Islamnagar",
+"name_local": "ইসলামনগর",
+"lat": 23.699211,
+"lng": 90.463348
+},
+{
+"id": "2def26f7-bfae-4f08-a321-a16f60f42008",
+"subtype": "microhood",
+"name": "Muslimnagar",
+"name_local": "মুসলিমনগর",
+"lat": 23.698011,
+"lng": 90.470779
+},
+{
+"id": "ac3067e8-ee8e-481f-af18-66fef20a09fe",
+"subtype": "macrohood",
+"name": "Matuail",
+"name_local": "মাতুয়াইল",
+"lat": 23.705269,
+"lng": 90.460636
+},
+{
+"id": "18192fb5-9fc1-4cb3-b65b-67abe0a88a2a",
+"subtype": "macrohood",
+"name": "Dogair",
+"name_local": "ডগাইর",
+"lat": 23.70763,
+"lng": 90.480896
+},
+{
+"id": "92359d7e-6306-4553-8a5f-b6b5cd0e198e",
+"subtype": "neighborhood",
+"name": "Adorshobag",
+"name_local": "আদর্শবাগ",
+"lat": 23.706957,
+"lng": 90.467987
+},
+{
+"id": "f41a9e87-4d4d-44f4-a9b9-3c3a22ef96e0",
+"subtype": "macrohood",
+"name": "Sheikhdi",
+"name_local": "শেখদি",
+"lat": 23.706415,
+"lng": 90.449692
+},
+{
+"id": "3f7c5378-9f1f-4c27-b177-340c8fc41402",
+"subtype": "microhood",
+"name": "Shonir Akhra",
+"name_local": "শনির আখড়া",
+"lat": 23.703663,
+"lng": 90.450874
+},
+{
+"id": "d510eb86-c1ad-4fcb-b2bd-6ec5f55982d7",
+"subtype": "microhood",
+"name": "Gobindapur",
+"name_local": "গোবিন্দপুর",
+"lat": 23.704617,
+"lng": 90.453033
+},
+{
+"id": "63c56c17-a36e-46f2-bb4f-267936011ceb",
+"subtype": "microhood",
+"name": "Kabirajbag",
+"name_local": "কবিরাজবাগ",
+"lat": 23.703215,
+"lng": 90.439812
+},
+{
+"id": "28e49f22-3769-4c38-8ed4-0d1b2b126c71",
+"subtype": "microhood",
+"name": "Rasulpur",
+"name_local": "রসুলপুর",
+"lat": 23.704489,
+"lng": 90.441765
+},
+{
+"id": "f96d7e53-c919-4756-86f3-cee062017194",
+"subtype": "macrohood",
+"name": "Kutubkhali",
+"name_local": "কুতুবখালী",
+"lat": 23.706865,
+"lng": 90.440456
+},
+{
+"id": "87c01ed1-e9c2-4997-becc-689c962b8573",
+"subtype": "microhood",
+"name": "South Kutubkhali",
+"name_local": "দক্ষিণ কুতুবখালী",
+"lat": 23.705917,
+"lng": 90.439976
+},
+{
+"id": "34e1425b-48eb-4267-95c2-b82fff5ad59c",
+"subtype": "microhood",
+"name": "Chhantek",
+"name_local": "ছনটেক",
+"lat": 23.705851,
+"lng": 90.446442
+},
+{
+"id": "9227a031-d8ab-453e-a453-8fa2104b9a3f",
+"subtype": "microhood",
+"name": "South Kajla",
+"name_local": "দক্ষিণ কাজলা",
+"lat": 23.707712,
+"lng": 90.443939
+},
+{
+"id": "896668cd-7b87-4bbe-8d55-bed3ee74edf8",
+"subtype": "microhood",
+"name": "South Jatrabari",
+"name_local": "দক্ষিণ যাত্রাবাড়ী",
+"lat": 23.706049,
+"lng": 90.435265
+},
+{
+"id": "5f98d78e-8a73-4cec-aca6-c147b563df9c",
+"subtype": "microhood",
+"name": "West Jatrabari",
+"name_local": "পশ্চিম যাত্রাবাড়ী",
+"lat": 23.708483,
+"lng": 90.430027
+},
+{
+"id": "4c5f9df3-4240-404a-a45c-d34306cf6dfa",
+"subtype": "neighborhood",
+"name": "Bania Nagar",
+"name_local": "বানিয়া নগর",
+"lat": 23.708429,
+"lng": 90.418835
+},
+{
+"id": "d6456754-abc8-4709-99e3-880aa69137b5",
+"subtype": "macrohood",
+"name": "Lakshmibazar",
+"name_local": "লক্ষ্মীবাজার",
+"lat": 23.708218,
+"lng": 90.41555
+},
+{
+"id": "6692f748-d622-421a-be8f-db7fab22d1d7",
+"subtype": "microhood",
+"name": "Shingtola",
+"name_local": "শিংটোলা",
+"lat": 23.706772,
+"lng": 90.416733
+},
+{
+"id": "841bb8b7-7410-415a-8e0a-74fbcf4cb46d",
+"subtype": "macrohood",
+"name": "Sutrapur",
+"name_local": "সূত্রাপুর",
+"lat": 23.70645,
+"lng": 90.416878
+},
+{
+"id": "81aa9496-f158-4694-9457-acdec0dc3409",
+"subtype": "neighborhood",
+"name": "Kulutola",
+"name_local": "কুলুটোলা",
+"lat": 23.706499,
+"lng": 90.418816
+},
+{
+"id": "8c203e82-4988-4019-a2d9-81cd8ae596ae",
+"subtype": "microhood",
+"name": "Dhupkhola",
+"name_local": "ধূপখোলা",
+"lat": 23.706306,
+"lng": 90.421936
+},
+{
+"id": "2059d1f2-f436-4720-bba9-4cd747d532c1",
+"subtype": "neighborhood",
+"name": "Dailpotti",
+"name_local": "ডালপট্টি",
+"lat": 23.704691,
+"lng": 90.416885
+},
+{
+"id": "e8e58259-e2c2-4758-9880-13a30b6562a5",
+"subtype": "microhood",
+"name": "Kagojitola",
+"name_local": "কাগজিটোলা",
+"lat": 23.704124,
+"lng": 90.416985
+},
+{
+"id": "a8376ef6-1380-435b-9c1c-a3cdc9e7cbf1",
+"subtype": "microhood",
+"name": "Shayam Bazar",
+"name_local": "শ্যামবাজার",
+"lat": 23.70396,
+"lng": 90.413574
+},
+{
+"id": "0fe5a109-9011-4b2d-a2de-6d94a16add92",
+"subtype": "macrohood",
+"name": "Farashganj",
+"name_local": "ফরাশগঞ্জ",
+"lat": 23.703112,
+"lng": 90.416084
+},
+{
+"id": "c99650fe-4870-44c7-8cb8-08a13ea7a8af",
+"subtype": "macrohood",
+"name": "Gendaria",
+"name_local": "গেন্ডারিয়া",
+"lat": 23.702913,
+"lng": 90.424088
+},
+{
+"id": "1aa68a48-34dc-494a-89ce-0a51de80e331",
+"subtype": "macrohood",
+"name": "Mir Hajirbag",
+"name_local": "মীর হাজিরবাগ",
+"lat": 23.704014,
+"lng": 90.430382
+},
+{
+"id": "64a1e8ab-c587-4f7e-b038-d8322ec54678",
+"subtype": "macrohood",
+"name": "Dholairpar",
+"name_local": "ধোলাইরপাড়",
+"lat": 23.702604,
+"lng": 90.435333
+},
+{
+"id": "30544244-8e4d-4aa3-83dd-6d9dd165c430",
+"subtype": "microhood",
+"name": "West Dholairpar",
+"name_local": "পশ্চিম ধোলাইরপাড়",
+"lat": 23.701103,
+"lng": 90.433765
+},
+{
+"id": "28bb517a-4a28-4a63-a84d-7e1e6f40414c",
+"subtype": "neighborhood",
+"name": "Bangladesh Bank Colony",
+"name_local": "বাংলাদেশ ব্যাংক কলোনী",
+"lat": 23.697205,
+"lng": 90.425911
+},
+{
+"id": "5f22315c-18e3-427a-976a-1c70660fb335",
+"subtype": "macrohood",
+"name": "Faridabad",
+"name_local": "ফরিদাবাদ",
+"lat": 23.696651,
+"lng": 90.423859
+},
+{
+"id": "add714fb-710a-4e8a-81d2-2addd9f35962",
+"subtype": "microhood",
+"name": "Alamganj",
+"name_local": "আলমগঞ্জ",
+"lat": 23.697353,
+"lng": 90.421532
+},
+{
+"id": "255ffd12-7936-4cb6-a5ca-d3aafbe8bcc6",
+"subtype": "locality",
+"name": "Char Mirerbag",
+"name_local": "চর মিরেরবাগ",
+"lat": 23.696682,
+"lng": 90.414574
+},
+{
+"id": "7049ac35-2891-4591-a567-53ea860da5a3",
+"subtype": "microhood",
+"name": "Mill Barrack",
+"name_local": "মিল ব্যারাক",
+"lat": 23.700537,
+"lng": 90.420021
+},
+{
+"id": "92ed12d4-7677-4d58-b4d5-f76ecbb389a2",
+"subtype": "neighborhood",
+"name": "Malakartola",
+"name_local": "মালাকারটোলা",
+"lat": 23.701832,
+"lng": 90.418335
+},
+{
+"id": "fc1788c4-2c0a-4f96-8db4-b6fc24a8abfd",
+"subtype": "macrohood",
+"name": "Kaliganj",
+"name_local": "কালিগঞ্জ",
+"lat": 23.7006,
+"lng": 90.405907
+},
+{
+"id": "ea998699-b8d3-403a-8218-02d231990979",
+"subtype": "microhood",
+"name": "Charkaliganj",
+"name_local": "চরকালিগঞ্জ",
+"lat": 23.700031,
+"lng": 90.410248
+},
+{
+"id": "63f1cfc2-ef58-413f-9ad9-b8c344a6d9d5",
+"subtype": "microhood",
+"name": "Jhaubari",
+"name_local": "ঝাউবাড়ি",
+"lat": 23.699554,
+"lng": 90.400627
+},
+{
+"id": "60e687b9-e8e2-4918-8774-20afb119d4df",
+"subtype": "microhood",
+"name": "Aga Nagar",
+"name_local": "আগা নগর",
+"lat": 23.702465,
+"lng": 90.400322
+},
+{
+"id": "57b3da53-8c95-47bf-b3ea-2063a3837c37",
+"subtype": "microhood",
+"name": "Kathuria",
+"name_local": "কাঠুরিয়া",
+"lat": 23.7047,
+"lng": 90.400589
+},
+{
+"id": "57b58f62-c41e-4e60-aa9c-f928b4263850",
+"subtype": "macrohood",
+"name": "Bangla Bazar",
+"name_local": "বাংলাবাজার",
+"lat": 23.706293,
+"lng": 90.412163
+},
+{
+"id": "5318a319-2822-4ad8-9c06-b82a24c91211",
+"subtype": "microhood",
+"name": "Patuatuli",
+"name_local": "পাটুয়াটুলি",
+"lat": 23.707535,
+"lng": 90.408852
+},
+{
+"id": "6b6679c5-ad93-4d7b-bad0-f5cb6bbe3071",
+"subtype": "macrohood",
+"name": "Zinzira",
+"name_local": "জিঞ্জিরা",
+"lat": 23.706388,
+"lng": 90.395988
+},
+{
+"id": "5bc7ca31-e330-4559-a763-789fc0635543",
+"subtype": "locality",
+"name": "East Brahmonkitta",
+"name_local": "পূর্ব ব্রাহ্মণকিত্তা",
+"lat": 23.703375,
+"lng": 90.368111
+},
+{
+"id": "c3c12111-3409-4f8a-8bc1-7d2ec7616e5c",
+"subtype": "locality",
+"name": "Khagail",
+"name_local": "খাগাইল",
+"lat": 23.70853,
+"lng": 90.359818
+},
+{
+"id": "c03b11d7-247d-4b4b-9648-d3fee1439122",
+"subtype": "locality",
+"name": "South Brahmonkitta",
+"name_local": "South Brahmonkitta",
+"lat": 23.701279,
+"lng": 90.356529
+},
+{
+"id": "955998da-8a8e-4c14-9dad-ccf566b7a4ee",
+"subtype": "locality",
+"name": "Dewshur Brahmonkitta",
+"name_local": "দেওশুর ব্রহ্মকিত্তা",
+"lat": 23.701656,
+"lng": 90.353382
+},
+{
+"id": "59dcdf4a-6585-424f-a1a8-3c1851b64df6",
+"subtype": "locality",
+"name": "Keraniganj",
+"name_local": "কেরানীগঞ্জ",
+"lat": 23.700502,
+"lng": 90.382641
+},
+{
+"id": "6a4fca48-d613-47f8-a3bc-91aa850b808e",
+"subtype": "locality",
+"name": "Ruhitpur",
+"name_local": "রুহিতপুর",
+"lat": 23.685961,
+"lng": 90.307755
+},
+{
+"id": "df1a27cd-10f1-4424-a1ed-016e52d811b9",
+"subtype": "locality",
+"name": "Ati",
+"name_local": "আটি",
+"lat": 23.72958,
+"lng": 90.335091
+},
+{
+"id": "7ba88f11-ee01-4d0d-b760-f30f34662e99",
+"subtype": "microhood",
+"name": "Noyagaon",
+"name_local": "নয়াগাঁও",
+"lat": 23.722263,
+"lng": 90.362686
+},
+{
+"id": "f54a05a1-ab9c-4332-8874-70f028581413",
+"subtype": "microhood",
+"name": "Kalunagar",
+"name_local": "কালুনগর",
+"lat": 23.72608,
+"lng": 90.360184
+},
+{
+"id": "169813e8-cd0f-4407-b76e-bfe0faa57fa6",
+"subtype": "macrohood",
+"name": "Jhau Char",
+"name_local": "ঝাউ চর",
+"lat": 23.732525,
+"lng": 90.359871
+},
+{
+"id": "1d725f62-35e4-4239-92a4-96ac01a0b79d",
+"subtype": "neighborhood",
+"name": "Bhuiyan Estate",
+"name_local": "ভূঁইয়া এস্টেট",
+"lat": 23.730137,
+"lng": 90.361824
+},
+{
+"id": "1ea7d780-3b8e-4503-a0ce-062a693106c0",
+"subtype": "microhood",
+"name": "Maneshwar",
+"name_local": "মনেশ্বর",
+"lat": 23.729631,
+"lng": 90.373093
+},
+{
+"id": "96490cb8-7b37-4590-bf00-614f3c4b9d29",
+"subtype": "neighborhood",
+"name": "Burhanpur",
+"name_local": "বুরহানপুর",
+"lat": 23.72946,
+"lng": 90.367233
+},
+{
+"id": "75f13087-e129-416f-ab6b-2c2f57aae436",
+"subtype": "neighborhood",
+"name": "Bottola",
+"name_local": "বটতলা",
+"lat": 23.729521,
+"lng": 90.36837
+},
+{
+"id": "b2c023e1-bcb8-4d53-92ba-230914e9ce28",
+"subtype": "neighborhood",
+"name": "Nobipur",
+"name_local": "নবীপুর",
+"lat": 23.73176,
+"lng": 90.366882
+},
+{
+"id": "2c41d13a-c12f-486a-879e-f62d6d218535",
+"subtype": "macrohood",
+"name": "Hazaribagh",
+"name_local": "হাজারীবাগ",
+"lat": 23.731985,
+"lng": 90.368408
+},
+{
+"id": "13cf5fba-6c26-4533-95d2-d0f673c339e1",
+"subtype": "macrohood",
+"name": "Pilkhana",
+"name_local": "পিলখানা",
+"lat": 23.73175,
+"lng": 90.375801
+},
+{
+"id": "3653452e-6bf2-41de-b504-d72b9ed7bd80",
+"subtype": "microhood",
+"name": "Nilkhet",
+"name_local": "নীলক্ষেত",
+"lat": 23.732937,
+"lng": 90.386082
+},
+{
+"id": "f0695869-e20b-4ff9-9b1e-ed46579ca064",
+"subtype": "neighborhood",
+"name": "Polashi",
+"name_local": "পলাশী",
+"lat": 23.727077,
+"lng": 90.389343
+},
+{
+"id": "b4164492-d080-4be8-9f00-ee6bbdd13512",
+"subtype": "macrohood",
+"name": "Azimpur",
+"name_local": "আজিমপুর",
+"lat": 23.725296,
+"lng": 90.383469
+},
+{
+"id": "ec834ab2-6ec3-4030-9dec-9be253a98e5d",
+"subtype": "neighborhood",
+"name": "Enayetganj",
+"name_local": "এনায়েতগঞ্জ",
+"lat": 23.725636,
+"lng": 90.376938
+},
+{
+"id": "1f7c36dd-4afe-4bc8-8a53-fb96929fc53c",
+"subtype": "neighborhood",
+"name": "Bhagalpur",
+"name_local": "ভাগলপুর",
+"lat": 23.724487,
+"lng": 90.376617
+},
+{
+"id": "18ce2087-c9f5-46c6-a751-0fd6decd4377",
+"subtype": "neighborhood",
+"name": "Malitola",
+"name_local": "মালিটোলা",
+"lat": 23.723314,
+"lng": 90.377998
+},
+{
+"id": "83b2f573-fcc8-4a78-ae7e-c2f9b1c00961",
+"subtype": "macrohood",
+"name": "Nawabganj",
+"name_local": "নবাবগঞ্জ",
+"lat": 23.722893,
+"lng": 90.376541
+},
+{
+"id": "2f7c4d71-1d23-44b4-8ff8-cbfebebac4eb",
+"subtype": "neighborhood",
+"name": "Nagar Beltoli",
+"name_local": "নগর বেলতলী",
+"lat": 23.721378,
+"lng": 90.380447
+},
+{
+"id": "0b5bb383-1771-4694-98af-b2d7cb767041",
+"subtype": "microhood",
+"name": "Chowdhury Bazar",
+"name_local": "চৌধুরী বাজার",
+"lat": 23.721624,
+"lng": 90.381519
+},
+{
+"id": "ae5e9648-8514-4e00-853e-87f63ff863d3",
+"subtype": "microhood",
+"name": "Sheikh Shaheb Bazar",
+"name_local": "শেখ সাহেব বাজার",
+"lat": 23.722237,
+"lng": 90.38319
+},
+{
+"id": "53ea3549-4e3c-4c13-af03-dc29586d0478",
+"subtype": "neighborhood",
+"name": "Duri Angul Lane",
+"name_local": "ডুরি আঙ্গুল লেন",
+"lat": 23.722816,
+"lng": 90.379356
+},
+{
+"id": "2b9f7c04-722e-462b-8953-7ae92ca52a18",
+"subtype": "neighborhood",
+"name": "Kashmiritola",
+"name_local": "কাশ্মীরিতলা",
+"lat": 23.723282,
+"lng": 90.381397
+},
+{
+"id": "16c64398-0bd8-4d54-b9e7-e9695b5bab64",
+"subtype": "microhood",
+"name": "Amligola",
+"name_local": "আমলিগোলা",
+"lat": 23.719833,
+"lng": 90.382561
+},
+{
+"id": "7faec3cb-6002-4ec5-9d38-456f5e52c697",
+"subtype": "macrohood",
+"name": "Lalbag",
+"name_local": "লালবাগ",
+"lat": 23.718077,
+"lng": 90.384644
+},
+{
+"id": "e20acfd8-653c-4980-8ae9-659b9009b222",
+"subtype": "microhood",
+"name": "Shahidnagar",
+"name_local": "শহীদনগর",
+"lat": 23.717484,
+"lng": 90.381683
+},
+{
+"id": "adddd3f5-04ac-42e8-8482-9467d4c6c1e0",
+"subtype": "neighborhood",
+"name": "Rupnagar",
+"name_local": "রূপনগর",
+"lat": 23.715387,
+"lng": 90.377743
+},
+{
+"id": "49bff7b4-4705-4d47-8e86-3f9f6c30feff",
+"subtype": "microhood",
+"name": "Baragram",
+"name_local": "বড়গ্রাম",
+"lat": 23.715967,
+"lng": 90.374905
+},
+{
+"id": "d13bd247-b537-403f-b2f5-c2e19f04fb5d",
+"subtype": "macrohood",
+"name": "Kamrangirchor",
+"name_local": "কামরাঙ্গীরচর",
+"lat": 23.716112,
+"lng": 90.368595
+},
+{
+"id": "825671ec-57c3-4098-be1e-d2ea2fd9f323",
+"subtype": "microhood",
+"name": "Tekerhati",
+"name_local": "টেকেরহাটি",
+"lat": 23.71726,
+"lng": 90.367455
+},
+{
+"id": "8e3e7048-c294-49f7-93f2-185e51de02b1",
+"subtype": "microhood",
+"name": "Jannatbag",
+"name_local": "জান্নাতবাগ",
+"lat": 23.717495,
+"lng": 90.371338
+},
+{
+"id": "f63c4a65-d75d-43f7-9152-675a5a337614",
+"subtype": "microhood",
+"name": "Aminbagh",
+"name_local": "আমিনবাগ",
+"lat": 23.71884,
+"lng": 90.369446
+},
+{
+"id": "856d92e6-ffee-499a-9408-6dfe3887feb2",
+"subtype": "neighborhood",
+"name": "Nilkomol Residential Area",
+"name_local": "নীলকমল আবাসিক এলাকা",
+"lat": 23.718153,
+"lng": 90.37122
+},
+{
+"id": "755e1bab-a1bf-4397-ad74-7bb5cb00e92f",
+"subtype": "microhood",
+"name": "Khalifa Ghat",
+"name_local": "খলিফা ঘাট",
+"lat": 23.718647,
+"lng": 90.372917
+},
+{
+"id": "bcf24184-06d4-49e3-b641-69fc60757183",
+"subtype": "microhood",
+"name": "Rasulpur",
+"name_local": "রসূলপুর",
+"lat": 23.720491,
+"lng": 90.37347
+},
+{
+"id": "97a47115-64bf-4ab4-9291-ef37d7942550",
+"subtype": "microhood",
+"name": "Hasan Nagar",
+"name_local": "হাসান নগর",
+"lat": 23.720722,
+"lng": 90.366531
+},
+{
+"id": "60f4d92f-932a-4387-9ec6-4ec3f26268c0",
+"subtype": "microhood",
+"name": "Munshihati",
+"name_local": "মুন্সিহাটি",
+"lat": 23.720121,
+"lng": 90.363693
+},
+{
+"id": "a50f0d18-206f-4be3-a366-b80fbaa39872",
+"subtype": "microhood",
+"name": "Sultanganj",
+"name_local": "সুলতানগঞ্জ",
+"lat": 23.718565,
+"lng": 90.363052
+},
+{
+"id": "bbbc50a2-514a-4f45-a3be-e577b4193774",
+"subtype": "locality",
+"name": "Pashchim Bamonshur",
+"name_local": "Pashchim Bamonshur",
+"lat": 23.720646,
+"lng": 90.345844
+},
+{
+"id": "74b64588-2c36-4c38-be93-d2255812f6e7",
+"subtype": "locality",
+"name": "Shikaritola",
+"name_local": "শিকারিতলা",
+"lat": 23.719152,
+"lng": 90.347878
+},
+{
+"id": "b8745dd7-d566-44d8-88d6-93bc05b1ef0d",
+"subtype": "locality",
+"name": "Purba Bamonshur",
+"name_local": "Purba Bamonshur",
+"lat": 23.719431,
+"lng": 90.346581
+},
+{
+"id": "947bda1c-bb20-487d-ad27-36298815ccb1",
+"subtype": "locality",
+"name": "Babur Gram",
+"name_local": "Babur Gram",
+"lat": 23.718754,
+"lng": 90.349297
+},
+{
+"id": "cb7802d8-ebae-42f1-91f7-04b0c9e483d1",
+"subtype": "locality",
+"name": "dhaka",
+"name_local": "dhaka",
+"lat": 23.717985,
+"lng": 90.35376
+},
+{
+"id": "24feda4a-9621-4d48-a9bb-34d5f0914c6b",
+"subtype": "microhood",
+"name": "Nabinagar",
+"name_local": "নবীনগর",
+"lat": 23.715773,
+"lng": 90.365425
+},
+{
+"id": "2422c243-efec-4bf7-980e-ef761e3c8fa0",
+"subtype": "microhood",
+"name": "Huzurpara",
+"name_local": "হুজুরপাড়া",
+"lat": 23.712511,
+"lng": 90.365578
+},
+{
+"id": "ba30aeb8-6fea-4873-84cb-935e5c1f731a",
+"subtype": "locality",
+"name": "Kholamura",
+"name_local": "খোলামোড়া",
+"lat": 23.712997,
+"lng": 90.357597
+},
+{
+"id": "d9e4479f-b81d-4971-96fd-2a352f4ccc40",
+"subtype": "locality",
+"name": "Bharalia",
+"name_local": "Bharalia",
+"lat": 23.714792,
+"lng": 90.351982
+},
+{
+"id": "64f65b31-1055-494a-8bbf-99c80a54737c",
+"subtype": "microhood",
+"name": "Madrasapara",
+"name_local": "মাদ্রাসাপাড়া",
+"lat": 23.70907,
+"lng": 90.371269
+},
+{
+"id": "3463afe8-e88e-4b1a-883b-a569579301bd",
+"subtype": "microhood",
+"name": "Ashrafabad",
+"name_local": "আশরাফাবাদ",
+"lat": 23.70945,
+"lng": 90.373363
+},
+{
+"id": "161d6ae1-70d3-4c54-85dd-ae464c59db22",
+"subtype": "neighborhood",
+"name": "Madbor Bazar",
+"name_local": "মাদবর বাজার",
+"lat": 23.709677,
+"lng": 90.377579
+},
+{
+"id": "c7e14955-50bc-4cb2-96f0-683f22239fcc",
+"subtype": "microhood",
+"name": "Mominbag",
+"name_local": "মোমিনবাগ",
+"lat": 23.711185,
+"lng": 90.373566
+},
+{
+"id": "bf16561d-12c4-412b-ae52-6d4a42034fcc",
+"subtype": "microhood",
+"name": "Ali Nagar",
+"name_local": "আলী নগর",
+"lat": 23.714878,
+"lng": 90.36972
+},
+{
+"id": "484fa925-ec5e-44ec-9a73-2399d5c8d7b0",
+"subtype": "microhood",
+"name": "Islam Nagar",
+"name_local": "ইসলাম নগর",
+"lat": 23.713602,
+"lng": 90.374466
+},
+{
+"id": "71dfb338-3794-4f23-a7d8-7148ba1bc10f",
+"subtype": "neighborhood",
+"name": "Rahmatbag",
+"name_local": "রহমতবাগ",
+"lat": 23.712927,
+"lng": 90.379517
+},
+{
+"id": "f2a42bf3-bc0d-4e80-8565-520b8b44d150",
+"subtype": "microhood",
+"name": "Islambag",
+"name_local": "ইসলামবাগ",
+"lat": 23.713678,
+"lng": 90.389282
+},
+{
+"id": "42348dbe-6903-4534-9607-d254ae1ee543",
+"subtype": "neighborhood",
+"name": "Raghunathpur",
+"name_local": "রঘুনাথপুর",
+"lat": 23.711016,
+"lng": 90.385414
+},
+{
+"id": "c8bc6552-6a4c-496f-b707-dcd5af58f10f",
+"subtype": "neighborhood",
+"name": "Comillapara",
+"name_local": "কুমিল্লাপাড়া",
+"lat": 23.711637,
+"lng": 90.379086
+},
+{
+"id": "f5bf88e4-debc-44f1-80ce-c83b341f5b13",
+"subtype": "microhood",
+"name": "Karimbag",
+"name_local": "করিমবাগ",
+"lat": 23.710804,
+"lng": 90.383362
+},
+{
+"id": "0462c948-2d18-492a-86f3-5f87e1deb95e",
+"subtype": "microhood",
+"name": "Noorbagh",
+"name_local": "নূরবাগ",
+"lat": 23.708998,
+"lng": 90.379547
+},
+{
+"id": "3ff82d9a-01dd-4443-8291-de06b42a31b1",
+"subtype": "microhood",
+"name": "Nizambag",
+"name_local": "নিজামবাগ",
+"lat": 23.709238,
+"lng": 90.382263
+},
+{
+"id": "35b8e2cd-df46-4afd-9cb1-e966fbe1a7c4",
+"subtype": "microhood",
+"name": "Muslimbag",
+"name_local": "মুসলিমবাগ",
+"lat": 23.710108,
+"lng": 90.386856
+},
+{
+"id": "5cf195f9-b8d0-4b19-863c-e7fd50e019bb",
+"subtype": "neighborhood",
+"name": "Badamtoli",
+"name_local": "বাদামতলী",
+"lat": 23.708984,
+"lng": 90.404053
+},
+{
+"id": "f4810ee2-5e39-4e49-a1b2-444666fc22ae",
+"subtype": "macrohood",
+"name": "Babu bazar",
+"name_local": "বাবু বাজার",
+"lat": 23.709936,
+"lng": 90.402603
+},
+{
+"id": "92f988a3-8fef-4480-99bc-9f5d7d65ff4c",
+"subtype": "macrohood",
+"name": "Islampur",
+"name_local": "ইসলামপুর",
+"lat": 23.710268,
+"lng": 90.40683
+},
+{
+"id": "c2e5291d-016b-49cb-bf9c-80f6012fb5a5",
+"subtype": "microhood",
+"name": "Shakhari Bazar",
+"name_local": "শাঁখারিবাজার",
+"lat": 23.710157,
+"lng": 90.408813
+},
+{
+"id": "dbfd4af7-8e7f-417b-b5c2-358230fa0515",
+"subtype": "neighborhood",
+"name": "Zindabahar",
+"name_local": "জিন্দাবাহার",
+"lat": 23.71299,
+"lng": 90.405609
+},
+{
+"id": "3169a0e5-fcc0-451b-9921-563d23fa3bba",
+"subtype": "macrohood",
+"name": "Tanti bazar",
+"name_local": "তাঁতি বাজার",
+"lat": 23.712149,
+"lng": 90.407875
+},
+{
+"id": "daa3e456-ab39-41cd-8ae6-7b7986fc0345",
+"subtype": "microhood",
+"name": "Ray Shaheb Bazar",
+"name_local": "রায় সাহেব বাজার",
+"lat": 23.713043,
+"lng": 90.410347
+},
+{
+"id": "559ac9d5-76fd-45cf-b9e8-e049453fa5e3",
+"subtype": "microhood",
+"name": "Noyabazar",
+"name_local": "নয়াবাজার",
+"lat": 23.714748,
+"lng": 90.405777
+},
+{
+"id": "038eb4a2-0895-47e4-95aa-b13b57eca603",
+"subtype": "macrohood",
+"name": "Armanitola",
+"name_local": "আরমানিটোলা",
+"lat": 23.713976,
+"lng": 90.401611
+},
+{
+"id": "65f0e731-9ac8-402d-a852-9f509fa813de",
+"subtype": "microhood",
+"name": "Nolgola",
+"name_local": "নলগোলা",
+"lat": 23.71265,
+"lng": 90.398682
+},
+{
+"id": "ae82c55b-fdcb-4ad4-b861-0f2934ff7953",
+"subtype": "neighborhood",
+"name": "Kamalbag",
+"name_local": "কামালবাগ",
+"lat": 23.712063,
+"lng": 90.39106
+},
+{
+"id": "056d1693-ebdf-4292-9138-fc06ed260e1f",
+"subtype": "microhood",
+"name": "Rahmatganj",
+"name_local": "রহমতগঞ্জ",
+"lat": 23.714056,
+"lng": 90.393051
+},
+{
+"id": "0278e6cc-4ac0-4f84-8fa8-2797f9546df1",
+"subtype": "macrohood",
+"name": "Chawkbazar",
+"name_local": "চকবাজার",
+"lat": 23.715324,
+"lng": 90.395432
+},
+{
+"id": "582d547a-bed8-4a08-9a49-e0cb17f9200a",
+"subtype": "neighborhood",
+"name": "Moulovibazar",
+"name_local": "মৌলভীবাজার",
+"lat": 23.71524,
+"lng": 90.39785
+},
+{
+"id": "7eed1d60-a592-44ff-9522-e178af964ca8",
+"subtype": "neighborhood",
+"name": "Becharam Dewri",
+"name_local": "বেচারাম দেউড়ি",
+"lat": 23.715984,
+"lng": 90.400055
+},
+{
+"id": "ca4ffe87-8a42-44f5-b8c1-6611d2120440",
+"subtype": "neighborhood",
+"name": "Muqim Katra",
+"name_local": "মুকিম কাটরা",
+"lat": 23.716017,
+"lng": 90.39724
+},
+{
+"id": "28fdf1f8-24aa-48f0-9319-97b83b13abee",
+"subtype": "microhood",
+"name": "Begum Bazar",
+"name_local": "বেগম বাজার",
+"lat": 23.717003,
+"lng": 90.398495
+},
+{
+"id": "ced40e37-2863-4175-ba3c-fd583d52152c",
+"subtype": "microhood",
+"name": "Churihatta",
+"name_local": "চুড়িহাট্টা",
+"lat": 23.717318,
+"lng": 90.394371
+},
+{
+"id": "4bdd7c4b-02c9-4840-be25-2e201e13ac39",
+"subtype": "microhood",
+"name": "Khaze Dewan",
+"name_local": "খাজে দেওয়ান",
+"lat": 23.719957,
+"lng": 90.391731
+},
+{
+"id": "137d7840-ee6d-4c78-8a17-2a3e404527ee",
+"subtype": "microhood",
+"name": "Kayettuli",
+"name_local": "কায়েতটুলি",
+"lat": 23.720324,
+"lng": 90.400661
+},
+{
+"id": "73860e58-1bb2-4fd1-89ef-efaf1d930827",
+"subtype": "microhood",
+"name": "Sat Rawza",
+"name_local": "সাত রওজা",
+"lat": 23.719698,
+"lng": 90.399403
+},
+{
+"id": "348e02bf-d833-40a8-87ff-35bc4e0cad30",
+"subtype": "microhood",
+"name": "Shikkatuli",
+"name_local": "সিক্কাটুলি",
+"lat": 23.718767,
+"lng": 90.405182
+},
+{
+"id": "f4566f22-f10c-4ae9-9253-5ab326ca8aea",
+"subtype": "neighborhood",
+"name": "Alu Bazar",
+"name_local": "আলু বাজার",
+"lat": 23.720018,
+"lng": 90.408371
+},
+{
+"id": "ab88dfa8-eaa8-4172-8ab4-b002c7e1c72d",
+"subtype": "microhood",
+"name": "Nazira Bazar",
+"name_local": "নাজিরা বাজার",
+"lat": 23.719164,
+"lng": 90.407387
+},
+{
+"id": "6d78f2b5-30b9-46bb-a20d-a0e8ac99e940",
+"subtype": "macrohood",
+"name": "Nawabpur",
+"name_local": "নবাবপুর",
+"lat": 23.716879,
+"lng": 90.411804
+},
+{
+"id": "1c361cef-6697-476c-b014-e33e7d2f7225",
+"subtype": "macrohood",
+"name": "Bongshal",
+"name_local": "বংশাল",
+"lat": 23.717606,
+"lng": 90.406639
+},
+{
+"id": "432840d3-a4fd-404d-9404-a81b696e70c4",
+"subtype": "neighborhood",
+"name": "Mahuttuli",
+"name_local": "মাহুৎটুলী",
+"lat": 23.717237,
+"lng": 90.402008
+},
+{
+"id": "c268716f-dd09-4f56-9446-409f39df3a5b",
+"subtype": "microhood",
+"name": "Koshaituli",
+"name_local": "কসাইটুলী",
+"lat": 23.716396,
+"lng": 90.403748
+},
+{
+"id": "44f6fb2a-46b5-4c07-bf4e-1e7888124280",
+"subtype": "microhood",
+"name": "Malitola",
+"name_local": "মালিটোলা",
+"lat": 23.715004,
+"lng": 90.410034
+},
+{
+"id": "5935ef7e-2b93-42ec-a0f8-3ea90a15bd56",
+"subtype": "macrohood",
+"name": "Wari",
+"name_local": "ওয়ারী",
+"lat": 23.718658,
+"lng": 90.415405
+},
+{
+"id": "6b3081db-d36b-4c27-9932-b662ac918c67",
+"subtype": "microhood",
+"name": "Thatari Bazar",
+"name_local": "ঠাটারী বাজার",
+"lat": 23.720755,
+"lng": 90.413158
+},
+{
+"id": "fa3d5a44-4906-4ff3-967a-f153722dc8e1",
+"subtype": "macrohood",
+"name": "Tikatuli",
+"name_local": "টিকাটুলি",
+"lat": 23.718977,
+"lng": 90.424007
+},
+{
+"id": "232560af-e979-4b75-9da7-28a34f3e55de",
+"subtype": "macrohood",
+"name": "Golapbag",
+"name_local": "গোলাপবাগ",
+"lat": 23.718628,
+"lng": 90.428955
+},
+{
+"id": "17b1e2ad-6862-4092-8954-81d2a56f6e26",
+"subtype": "neighborhood",
+"name": "Kazirbag",
+"name_local": "কাজিরবাগ",
+"lat": 23.720055,
+"lng": 90.430187
+},
+{
+"id": "ed96539a-75d1-44ea-9386-5ebbf360559c",
+"subtype": "microhood",
+"name": "Dholpur",
+"name_local": "ধলপুর",
+"lat": 23.716724,
+"lng": 90.433491
+},
+{
+"id": "3d37c5d7-77df-48ea-9236-88443213b603",
+"subtype": "microhood",
+"name": "North Jatrabari",
+"name_local": "উত্তর যাত্রাবাড়ী",
+"lat": 23.712286,
+"lng": 90.434387
+},
+{
+"id": "a205298a-7cd9-4f92-a657-b77578d393c5",
+"subtype": "microhood",
+"name": "Karatitola",
+"name_local": "করাতিটোলা",
+"lat": 23.712694,
+"lng": 90.425499
+},
+{
+"id": "eb8385d6-2135-4344-a20b-529a14fd9976",
+"subtype": "macrohood",
+"name": "Saydabad",
+"name_local": "সায়দাবাদ",
+"lat": 23.713516,
+"lng": 90.427956
+},
+{
+"id": "a296d7b3-0fcb-47e6-be7e-d120b488460a",
+"subtype": "macrohood",
+"name": "Narinda",
+"name_local": "নারিন্দা",
+"lat": 23.712282,
+"lng": 90.418655
+},
+{
+"id": "773b6160-ffe3-4c1b-a5b0-a5f825b51dc5",
+"subtype": "microhood",
+"name": "Swamibag",
+"name_local": "স্বামীবাগ",
+"lat": 23.713394,
+"lng": 90.423592
+},
+{
+"id": "efaae1da-816e-4c49-a5bc-74dd753a11d7",
+"subtype": "neighborhood",
+"name": "Rishipara",
+"name_local": "ঋষিপাড়া",
+"lat": 23.711716,
+"lng": 90.421371
+},
+{
+"id": "c3282411-dd79-4426-ace8-21a41f21554d",
+"subtype": "microhood",
+"name": "Koltabazar",
+"name_local": "কলতাবাজার",
+"lat": 23.711904,
+"lng": 90.413376
+},
+{
+"id": "ecc92fed-4482-4a3f-a234-077e8a13d28a",
+"subtype": "microhood",
+"name": "Dholaikhal",
+"name_local": "ধোলাইখাল",
+"lat": 23.710274,
+"lng": 90.417255
+},
+{
+"id": "2627a19a-7d35-42f6-ba42-e1758e2ed7a5",
+"subtype": "macrohood",
+"name": "Dayaganj",
+"name_local": "দয়াগঞ্জ",
+"lat": 23.710443,
+"lng": 90.424644
+},
+{
+"id": "267e581f-d5f7-4e5f-ad40-bc803f0ddcc4",
+"subtype": "macrohood",
+"name": "Jatrabari",
+"name_local": "যাত্রাবাড়ী",
+"lat": 23.709396,
+"lng": 90.4338
+},
+{
+"id": "6ec2d606-57e3-4fb4-b349-5480f235af0e",
+"subtype": "macrohood",
+"name": "Kajla",
+"name_local": "কাজলা",
+"lat": 23.711159,
+"lng": 90.443504
+},
+{
+"id": "58e6c719-7f85-4166-9e92-dcc76e8ab118",
+"subtype": "neighborhood",
+"name": "Samadnagar",
+"name_local": "সামাদনগর",
+"lat": 23.714209,
+"lng": 90.447475
+},
+{
+"id": "b3e2ccbf-dcf3-462d-bcba-5f7976ef6f37",
+"subtype": "neighborhood",
+"name": "Mridhabari",
+"name_local": "মৃধাবাড়ী",
+"lat": 23.712618,
+"lng": 90.453419
+},
+{
+"id": "c0f7629d-8bb4-4e92-b039-c806b9c6bfd6",
+"subtype": "microhood",
+"name": "Kazirgaon",
+"name_local": "কাজীরগাঁও",
+"lat": 23.710655,
+"lng": 90.450607
+},
+{
+"id": "9fe61f88-7308-461d-85ad-4877e9a3a7cd",
+"subtype": "microhood",
+"name": "Konapara",
+"name_local": "কোনাপাড়া",
+"lat": 23.715824,
+"lng": 90.467297
+},
+{
+"id": "438eca35-6da2-4002-9ca3-54d12a3a45d0",
+"subtype": "macrohood",
+"name": "Paradogar",
+"name_local": "পাড়াডোগার",
+"lat": 23.715046,
+"lng": 90.472412
+},
+{
+"id": "331d8518-4680-48a0-96c3-076485767de8",
+"subtype": "microhood",
+"name": "East Maniknagar",
+"name_local": "পূর্ব মানিকনগর",
+"lat": 23.723694,
+"lng": 90.436787
+},
+{
+"id": "35626954-b41a-4974-ab29-7bda81fab414",
+"subtype": "neighborhood",
+"name": "Balur Math",
+"name_local": "বালুর মাঠ",
+"lat": 23.723543,
+"lng": 90.438892
+},
+{
+"id": "e503047c-ee82-4f53-a977-eb7a862c5cf2",
+"subtype": "microhood",
+"name": "Block C",
+"name_local": "ব্লক সি",
+"lat": 23.72611,
+"lng": 90.450661
+},
+{
+"id": "d4947813-e17c-4cc2-b29c-486f4aa499bd",
+"subtype": "microhood",
+"name": "Block D",
+"name_local": "ব্লক ডি",
+"lat": 23.727074,
+"lng": 90.454414
+},
+{
+"id": "8d9a6e88-d19b-49df-9e9e-949acd9f68fa",
+"subtype": "microhood",
+"name": "Dharmikpara",
+"name_local": "ধার্মিকপাড়া",
+"lat": 23.721214,
+"lng": 90.46994
+},
+{
+"id": "76c92742-1202-4439-ab64-74d1b046dc4a",
+"subtype": "locality",
+"name": "Choto Paity",
+"name_local": "Choto Paity",
+"lat": 23.722151,
+"lng": 90.477379
+},
+{
+"id": "b196a026-ea4c-425f-85f5-e82213a789f0",
+"subtype": "macrohood",
+"name": "Paity",
+"name_local": "পাইটি",
+"lat": 23.725388,
+"lng": 90.480709
+},
+{
+"id": "bfcfe709-6f2f-4ad1-9b55-0c2d3cbbd04f",
+"subtype": "locality",
+"name": "West Para Paity",
+"name_local": "Paschim Para paity",
+"lat": 23.728618,
+"lng": 90.478821
+},
+{
+"id": "c0484afa-b627-471a-a1a7-bd0d63cd3534",
+"subtype": "locality",
+"name": "East Para, Paity",
+"name_local": "Purba Para Paity",
+"lat": 23.730026,
+"lng": 90.481674
+},
+{
+"id": "7cdcb809-337a-4bb1-ae15-1058a4faea65",
+"subtype": "microhood",
+"name": "Block E",
+"name_local": "ব্লক ই",
+"lat": 23.731009,
+"lng": 90.453995
+},
+{
+"id": "7f9ceea8-ffdd-4be3-a938-f1d8c01816e6",
+"subtype": "microhood",
+"name": "Block H",
+"name_local": "ব্লক এইচ",
+"lat": 23.731331,
+"lng": 90.458282
+},
+{
+"id": "c8520f77-ac15-42db-a3cb-8ce1fa4b4582",
+"subtype": "microhood",
+"name": "Block G",
+"name_local": "ব্লক জি",
+"lat": 23.729733,
+"lng": 90.456528
+},
+{
+"id": "9847f883-ef8f-4672-9808-f027da95f297",
+"subtype": "microhood",
+"name": "Block F",
+"name_local": "ব্লক এফ",
+"lat": 23.729,
+"lng": 90.453976
+},
+{
+"id": "deacf997-0668-472b-8228-3ac53e536339",
+"subtype": "macrohood",
+"name": "Green Model Town",
+"name_local": "গ্রীন মডেল টাউন",
+"lat": 23.728016,
+"lng": 90.451286
+},
+{
+"id": "88423aab-60b7-47bf-86ba-6b8513378f4c",
+"subtype": "microhood",
+"name": "Block A",
+"name_local": "ব্লক এ",
+"lat": 23.727564,
+"lng": 90.447998
+},
+{
+"id": "e229f57d-72ca-4645-bd8f-996f2b66e7b9",
+"subtype": "microhood",
+"name": "Block B",
+"name_local": "ব্লক বি",
+"lat": 23.729519,
+"lng": 90.450603
+},
+{
+"id": "e5500e25-fc68-4f08-af0c-727f59bfa1e1",
+"subtype": "microhood",
+"name": "South Manda",
+"name_local": "দক্ষিণ মান্ডা",
+"lat": 23.72843,
+"lng": 90.441254
+},
+{
+"id": "69a08c09-3f7b-4fca-b663-3438472ef276",
+"subtype": "macrohood",
+"name": "Manda",
+"name_local": "মান্ডা",
+"lat": 23.729967,
+"lng": 90.440041
+},
+{
+"id": "36fc69a1-e362-41e9-a47f-227b233cb4ff",
+"subtype": "microhood",
+"name": "North Manda",
+"name_local": "উত্তর মান্ডা",
+"lat": 23.731267,
+"lng": 90.439308
+},
+{
+"id": "84b28ec8-b5b9-4a1b-b468-31bf44b92797",
+"subtype": "microhood",
+"name": "North Mugda",
+"name_local": "উত্তর মুগদা",
+"lat": 23.732395,
+"lng": 90.432514
+},
+{
+"id": "c5924734-aee8-45df-8e70-c2b1afc8eb31",
+"subtype": "microhood",
+"name": "Madinabag",
+"name_local": "মদীনাবাগ",
+"lat": 23.73049,
+"lng": 90.434784
+},
+{
+"id": "c141cd25-2c51-4e49-9a18-e265943433bd",
+"subtype": "macrohood",
+"name": "Kamalapur",
+"name_local": "কমলাপুর",
+"lat": 23.730404,
+"lng": 90.424805
+},
+{
+"id": "9dc81e22-290a-400b-8089-d2fc8bd6fb85",
+"subtype": "neighborhood",
+"name": "Sabujkanon",
+"name_local": "সবুজকানন",
+"lat": 23.733221,
+"lng": 90.429077
+},
+{
+"id": "2641c9e7-e88f-4dff-849f-96b36b49b15a",
+"subtype": "macrohood",
+"name": "Fakirapool",
+"name_local": "ফকিরাপুল",
+"lat": 23.733122,
+"lng": 90.417206
+},
+{
+"id": "5fe4708d-32b6-46b9-ade6-3149fab52ba1",
+"subtype": "microhood",
+"name": "Arambag",
+"name_local": "আরামবাগ",
+"lat": 23.730152,
+"lng": 90.419937
+},
+{
+"id": "12fea473-7cd6-4238-8644-682c866ab9b1",
+"subtype": "macrohood",
+"name": "Motijheel",
+"name_local": "মতিঝিল",
+"lat": 23.727259,
+"lng": 90.421192
+},
+{
+"id": "5e3f741f-50c5-4d2a-8003-6f40e451d66a",
+"subtype": "neighborhood",
+"name": "Jannatbag",
+"name_local": "জান্নাতবাগ",
+"lat": 23.7299,
+"lng": 90.433159
+},
+{
+"id": "1c62e5f3-ac68-46e6-9838-d104f0537fb4",
+"subtype": "macrohood",
+"name": "Mugda",
+"name_local": "মুগদা",
+"lat": 23.729124,
+"lng": 90.433571
+},
+{
+"id": "9f6d1ae8-011e-4704-a450-11804fb4f831",
+"subtype": "microhood",
+"name": "South Mugda",
+"name_local": "দক্ষিণ মুগদা",
+"lat": 23.727259,
+"lng": 90.431053
+},
+{
+"id": "b73f0d2f-180f-4a02-99d7-44f25aa20d31",
+"subtype": "neighborhood",
+"name": "Khalpar",
+"name_local": "খালপাড়",
+"lat": 23.725697,
+"lng": 90.434998
+},
+{
+"id": "d2fc834f-3eb3-49ad-afd4-1dfad3840ac3",
+"subtype": "neighborhood",
+"name": "Shantidhara Society",
+"name_local": "শান্তিধারা সোসাইটি",
+"lat": 23.725834,
+"lng": 90.433121
+},
+{
+"id": "11fe657c-7517-495e-863d-5da95082048b",
+"subtype": "microhood",
+"name": "South Kamalapur",
+"name_local": "দক্ষিণ কমলাপুর",
+"lat": 23.726532,
+"lng": 90.424637
+},
+{
+"id": "226849d1-4666-42da-8fc8-12c614b6335a",
+"subtype": "neighborhood",
+"name": "Titipara",
+"name_local": "টিটিপাড়া",
+"lat": 23.724669,
+"lng": 90.427807
+},
+{
+"id": "7d052333-7e89-48b0-8e1c-62955e793a6c",
+"subtype": "neighborhood",
+"name": "Anondodhara",
+"name_local": "আনন্দধারা",
+"lat": 23.72563,
+"lng": 90.431068
+},
+{
+"id": "9c3b7f5e-9e3a-4b38-bc5c-7957980767f4",
+"subtype": "microhood",
+"name": "North Maniknagar",
+"name_local": "উত্তর মানিকনগর",
+"lat": 23.725437,
+"lng": 90.433311
+},
+{
+"id": "4db197c8-16b6-4fc7-badc-c8132429661a",
+"subtype": "macrohood",
+"name": "Maniknagar",
+"name_local": "মানিকনগর",
+"lat": 23.723152,
+"lng": 90.432865
+},
+{
+"id": "72a6eed9-85cd-49cc-bae3-8aa34879b453",
+"subtype": "neighborhood",
+"name": "Pukurpar",
+"name_local": "পুকুরপাড়",
+"lat": 23.723043,
+"lng": 90.43187
+},
+{
+"id": "d03a32fe-dd34-4466-9920-2a466a7f60a7",
+"subtype": "macrohood",
+"name": "Gopibag",
+"name_local": "গোপীবাগ",
+"lat": 23.721819,
+"lng": 90.425064
+},
+{
+"id": "66384bfc-c967-41a1-b042-87f6dce71452",
+"subtype": "neighborhood",
+"name": "Bank Colony",
+"name_local": "ব্যাংক কলোনী",
+"lat": 23.722914,
+"lng": 90.423359
+},
+{
+"id": "1c55d9d6-7455-4897-b639-7c610c6a8cf7",
+"subtype": "neighborhood",
+"name": "Kaptan Bazar",
+"name_local": "কাপ্তান বাজার",
+"lat": 23.722298,
+"lng": 90.413116
+},
+{
+"id": "ddc76f6a-9c6d-4c34-9268-54006738bdf2",
+"subtype": "microhood",
+"name": "Dilkusha",
+"name_local": "দিলকুশা",
+"lat": 23.727161,
+"lng": 90.417664
+},
+{
+"id": "8d794df3-b8da-4660-a48f-5a852c36bcef",
+"subtype": "microhood",
+"name": "Prottasha Chottor",
+"name_local": "প্রত্যাশা চত্বর",
+"lat": 23.724424,
+"lng": 90.404869
+},
+{
+"id": "f7a3aa55-5a8a-463e-a248-ac62066735b8",
+"subtype": "microhood",
+"name": "Fulbaria",
+"name_local": "ফুলবাড়িয়া",
+"lat": 23.724741,
+"lng": 90.405876
+},
+{
+"id": "ee5d3aba-3797-4d85-8846-d70989e451d4",
+"subtype": "macrohood",
+"name": "Gulistan",
+"name_local": "গুলিস্তান",
+"lat": 23.724905,
+"lng": 90.412075
+},
+{
+"id": "30605895-b737-4ae3-ada8-20d403d0f87c",
+"subtype": "microhood",
+"name": "Siddik Bazar",
+"name_local": "সিদ্দিক বাজার",
+"lat": 23.721804,
+"lng": 90.408241
+},
+{
+"id": "3028dd2f-f95d-4fe2-896c-6f3733b2f9bf",
+"subtype": "neighborhood",
+"name": "Anandabazar",
+"name_local": "আনন্দবাজার",
+"lat": 23.723894,
+"lng": 90.403908
+},
+{
+"id": "4b37b0f2-4352-4c47-9685-02ff58ff30cc",
+"subtype": "microhood",
+"name": "Nimtali",
+"name_local": "নিমতলী",
+"lat": 23.723457,
+"lng": 90.401871
+},
+{
+"id": "6b4501cf-48a0-4cce-b20e-7b4e497c54e5",
+"subtype": "neighborhood",
+"name": "Chankharpul",
+"name_local": "চানখারপুল",
+"lat": 23.723133,
+"lng": 90.399895
+},
+{
+"id": "4f5f8b5a-5c2b-4f9d-9572-0986676164fe",
+"subtype": "macrohood",
+"name": "Bokshibazar",
+"name_local": "বকশীবাজার",
+"lat": 23.721821,
+"lng": 90.39497
+},
+{
+"id": "45a22e9d-87f0-47a1-9ae0-0f15440a8f63",
+"subtype": "microhood",
+"name": "Doyel Chottor",
+"name_local": "দোয়েল চত্বর",
+"lat": 23.727978,
+"lng": 90.400299
+},
+{
+"id": "d89d33fe-5369-4411-990e-ff0064e58de8",
+"subtype": "microhood",
+"name": "Shikkha Chattar",
+"name_local": "শিক্ষা চত্বর",
+"lat": 23.728333,
+"lng": 90.403904
+},
+{
+"id": "30eb6140-b3b7-4169-a797-0deeb4a60418",
+"subtype": "macrohood",
+"name": "Paltan",
+"name_local": "পল্টন",
+"lat": 23.731754,
+"lng": 90.411423
+},
+{
+"id": "0243e7e4-5d2b-43b8-8ffb-c69d24c42a25",
+"subtype": "microhood",
+"name": "DUS",
+"name_local": "DUS",
+"lat": 23.732489,
+"lng": 90.39521
+},
+{
+"id": "c3bfd142-0ca2-45d4-bbdb-bf87bd4807ef",
+"subtype": "macrohood",
+"name": "Segunbagicha",
+"name_local": "সেগুনবাগিচা",
+"lat": 23.734034,
+"lng": 90.407669
+},
+{
+"id": "432940d5-9471-4f42-8dbe-e6bd78c18916",
+"subtype": "microhood",
+"name": "Bijoynagar",
+"name_local": "বিজয়নগর",
+"lat": 23.734951,
+"lng": 90.410576
+},
+{
+"id": "1b1256c5-bc84-44c7-b746-48dbee5ae4e9",
+"subtype": "microhood",
+"name": "Kakrail",
+"name_local": "কাকরাইল",
+"lat": 23.738539,
+"lng": 90.407143
+},
+{
+"id": "cc50d261-2592-4631-b906-f3bf729ad0e7",
+"subtype": "macrohood",
+"name": "Shahbag",
+"name_local": "শাহবাগ",
+"lat": 23.737337,
+"lng": 90.396179
+},
+{
+"id": "0fbffc25-1a37-4893-9897-48f4bffa3828",
+"subtype": "microhood",
+"name": "Poribag",
+"name_local": "পরিবাগ",
+"lat": 23.742125,
+"lng": 90.394707
+},
+{
+"id": "e93c98e5-26ac-4850-9bd7-8ce586e8ff49",
+"subtype": "microhood",
+"name": "Hatirpul",
+"name_local": "হাতিরপুল",
+"lat": 23.741047,
+"lng": 90.390987
+},
+{
+"id": "46395cdf-a2bb-4a9a-9cf8-72495e8869c4",
+"subtype": "microhood",
+"name": "Eskaton Garden",
+"name_local": "ইস্কাটন গার্ডেন",
+"lat": 23.74526,
+"lng": 90.399555
+},
+{
+"id": "2542dd60-e2fe-4d14-91b2-a0208cb7fed2",
+"subtype": "neighborhood",
+"name": "Sobji Bagan",
+"name_local": "সবজি বাগান",
+"lat": 23.744013,
+"lng": 90.400673
+},
+{
+"id": "9c292e2d-c9ca-489c-97c3-27fe50a9fbc4",
+"subtype": "macrohood",
+"name": "Shiddheswari",
+"name_local": "সিদ্ধেশ্বরী",
+"lat": 23.744394,
+"lng": 90.410469
+},
+{
+"id": "f65e3eff-59f7-469a-976c-b2fb48442e02",
+"subtype": "macrohood",
+"name": "Ramna",
+"name_local": "রমনা",
+"lat": 23.739855,
+"lng": 90.40226
+},
+{
+"id": "88912e3d-2bb7-43e1-8c55-65d1fc11348a",
+"subtype": "macrohood",
+"name": "Rajarbag",
+"name_local": "রাজারবাগ",
+"lat": 23.739595,
+"lng": 90.417107
+},
+{
+"id": "d4dbaabc-7ea9-45af-b9fa-a3424662ffe7",
+"subtype": "macrohood",
+"name": "Shahjahanpur",
+"name_local": "শাহজাহানপুর",
+"lat": 23.740742,
+"lng": 90.424019
+},
+{
+"id": "e2071d9b-4572-4c67-93f1-b6939c1db8c2",
+"subtype": "neighborhood",
+"name": "Shahjahanpur Railway Colony",
+"name_local": "শাহজাহানপুর রেলওয়ে কলোনি",
+"lat": 23.741865,
+"lng": 90.423958
+},
+{
+"id": "3d0020bb-8eb9-45c0-a57d-059b87a1f79b",
+"subtype": "neighborhood",
+"name": "Momenbagh",
+"name_local": "মোমেনবাগ",
+"lat": 23.742397,
+"lng": 90.418121
+},
+{
+"id": "c174ae13-8491-42c4-9ddd-ae667adce779",
+"subtype": "neighborhood",
+"name": "Chamelibag",
+"name_local": "চামেলিবাগ",
+"lat": 23.741808,
+"lng": 90.413376
+},
+{
+"id": "362a891c-028c-420e-abc0-b0b202445395",
+"subtype": "microhood",
+"name": "Shantibagh",
+"name_local": "শান্তিবাগ",
+"lat": 23.74449,
+"lng": 90.418259
+},
+{
+"id": "92375979-c81d-4819-be94-80fb99f60d43",
+"subtype": "microhood",
+"name": "North Shahjahanpur",
+"name_local": "উত্তর শাহজাহানপুর",
+"lat": 23.744674,
+"lng": 90.423164
+},
+{
+"id": "09a577cf-cd7a-41dd-b65c-bf6156522396",
+"subtype": "microhood",
+"name": "Shahidbagh",
+"name_local": "শহীদবাগ",
+"lat": 23.742638,
+"lng": 90.419529
+},
+{
+"id": "7a119ed9-4dc7-48ed-98dc-e5a6787d0a24",
+"subtype": "microhood",
+"name": "North Bashabo",
+"name_local": "উত্তর বাসাবো",
+"lat": 23.74325,
+"lng": 90.429504
+},
+{
+"id": "38d69af8-ecfc-4b77-8db7-50060ce459f8",
+"subtype": "microhood",
+"name": "South Goran",
+"name_local": "দক্ষিণ গোড়ান",
+"lat": 23.74361,
+"lng": 90.43504
+},
+{
+"id": "45253324-383d-412d-866a-0962a50c81a9",
+"subtype": "neighborhood",
+"name": "Chhayabithi",
+"name_local": "ছায়াবিথি",
+"lat": 23.741976,
+"lng": 90.434784
+},
+{
+"id": "942e1f02-3ba6-4a84-9eea-b80155f0ed7b",
+"subtype": "microhood",
+"name": "Middle Bashabo",
+"name_local": "মধ্য বাসাবো",
+"lat": 23.741543,
+"lng": 90.431938
+},
+{
+"id": "94ae903a-b0be-4765-a04d-56d597a68f8b",
+"subtype": "macrohood",
+"name": "Bashabo",
+"name_local": "বাসাবো",
+"lat": 23.740549,
+"lng": 90.433342
+},
+{
+"id": "544ff3e2-cac2-4f91-85be-b81930d9bfaa",
+"subtype": "microhood",
+"name": "Kodomtola",
+"name_local": "কদমতলা",
+"lat": 23.736532,
+"lng": 90.435242
+},
+{
+"id": "9a0d3ab2-8fcd-4ccf-9eca-4aae5f2552f1",
+"subtype": "microhood",
+"name": "Sabujbag",
+"name_local": "সবুজবাগ",
+"lat": 23.737244,
+"lng": 90.429352
+},
+{
+"id": "17fd1a8b-36c7-45ad-834c-2ffc11c6621e",
+"subtype": "microhood",
+"name": "South Bashabo",
+"name_local": "দক্ষিণ বাসাবো",
+"lat": 23.738634,
+"lng": 90.430099
+},
+{
+"id": "7387d8f1-32f0-438f-8d39-92f6dc20fe64",
+"subtype": "microhood",
+"name": "South Shahjahanpur",
+"name_local": "দক্ষিণ শাহজাহানপুর",
+"lat": 23.738503,
+"lng": 90.423882
+},
+{
+"id": "7389d134-bdf8-40d7-b484-9fb0c7dfbba4",
+"subtype": "macrohood",
+"name": "Shantinagar",
+"name_local": "শান্তিনগর",
+"lat": 23.738537,
+"lng": 90.41391
+},
+{
+"id": "1315b078-d490-4dab-b892-b79d157fb896",
+"subtype": "microhood",
+"name": "Noya Paltan",
+"name_local": "নয়া পল্টন",
+"lat": 23.73505,
+"lng": 90.415367
+},
+{
+"id": "02630a17-097b-4f83-9086-c4236ce46420",
+"subtype": "neighborhood",
+"name": "Mayakanon",
+"name_local": "মায়াকানন",
+"lat": 23.734879,
+"lng": 90.430099
+},
+{
+"id": "8f17ff54-501b-4165-b99a-a5490a88fd9f",
+"subtype": "microhood",
+"name": "Ahmadbag",
+"name_local": "আহমদবাগ",
+"lat": 23.735605,
+"lng": 90.432167
+},
+{
+"id": "95a6b0da-3c22-4451-8f34-d2ad009cb59f",
+"subtype": "macrohood",
+"name": "Rajarbag",
+"name_local": "রাজারবাগ",
+"lat": 23.735828,
+"lng": 90.440811
+},
+{
+"id": "5a9a722b-068a-4728-8aaf-4ea813526bff",
+"subtype": "microhood",
+"name": "East Bashabo",
+"name_local": "পূর্ব বাসাবো",
+"lat": 23.739328,
+"lng": 90.437527
+},
+{
+"id": "a121302b-fe10-460b-a9a4-76e5a3f8882d",
+"subtype": "neighborhood",
+"name": "Kushumbagh",
+"name_local": "কুসুমবাগ",
+"lat": 23.736727,
+"lng": 90.445084
+},
+{
+"id": "f7784385-9e0c-4240-89c0-b21567629f7c",
+"subtype": "neighborhood",
+"name": "Shahibag",
+"name_local": "শাহীবাগ",
+"lat": 23.738518,
+"lng": 90.450893
+},
+{
+"id": "1c93cfcd-4a88-41b8-b8fb-5d8a86e98a48",
+"subtype": "microhood",
+"name": "Manikdia",
+"name_local": "মানিকদিয়া",
+"lat": 23.738668,
+"lng": 90.456886
+},
+{
+"id": "5c8fa54a-23ff-4b02-bf5c-f7333b1e7021",
+"subtype": "microhood",
+"name": "Begunbari",
+"name_local": "বেগুনবাড়ী",
+"lat": 23.735895,
+"lng": 90.449299
+},
+{
+"id": "8275d94d-93be-4c5f-8bf9-148bae63b1d9",
+"subtype": "microhood",
+"name": "Block M",
+"name_local": "ব্লক এম",
+"lat": 23.733997,
+"lng": 90.454437
+},
+{
+"id": "5b3fa88f-5354-477f-849e-0f5f861d93a9",
+"subtype": "microhood",
+"name": "Block N",
+"name_local": "ব্লক এন",
+"lat": 23.734116,
+"lng": 90.456947
+},
+{
+"id": "b0404fe5-2901-491d-abba-2443f2c358df",
+"subtype": "macrohood",
+"name": "Amulia",
+"name_local": "আমুলিয়া",
+"lat": 23.736652,
+"lng": 90.478752
+},
+{
+"id": "197229b1-8370-472f-8653-5739d8067fd2",
+"subtype": "microhood",
+"name": "East Nandipara",
+"name_local": "পূর্ব নন্দিপাড়া",
+"lat": 23.744865,
+"lng": 90.453026
+},
+{
+"id": "02fa98f9-ab75-4ffe-96db-0c2b4c93b739",
+"subtype": "macrohood",
+"name": "Dakkhingaon",
+"name_local": "দক্ষিণগাঁও",
+"lat": 23.742413,
+"lng": 90.448444
+},
+{
+"id": "4bcb7685-c874-49ab-b786-29c5785dea65",
+"subtype": "neighborhood",
+"name": "Baganbari",
+"name_local": "বাগানবাড়ি",
+"lat": 23.739557,
+"lng": 90.440643
+},
+{
+"id": "498cea44-6340-428d-baa2-7ec113ad6334",
+"subtype": "microhood",
+"name": "South Madartek",
+"name_local": "দক্ষিণ মাদারটেক",
+"lat": 23.741507,
+"lng": 90.440483
+},
+{
+"id": "26a21c57-4e6a-4f91-88d0-e5f658837c1e",
+"subtype": "macrohood",
+"name": "Madartek",
+"name_local": "মাদারটেক",
+"lat": 23.743099,
+"lng": 90.43998
+},
+{
+"id": "1e030f9f-431a-47e5-b77f-04a0a71bc383",
+"subtype": "microhood",
+"name": "East Madartek",
+"name_local": "পূর্ব মাদারটেক",
+"lat": 23.744411,
+"lng": 90.44154
+},
+{
+"id": "849847f2-9017-4832-ab47-f7784704953f",
+"subtype": "microhood",
+"name": "North Madartek",
+"name_local": "উত্তর মাদারটেক",
+"lat": 23.746536,
+"lng": 90.439121
+},
+{
+"id": "697d5594-2dd3-4236-97b9-a1bf3b16d7a5",
+"subtype": "neighborhood",
+"name": "Elahibag",
+"name_local": "এলাহিবাগ",
+"lat": 23.745632,
+"lng": 90.440308
+},
+{
+"id": "e05ecea2-0a8c-4ed2-a8ef-074a91be7cdf",
+"subtype": "microhood",
+"name": "West Nandipara",
+"name_local": "পশ্চিম নন্দিপাড়া",
+"lat": 23.748499,
+"lng": 90.444504
+},
+{
+"id": "111e1325-1679-4dfb-bcb5-0cdedb42846b",
+"subtype": "microhood",
+"name": "East Goran",
+"name_local": "পূর্ব গোড়ান",
+"lat": 23.748199,
+"lng": 90.436531
+},
+{
+"id": "94d71e21-2574-466d-a762-7c7552985ab5",
+"subtype": "neighborhood",
+"name": "Newajbag",
+"name_local": "নেওয়াজবাগ",
+"lat": 23.747578,
+"lng": 90.457039
+},
+{
+"id": "f5f1baf9-72c3-4825-98d0-fa6139dc8a00",
+"subtype": "macrohood",
+"name": "Nandipara",
+"name_local": "নন্দিপাড়া",
+"lat": 23.747635,
+"lng": 90.448128
+},
+{
+"id": "8acb6028-7343-4c48-9163-708c34ec43c7",
+"subtype": "microhood",
+"name": "Middle Nandipara",
+"name_local": "মধ্য নন্দিপাড়া",
+"lat": 23.746189,
+"lng": 90.448135
+},
+{
+"id": "07df221a-d964-4392-aa40-a334423a39aa",
+"subtype": "neighborhood",
+"name": "Surujbag",
+"name_local": "সুরুজবাগ",
+"lat": 23.745756,
+"lng": 90.454758
+},
+{
+"id": "dd72dc5d-eba0-4412-8241-67e2fe3cd95f",
+"subtype": "microhood",
+"name": "Sheikher Jayga",
+"name_local": "শেখের জায়গা",
+"lat": 23.747036,
+"lng": 90.463245
+},
+{
+"id": "b2a008c1-3f45-43bd-b995-f9a6e443bcf3",
+"subtype": "neighborhood",
+"name": "Nagdarpar",
+"name_local": "নাগদারপাড়",
+"lat": 23.750126,
+"lng": 90.463139
+},
+{
+"id": "58519da6-e7a4-4731-af95-43d2b02a47e4",
+"subtype": "locality",
+"name": "Nasirabad",
+"name_local": "নাসিরাবাদ",
+"lat": 23.756634,
+"lng": 90.465538
+},
+{
+"id": "a8059421-582a-44ff-9a37-9e69c6b2e516",
+"subtype": "macrohood",
+"name": "Trimohani",
+"name_local": "ত্রিমোহনী",
+"lat": 23.755751,
+"lng": 90.455513
+},
+{
+"id": "4502b6c6-ebc4-4678-a18a-d8a25baeb06e",
+"subtype": "microhood",
+"name": "Rasulbag",
+"name_local": "রসুলবাগ",
+"lat": 23.754187,
+"lng": 90.447327
+},
+{
+"id": "0f084807-8435-42f8-858f-6f53b966e936",
+"subtype": "macrohood",
+"name": "South Banasree",
+"name_local": "দক্ষিণ বনশ্রী",
+"lat": 23.752308,
+"lng": 90.440285
+},
+{
+"id": "597cfa53-083d-4f17-8aad-dc4a4f8ebf85",
+"subtype": "neighborhood",
+"name": "Nabinbag",
+"name_local": "নবীনবাগ",
+"lat": 23.751677,
+"lng": 90.437252
+},
+{
+"id": "6c9ab87c-bb76-4621-91f1-81f2ad68ea2c",
+"subtype": "macrohood",
+"name": "Meradia",
+"name_local": "মেরাদিয়া",
+"lat": 23.75568,
+"lng": 90.436535
+},
+{
+"id": "3e57ccc4-609b-4207-9a99-4f25ba54caf2",
+"subtype": "microhood",
+"name": "Noyapara",
+"name_local": "নয়াপাড়া",
+"lat": 23.757286,
+"lng": 90.439705
+},
+{
+"id": "e78a0c9d-15d9-47dd-93d7-e6174be2cac0",
+"subtype": "neighborhood",
+"name": "Ansarbag",
+"name_local": "আনসারবাগ",
+"lat": 23.757406,
+"lng": 90.435577
+},
+{
+"id": "fe262584-8933-48b8-9837-957ce192901e",
+"subtype": "microhood",
+"name": "Bhuiyapara",
+"name_local": "ভূইয়াপাড়া",
+"lat": 23.757442,
+"lng": 90.43071
+},
+{
+"id": "e004826c-925d-4254-a434-acf274f915fe",
+"subtype": "microhood",
+"name": "East Noyatola",
+"name_local": "পূর্ব নয়াটোলা",
+"lat": 23.755426,
+"lng": 90.413475
+},
+{
+"id": "f6d37a97-82e8-4d77-aed8-3e3842b3bd8d",
+"subtype": "neighborhood",
+"name": "Notunbagh",
+"name_local": "নতুনবাগ",
+"lat": 23.755194,
+"lng": 90.423401
+},
+{
+"id": "593881ae-9d4c-4ab6-88a0-175bedd6081d",
+"subtype": "microhood",
+"name": "Chowdhurypara",
+"name_local": "চৌধুরীপাড়া",
+"lat": 23.754528,
+"lng": 90.415829
+},
+{
+"id": "ee511148-8cbc-41c9-84f7-1a46d781c37f",
+"subtype": "microhood",
+"name": "Taltola",
+"name_local": "তালতলা",
+"lat": 23.752739,
+"lng": 90.422989
+},
+{
+"id": "f1739d42-dabb-435a-b90e-2004412121e1",
+"subtype": "neighborhood",
+"name": "Riazbag",
+"name_local": "রিয়াজবাগ",
+"lat": 23.754219,
+"lng": 90.42585
+},
+{
+"id": "5538a7e3-ca19-4413-8dc3-1c588bb56c4b",
+"subtype": "neighborhood",
+"name": "Momenbag",
+"name_local": "মোমেনবাগ",
+"lat": 23.752722,
+"lng": 90.435368
+},
+{
+"id": "ca5ac9d7-24fa-4df9-abb5-a9b2aa8c7415",
+"subtype": "neighborhood",
+"name": "Sipahibag",
+"name_local": "সিপাহীবাগ",
+"lat": 23.752295,
+"lng": 90.431839
+},
+{
+"id": "d892227c-44d9-47eb-86dd-2154ab03d85c",
+"subtype": "neighborhood",
+"name": "Adarshabag",
+"name_local": "আদর্শবাগ",
+"lat": 23.75141,
+"lng": 90.433983
+},
+{
+"id": "09bd8454-93c2-4e8a-bfe6-23f3203f515f",
+"subtype": "microhood",
+"name": "North Goran",
+"name_local": "উত্তর গোড়ান",
+"lat": 23.750937,
+"lng": 90.432144
+},
+{
+"id": "715ae017-1ce5-4c28-9213-5192612f0fd7",
+"subtype": "neighborhood",
+"name": "Nurbag",
+"name_local": "নুরবাগ",
+"lat": 23.749928,
+"lng": 90.434353
+},
+{
+"id": "4349c088-2995-48c0-9119-03a6a37c9031",
+"subtype": "macrohood",
+"name": "Goran",
+"name_local": "গোড়ান",
+"lat": 23.747852,
+"lng": 90.433632
+},
+{
+"id": "0f9b1683-0130-4330-ade8-48cceb80582a",
+"subtype": "neighborhood",
+"name": "Shantipur",
+"name_local": "শান্তিপুর",
+"lat": 23.745705,
+"lng": 90.431412
+},
+{
+"id": "bc7126f6-4ae0-4e76-9f20-93dc46f690a7",
+"subtype": "neighborhood",
+"name": "Provatibag",
+"name_local": "প্রভাতিবাগ",
+"lat": 23.746934,
+"lng": 90.429939
+},
+{
+"id": "f208f46a-7222-4f6d-89b7-ae1e82799185",
+"subtype": "microhood",
+"name": "Tilpapara",
+"name_local": "তিলপাপাড়া",
+"lat": 23.747427,
+"lng": 90.428642
+},
+{
+"id": "2b9d368d-592d-4e42-ae0e-4943c5f7ec98",
+"subtype": "macrohood",
+"name": "Malibagh",
+"name_local": "মালিবাগ",
+"lat": 23.747068,
+"lng": 90.413765
+},
+{
+"id": "7281d3c1-815c-473c-8555-cb696d0bdffb",
+"subtype": "microhood",
+"name": "Gulbag",
+"name_local": "গুলবাগ",
+"lat": 23.747738,
+"lng": 90.417694
+},
+{
+"id": "88b8c20d-d337-432c-b220-2c96084bdbd1",
+"subtype": "neighborhood",
+"name": "Bakshibag",
+"name_local": "বকশীবাগ",
+"lat": 23.748599,
+"lng": 90.415161
+},
+{
+"id": "376219f1-00f6-4e7e-9e91-b86c09c38f80",
+"subtype": "neighborhood",
+"name": "Chowdhuripara Block C",
+"name_local": "Chowdhuripara Block C",
+"lat": 23.748829,
+"lng": 90.423904
+},
+{
+"id": "6ffaf1ea-41d1-4569-a9d1-d8bff3b379f5",
+"subtype": "macrohood",
+"name": "Khilgaon",
+"name_local": "খিলগাঁও",
+"lat": 23.750656,
+"lng": 90.423286
+},
+{
+"id": "0389f9a4-93fb-41fe-970c-1d2204836453",
+"subtype": "neighborhood",
+"name": "Sonalibagh",
+"name_local": "সোনালীবাগ",
+"lat": 23.751144,
+"lng": 90.410751
+},
+{
+"id": "5904de33-4cec-4620-9c32-2cde59936b13",
+"subtype": "microhood",
+"name": "Banganbari",
+"name_local": "বাগানবাড়ী",
+"lat": 23.750469,
+"lng": 90.412117
+},
+{
+"id": "b64f8ade-400f-43b0-aed1-76f118261969",
+"subtype": "neighborhood",
+"name": "Wireless",
+"name_local": "ওয়ারলেস",
+"lat": 23.750486,
+"lng": 90.408691
+},
+{
+"id": "cf7f8912-82da-474d-b50a-a8a112fe7dde",
+"subtype": "neighborhood",
+"name": "Peyarabag",
+"name_local": "পেয়ারাবাগ",
+"lat": 23.751669,
+"lng": 90.406246
+},
+{
+"id": "f92657e1-5f97-401d-b7f1-df20f68894ab",
+"subtype": "macrohood",
+"name": "Mogbazar",
+"name_local": "মগবাজার",
+"lat": 23.751041,
+"lng": 90.406456
+},
+{
+"id": "30daa7fc-b8b8-4ea9-8465-4ca4760c175d",
+"subtype": "microhood",
+"name": "West Malibagh",
+"name_local": "পশ্চিম মালিবাগ",
+"lat": 23.747383,
+"lng": 90.411545
+},
+{
+"id": "238717db-af2b-40f0-b1c5-a495ffa37f86",
+"subtype": "microhood",
+"name": "New Eskaton",
+"name_local": "নিউ ইস্কাটন",
+"lat": 23.747869,
+"lng": 90.397865
+},
+{
+"id": "bfbf083b-fa27-4a4e-81fa-20954bc6c98a",
+"subtype": "microhood",
+"name": "Bangla Motor",
+"name_local": "বাংলা মোটর",
+"lat": 23.745838,
+"lng": 90.394943
+},
+{
+"id": "3aa06b7e-e7f0-477b-b00a-d5ccdd26d54f",
+"subtype": "macrohood",
+"name": "Kawran Bazar",
+"name_local": "কাওরান বাজার",
+"lat": 23.751741,
+"lng": 90.393845
+},
+{
+"id": "2cbb7b60-65bb-4d6c-8ae2-c1a55ab05827",
+"subtype": "microhood",
+"name": "T&T Colony",
+"name_local": "টিএন্ডটি কলোনী",
+"lat": 23.753061,
+"lng": 90.411743
+},
+{
+"id": "1ce203a2-cac0-48d4-837b-bbfb117dfa10",
+"subtype": "macrohood",
+"name": "Noyatola",
+"name_local": "নয়াটোলা",
+"lat": 23.756203,
+"lng": 90.410194
+},
+{
+"id": "b1e11c9a-d658-4791-9b8c-74c3c76a5b53",
+"subtype": "microhood",
+"name": "Tejturi Bazar",
+"name_local": "তেজতুরী বাজার",
+"lat": 23.757111,
+"lng": 90.392517
+},
+{
+"id": "811ab47d-72cb-4927-a52d-84aca7bed7f2",
+"subtype": "macrohood",
+"name": "Rajabazar",
+"name_local": "রাজাবাজার",
+"lat": 23.75495,
+"lng": 90.384842
+},
+{
+"id": "0ef12576-ecee-4485-9737-75817de54501",
+"subtype": "macrohood",
+"name": "Shukrabad",
+"name_local": "শুক্রাবাদ",
+"lat": 23.753708,
+"lng": 90.379776
+},
+{
+"id": "ac0aef57-e056-47e0-bf3f-54d49d87c896",
+"subtype": "macrohood",
+"name": "Lalmatia",
+"name_local": "Lalmatia",
+"lat": 23.755819,
+"lng": 90.368511
+},
+{
+"id": "18133958-01e7-4fc3-8e1b-22f0274428da",
+"subtype": "macrohood",
+"name": "Sobhanbag",
+"name_local": "সোবহানবাগ",
+"lat": 23.755951,
+"lng": 90.377518
+},
+{
+"id": "8482d7a1-be76-47a5-a168-e16eb747ed57",
+"subtype": "macrohood",
+"name": "Lalmatia",
+"name_local": "লালমাটিয়া",
+"lat": 23.756702,
+"lng": 90.369152
+},
+{
+"id": "b4a379a0-c7d0-4cab-8641-1f0c70286e81",
+"subtype": "microhood",
+"name": "Katasur",
+"name_local": "কাটাসুর",
+"lat": 23.755623,
+"lng": 90.360493
+},
+{
+"id": "9f9527df-b9de-47b4-8587-698880765b87",
+"subtype": "neighborhood",
+"name": "Green View Housing",
+"name_local": "গ্রীন ভিউ হাউজিং",
+"lat": 23.755224,
+"lng": 90.357597
+},
+{
+"id": "e24d0dc0-de75-4691-b51b-4005492bfbdc",
+"subtype": "neighborhood",
+"name": "Swapnoneer Housing",
+"name_local": "স্বপ্ননীড় হাউজিং",
+"lat": 23.757605,
+"lng": 90.35672
+},
+{
+"id": "a43d014f-5f4b-4240-8756-5b6681d39007",
+"subtype": "microhood",
+"name": "Sat Masjid Housing",
+"name_local": "সাত মসজিদ হাউজিং",
+"lat": 23.75774,
+"lng": 90.350967
+},
+{
+"id": "e574f387-b770-40de-af06-fe7ed612ad99",
+"subtype": "microhood",
+"name": "Chand Uddan",
+"name_local": "চাঁদ উদ্যান",
+"lat": 23.755239,
+"lng": 90.353348
+},
+{
+"id": "783dfbfe-f2ac-4b64-b01e-330a54f51e04",
+"subtype": "microhood",
+"name": "Kaderabad Housing",
+"name_local": "কাদেরাবাদ হাউজিং",
+"lat": 23.753597,
+"lng": 90.359787
+},
+{
+"id": "68cec275-8a10-425c-9492-3d87af416dc7",
+"subtype": "microhood",
+"name": "Shankar",
+"name_local": "শংকর",
+"lat": 23.749617,
+"lng": 90.366104
+},
+{
+"id": "4fdca51e-8256-49da-9517-c237f0127ad2",
+"subtype": "microhood",
+"name": "Zafarabad",
+"name_local": "জাফরাবাদ",
+"lat": 23.749247,
+"lng": 90.362038
+},
+{
+"id": "576bd6c8-ed7b-4b0d-84d0-22e9ac527d8b",
+"subtype": "microhood",
+"name": "Bosila Model Town",
+"name_local": "বসিলা মডেল টাউন",
+"lat": 23.749243,
+"lng": 90.346703
+},
+{
+"id": "467b9677-037a-4340-98cb-4a00b624ee45",
+"subtype": "microhood",
+"name": "Bosila City",
+"name_local": "বসিলা সিটি",
+"lat": 23.748208,
+"lng": 90.349228
+},
+{
+"id": "b06e32d6-1cff-46b0-9ed9-bf760fa8720e",
+"subtype": "microhood",
+"name": "Modhubazar",
+"name_local": "মধুবাজার",
+"lat": 23.746164,
+"lng": 90.36821
+},
+{
+"id": "321d636b-de0e-41b2-b37b-379cac3e617d",
+"subtype": "macrohood",
+"name": "West Dhanmondi",
+"name_local": "পশ্চিম ধানমন্ডি",
+"lat": 23.745775,
+"lng": 90.36969
+},
+{
+"id": "ec45cdba-cd95-4e63-b635-1b0f8b20f3b7",
+"subtype": "macrohood",
+"name": "Dhanmondi",
+"name_local": "ধানমন্ডি",
+"lat": 23.747913,
+"lng": 90.37458
+},
+{
+"id": "6024b338-7435-4b34-bbf0-64b463d30365",
+"subtype": "macrohood",
+"name": "Kolabagan",
+"name_local": "কলাবাগান",
+"lat": 23.748896,
+"lng": 90.382126
+},
+{
+"id": "e29829ab-f81e-4478-8d6f-ae9d75a9ce60",
+"subtype": "microhood",
+"name": "Lake Circus",
+"name_local": "লেক সার্কাস",
+"lat": 23.750923,
+"lng": 90.381062
+},
+{
+"id": "360f196e-a713-45fa-9264-0271b69f6293",
+"subtype": "macrohood",
+"name": "Panthopath",
+"name_local": "পান্থপথ",
+"lat": 23.750706,
+"lng": 90.386467
+},
+{
+"id": "aae378ed-82d5-419a-b2b0-c58e8666142b",
+"subtype": "macrohood",
+"name": "Kathalbagan",
+"name_local": "কাঠালবাগান",
+"lat": 23.747818,
+"lng": 90.388973
+},
+{
+"id": "b8c354f3-b213-4038-b586-451fae202ee4",
+"subtype": "neighborhood",
+"name": "Staff Quarter",
+"name_local": "স্টাফ কোয়ার্টার",
+"lat": 23.743469,
+"lng": 90.369347
+},
+{
+"id": "31896a71-187c-469f-b8d7-66c9e44c584e",
+"subtype": "macrohood",
+"name": "Jigatola",
+"name_local": "জিগাতলা",
+"lat": 23.740318,
+"lng": 90.372051
+},
+{
+"id": "3196095c-5768-4df3-8d1a-2141e7db447c",
+"subtype": "neighborhood",
+"name": "Tallabag",
+"name_local": "তল্লাবাগ",
+"lat": 23.740789,
+"lng": 90.367805
+},
+{
+"id": "990bfd71-cf93-4e03-b5d4-cfc013315d79",
+"subtype": "microhood",
+"name": "Katabon",
+"name_local": "কাঁটাবন",
+"lat": 23.737648,
+"lng": 90.388931
+},
+{
+"id": "3c2f5808-228e-4d0a-a693-056d466ba977",
+"subtype": "neighborhood",
+"name": "Hazaribagh Tannery Area",
+"name_local": "হাজারীবাগ ট্যানারি এলাকা",
+"lat": 23.735477,
+"lng": 90.367741
+},
+{
+"id": "242dc17c-7006-49f2-af6c-e8ef1f87e4ce",
+"subtype": "neighborhood",
+"name": "Nijhum Residential Area",
+"name_local": "নিঝুম আবাসিক এলাকা",
+"lat": 23.737009,
+"lng": 90.370117
+},
+{
+"id": "e8c6b4af-fcb6-4726-9d7e-b18e0f26d8f8",
+"subtype": "microhood",
+"name": "Maneshwar",
+"name_local": "মনেশ্বর",
+"lat": 23.739191,
+"lng": 90.368652
+},
+{
+"id": "ad69b74b-c331-4d79-9ba8-4a5e016e898b",
+"subtype": "microhood",
+"name": "Sonatangor",
+"name_local": "সনাতনগড়",
+"lat": 23.739042,
+"lng": 90.363953
+},
+{
+"id": "cfd7ba42-e7d1-43e4-9d0b-4907551e5e8a",
+"subtype": "neighborhood",
+"name": "Sonatangor",
+"name_local": "সনাতনগড়",
+"lat": 23.738857,
+"lng": 90.364677
+},
+{
+"id": "72de5bf7-952e-4e7f-971d-348bcd5014f7",
+"subtype": "neighborhood",
+"name": "Shikaritola Slum",
+"name_local": "শিকারিতলা বস্তি",
+"lat": 23.735392,
+"lng": 90.363647
+},
+{
+"id": "03506477-7a2f-42a1-a4a7-409157258900",
+"subtype": "microhood",
+"name": "Gazmahal",
+"name_local": "গজমহল",
+"lat": 23.734432,
+"lng": 90.364426
+},
+{
+"id": "50253875-89ac-4890-b6cd-f64fdb8be7a3",
+"subtype": "macrohood",
+"name": "Char Washpur",
+"name_local": "চর ওয়াশপুর",
+"lat": 23.740156,
+"lng": 90.344734
+},
+{
+"id": "aada7a90-8bc7-41ab-aa12-78566485aafd",
+"subtype": "neighborhood",
+"name": "Sikdar Estate",
+"name_local": "শিকদার এস্টেট",
+"lat": 23.740263,
+"lng": 90.357613
+},
+{
+"id": "27273000-6595-4923-a2df-a62ae1a686ec",
+"subtype": "microhood",
+"name": "Chorokghata",
+"name_local": "চরকঘাটা",
+"lat": 23.740583,
+"lng": 90.361877
+},
+{
+"id": "74330e6d-7735-4af1-9783-9620712d2346",
+"subtype": "microhood",
+"name": "Boroikhali",
+"name_local": "বরইখালী",
+"lat": 23.742722,
+"lng": 90.355175
+},
+{
+"id": "e7033659-e3d4-422d-bd52-937d6bec54a3",
+"subtype": "microhood",
+"name": "Sultanganj",
+"name_local": "সুলতানগঞ্জ",
+"lat": 23.743116,
+"lng": 90.362816
+},
+{
+"id": "6fa44275-adc1-4a86-9e00-a1ead640cab8",
+"subtype": "neighborhood",
+"name": "Nimtola",
+"name_local": "নিমতলা",
+"lat": 23.743198,
+"lng": 90.364166
+},
+{
+"id": "1cb93537-0b31-4c0d-9e5a-54013f418690",
+"subtype": "macrohood",
+"name": "Rayer Bazar",
+"name_local": "রায়ের বাজার",
+"lat": 23.745005,
+"lng": 90.362961
+},
+{
+"id": "33cb8729-ba0b-4ac7-8d8a-55fc6382040e",
+"subtype": "microhood",
+"name": "Metro Housing",
+"name_local": "মেট্রো হাউজিং",
+"lat": 23.74465,
+"lng": 90.353966
+},
+{
+"id": "8eef3d27-a9a2-443d-9b3e-955426d98253",
+"subtype": "microhood",
+"name": "Bosila West Dhanmondi",
+"name_local": "বসিলা পশ্চিম ধানমন্ডি",
+"lat": 23.744024,
+"lng": 90.350521
+},
+{
+"id": "c798ce5d-1caa-4f2e-bc85-d53af89e47e3",
+"subtype": "microhood",
+"name": "Washpur",
+"name_local": "ওয়াশপুর",
+"lat": 23.743856,
+"lng": 90.34758
+},
+{
+"id": "7368072a-ff42-471a-b1fc-26c6803e4b9e",
+"subtype": "locality",
+"name": "Ghatarchar",
+"name_local": "ঘাটারচর",
+"lat": 23.735052,
+"lng": 90.335434
+},
+{
+"id": "fc6222d2-e8d9-4ddf-8843-35add56c9175",
+"subtype": "neighborhood",
+"name": "Modhu City",
+"name_local": "কাঠালতলী গ্রীন সিটি",
+"lat": 23.733909,
+"lng": 90.325867
+},
+{
+"id": "8e3203d1-7f31-403f-a4ee-af7f978117fb",
+"subtype": "macrohood",
+"name": "Bosila",
+"name_local": "বসিলা",
+"lat": 23.748501,
+"lng": 90.343105
+},
+{
+"id": "d07fc75d-039c-4609-bf66-1871c9ef5d60",
+"subtype": "microhood",
+"name": "Bosila Garden City",
+"name_local": "বসিলা গার্ডেন সিটি",
+"lat": 23.752605,
+"lng": 90.33889
+},
+{
+"id": "eb8a5213-dc37-4ffa-a718-4ae029c0a4bf",
+"subtype": "neighborhood",
+"name": "Green City",
+"name_local": "গ্রীন সিটি",
+"lat": 23.754925,
+"lng": 90.334564
+},
+{
+"id": "91929f08-d0f0-45b2-bb73-57c745046ba5",
+"subtype": "microhood",
+"name": "Chandrima Model Town",
+"name_local": "চন্দ্রিমা মডেল টাউন",
+"lat": 23.757185,
+"lng": 90.340778
+},
+{
+"id": "4664b5de-0a5b-498b-9dd1-14abfd29de9a",
+"subtype": "microhood",
+"name": "Block C",
+"name_local": "ব্লক সি",
+"lat": 23.7577,
+"lng": 90.339729
+},
+{
+"id": "f7529835-9b24-45bb-a00e-6c5a1af69b60",
+"subtype": "locality",
+"name": "Hazratpur",
+"name_local": "হযরতপুর",
+"lat": 23.743614,
+"lng": 90.246117
+},
+{
+"id": "d4a0d1c2-86cb-4662-98fb-307cb59d07e8",
+"subtype": "locality",
+"name": "Chandhar",
+"name_local": "চান্দহর",
+"lat": 23.72611,
+"lng": 90.236725
+},
+{
+"id": "442a5897-7dd0-4eea-910a-60f228a58767",
+"subtype": "locality",
+"name": "Sholla",
+"name_local": "শোল্লা",
+"lat": 23.709702,
+"lng": 90.170635
+},
+{
+"id": "35b61681-5e89-4ed5-a1f2-a9b1e37bbd2f",
+"subtype": "locality",
+"name": "Jamirta",
+"name_local": "জামির্তা",
+"lat": 23.773876,
+"lng": 90.192257
+},
+{
+"id": "ba2607fd-571d-4824-8923-d0ab9eb87e7f",
+"subtype": "microhood",
+"name": "Alam Nagar",
+"name_local": "আলম নগর",
+"lat": 23.797783,
+"lng": 90.280849
+},
+{
+"id": "fa6816b0-bae2-44d5-8c3b-be3675ceb351",
+"subtype": "locality",
+"name": "Boliarpur",
+"name_local": "বলিয়ারপুর",
+"lat": 23.795954,
+"lng": 90.290478
+},
+{
+"id": "356f4cb2-4268-4428-bd3c-6ec095a97109",
+"subtype": "macrohood",
+"name": "Hemayetpur",
+"name_local": "হেমায়েতপুর",
+"lat": 23.793528,
+"lng": 90.27087
+},
+{
+"id": "5aa7574d-e3da-486e-9364-fec8a01d1134",
+"subtype": "locality",
+"name": "Bhakurta",
+"name_local": "ভাকুর্তা",
+"lat": 23.769576,
+"lng": 90.28273
+},
+{
+"id": "0a5f63bd-8001-43e3-a32d-f19764ec31fa",
+"subtype": "microhood",
+"name": "Block B",
+"name_local": "ব্লক বি",
+"lat": 23.757956,
+"lng": 90.34148
+},
+{
+"id": "e43043c2-8972-4ca6-8143-3d68e182e81f",
+"subtype": "microhood",
+"name": "Block A",
+"name_local": "ব্লক এ",
+"lat": 23.758245,
+"lng": 90.343239
+},
+{
+"id": "d1bff2e8-d3a9-4b56-9cef-2441ff8b3b26",
+"subtype": "microhood",
+"name": "Turag Housing",
+"name_local": "তুরাগ হাউজিং",
+"lat": 23.766136,
+"lng": 90.34285
+},
+{
+"id": "f73748bf-63a8-4cb3-bad8-e815ee7cbdb7",
+"subtype": "microhood",
+"name": "Rupali Shaikat",
+"name_local": "রূপালি সৈকত",
+"lat": 23.77767,
+"lng": 90.331493
+},
+{
+"id": "ef002aac-093c-465c-a8b8-620e4ede9c94",
+"subtype": "neighborhood",
+"name": "Block C",
+"name_local": "ব্লক সি",
+"lat": 23.77969,
+"lng": 90.328342
+},
+{
+"id": "bcd06d01-dc2a-4861-88ab-dd372d63b4db",
+"subtype": "neighborhood",
+"name": "Block A",
+"name_local": "ব্লক এ",
+"lat": 23.779736,
+"lng": 90.33223
+},
+{
+"id": "ecacde66-dc5e-4897-aff5-959da0e54ed0",
+"subtype": "microhood",
+"name": "Dipnagar",
+"name_local": "দ্বীপনগর",
+"lat": 23.776218,
+"lng": 90.339081
+},
+{
+"id": "cfe14e29-55aa-4f14-9ee5-357e8d704944",
+"subtype": "microhood",
+"name": "Sunibir Housing",
+"name_local": "সুনিবিড় হাউজিং",
+"lat": 23.771843,
+"lng": 90.346809
+},
+{
+"id": "f9337fec-d34d-41dc-9a2c-34de560cee09",
+"subtype": "microhood",
+"name": "Shekhertek",
+"name_local": "শেখেরটেক",
+"lat": 23.770462,
+"lng": 90.351494
+},
+{
+"id": "bdbb35de-f51b-4739-815d-05334cd819da",
+"subtype": "neighborhood",
+"name": "Tikkapara",
+"name_local": "টিক্কাপাড়া",
+"lat": 23.770023,
+"lng": 90.359787
+},
+{
+"id": "ff100d6f-b905-4cf3-8ca7-681404712667",
+"subtype": "neighborhood",
+"name": "Bijli Moholla",
+"name_local": "বিজলি মহল্লা",
+"lat": 23.770065,
+"lng": 90.361084
+},
+{
+"id": "9286bc1e-b0fc-4bad-b3de-02fd92524e40",
+"subtype": "microhood",
+"name": "Johuri Moholla",
+"name_local": "জহুরী মহল্লা",
+"lat": 23.771973,
+"lng": 90.362625
+},
+{
+"id": "911f0468-8a41-42b0-a72a-253dc318e44c",
+"subtype": "macrohood",
+"name": "Adabar",
+"name_local": "আদাবর",
+"lat": 23.773582,
+"lng": 90.357468
+},
+{
+"id": "cdacdec3-eed7-409e-a872-69ea76eccc75",
+"subtype": "macrohood",
+"name": "Shyamoli",
+"name_local": "শ্যামলী",
+"lat": 23.774397,
+"lng": 90.365433
+},
+{
+"id": "c9b2f749-3d66-4b80-9baa-d2250250b9f1",
+"subtype": "microhood",
+"name": "Monsurabad",
+"name_local": "মনসুরাবাদ",
+"lat": 23.775686,
+"lng": 90.352448
+},
+{
+"id": "9e44300e-c419-47b7-b3c8-709c578bd03c",
+"subtype": "neighborhood",
+"name": "Comfort Housing",
+"name_local": "কমফোর্ট হাউজিং",
+"lat": 23.774115,
+"lng": 90.34893
+},
+{
+"id": "44d9ee90-aa41-4113-95a7-62e873a9146f",
+"subtype": "microhood",
+"name": "Darus Salam",
+"name_local": "দারুস সালাম",
+"lat": 23.778036,
+"lng": 90.3549
+},
+{
+"id": "f39462fe-422d-4584-8182-72def46824d2",
+"subtype": "microhood",
+"name": "Goidartek",
+"name_local": "গৈদারটেক",
+"lat": 23.778427,
+"lng": 90.347256
+},
+{
+"id": "b50a833c-6208-4dd3-b2f1-a8374fb89ef3",
+"subtype": "macrohood",
+"name": "Kallyanpur",
+"name_local": "কল্যাণপুর",
+"lat": 23.780684,
+"lng": 90.361328
+},
+{
+"id": "88b5d53d-2f2b-4397-9fe8-1c49ebbb5c4e",
+"subtype": "microhood",
+"name": "North Shyamoli",
+"name_local": "উত্তর শ্যামলী",
+"lat": 23.778416,
+"lng": 90.36544
+},
+{
+"id": "790cfa02-5695-488f-8e04-66526aad5f9e",
+"subtype": "neighborhood",
+"name": "Dhaka Housing",
+"name_local": "ঢাকা হাউজিং",
+"lat": 23.776377,
+"lng": 90.359596
+},
+{
+"id": "59db5128-3a67-43a1-b194-893c2d1b7ec9",
+"subtype": "microhood",
+"name": "West Agaragaon",
+"name_local": "পশ্চিম আগারগাঁও",
+"lat": 23.780478,
+"lng": 90.368546
+},
+{
+"id": "3ad9977b-9ba8-4f3b-913e-b3b1a6dc04c2",
+"subtype": "macrohood",
+"name": "Agargaon",
+"name_local": "আগারগাঁও",
+"lat": 23.781595,
+"lng": 90.376236
+},
+{
+"id": "3a7be9cf-5bb6-4f98-a066-f8781f0ff359",
+"subtype": "macrohood",
+"name": "Sher-E-Bangla Nagar",
+"name_local": "শের-এ-বাংলা নগর",
+"lat": 23.772787,
+"lng": 90.375675
+},
+{
+"id": "de28647d-cb29-4dc3-a3e0-5d29bb2c718a",
+"subtype": "locality",
+"name": "Dhaka",
+"name_local": "ঢাকা",
+"lat": 23.764385,
+"lng": 90.389008
+},
+{
+"id": "627c4dec-ffc8-4d86-99b3-83c46a4cad89",
+"subtype": "neighborhood",
+"name": "Metropolitan Cooperative Housing Society",
+"name_local": "Metropolitan Cooperative Housing Society",
+"lat": 23.769789,
+"lng": 90.362968
+},
+{
+"id": "2654af9b-8524-4bce-8770-f34673d62bd5",
+"subtype": "microhood",
+"name": "Geneva Camp",
+"name_local": "জেনেভা ক্যাম্প",
+"lat": 23.768398,
+"lng": 90.365448
+},
+{
+"id": "dbd87293-6691-437a-b1e7-2ea1ef608ccc",
+"subtype": "neighborhood",
+"name": "Aziz Moholla",
+"name_local": "আজিজ মহল্লা",
+"lat": 23.767796,
+"lng": 90.361488
+},
+{
+"id": "0e32c3cc-69dc-474e-a090-cdf5819045b6",
+"subtype": "microhood",
+"name": "Pisciculture Housing",
+"name_local": "পিসিকালচার হাউজিং",
+"lat": 23.767586,
+"lng": 90.355095
+},
+{
+"id": "915017c8-bfee-490a-a7d5-27c52673547a",
+"subtype": "neighborhood",
+"name": "Provati Housing",
+"name_local": "প্রভাতি হাউজিং",
+"lat": 23.768578,
+"lng": 90.34692
+},
+{
+"id": "b7285469-a587-4373-b6eb-bbb80edfec8e",
+"subtype": "neighborhood",
+"name": "Mofizbagh Housing",
+"name_local": "মফিজবাগ হাউজিং",
+"lat": 23.768417,
+"lng": 90.350178
+},
+{
+"id": "65463cde-54cd-46ef-8154-5f7c6a81fe3b",
+"subtype": "neighborhood",
+"name": "Abdul Rafiq Housing",
+"name_local": "আব্দুল রফিক হাউজিং",
+"lat": 23.76828,
+"lng": 90.351719
+},
+{
+"id": "eceae7ef-293e-484a-8c8b-55774f9a2821",
+"subtype": "neighborhood",
+"name": "Prominent Housing",
+"name_local": "প্রমিনেন্ট হাউজিং",
+"lat": 23.766539,
+"lng": 90.353577
+},
+{
+"id": "039952f1-34d1-4949-b020-03bc42fd5f3c",
+"subtype": "microhood",
+"name": "Shyamoli Housing",
+"name_local": "শ্যামলী হাউজিং",
+"lat": 23.766331,
+"lng": 90.349663
+},
+{
+"id": "d0ceaf6f-c17d-44bf-8a3d-017c1eb3faca",
+"subtype": "neighborhood",
+"name": "Ekota Housing",
+"name_local": "একতা হাউজিং",
+"lat": 23.766205,
+"lng": 90.344406
+},
+{
+"id": "2f8acbaa-bf2e-4dbb-9004-97dff9e30d3e",
+"subtype": "microhood",
+"name": "Naboday Housing",
+"name_local": "নবোদয় হাউজিং",
+"lat": 23.763903,
+"lng": 90.351562
+},
+{
+"id": "e79da82f-e61b-42bd-b922-7659880f30e0",
+"subtype": "neighborhood",
+"name": "Japan Garden City",
+"name_local": "জাপান গার্ডেন সিটি",
+"lat": 23.764704,
+"lng": 90.357784
+},
+{
+"id": "1895050f-ec7a-4ed5-ab62-6defc7384b49",
+"subtype": "macrohood",
+"name": "Mohammadpur",
+"name_local": "মোহাম্মদপুর",
+"lat": 23.76367,
+"lng": 90.363251
+},
+{
+"id": "ae5ac892-1c0f-49d7-a8e5-fc6e5ae69aa2",
+"subtype": "microhood",
+"name": "Mohammadia Housing Society",
+"name_local": "মোহাম্মদিয়া হাউজিং সোসাইটি",
+"lat": 23.763172,
+"lng": 90.355721
+},
+{
+"id": "fb004238-0662-4606-92f3-c891ac1a4ba6",
+"subtype": "macrohood",
+"name": "Dhaka Uddyan",
+"name_local": "ঢাকা উদ্যান",
+"lat": 23.763313,
+"lng": 90.343918
+},
+{
+"id": "488b32b2-8c2e-4f89-bb4d-056b440fa5ee",
+"subtype": "microhood",
+"name": "Mohammadia Housing Ltd.",
+"name_local": "মোহাম্মদিয়া হাউজিং লি:",
+"lat": 23.760241,
+"lng": 90.354607
+},
+{
+"id": "92aeaad0-084e-411e-b640-73abb41049e0",
+"subtype": "microhood",
+"name": "Nabinagar Housing",
+"name_local": "নবীনগর হাউজিং",
+"lat": 23.760199,
+"lng": 90.346706
+},
+{
+"id": "2ad9d91d-9907-4312-b044-0d569820dd8c",
+"subtype": "microhood",
+"name": "Bashbari",
+"name_local": "বাঁশবাড়ি",
+"lat": 23.758713,
+"lng": 90.359596
+},
+{
+"id": "01a779d2-d407-4c90-a60e-e3647397d16d",
+"subtype": "neighborhood",
+"name": "Chanmia Housing",
+"name_local": "চানমিয়া হাউজিং",
+"lat": 23.759901,
+"lng": 90.35807
+},
+{
+"id": "57559426-2718-473a-8913-58bfcc0fbc16",
+"subtype": "microhood",
+"name": "Monipuri Para",
+"name_local": "মণিপুরি পাড়া",
+"lat": 23.76169,
+"lng": 90.385906
+},
+{
+"id": "51300dee-5768-417e-8691-5dd92046fe17",
+"subtype": "microhood",
+"name": "Farmgate",
+"name_local": "ফার্মগেট",
+"lat": 23.758148,
+"lng": 90.389641
+},
+{
+"id": "f0aaac4a-2cba-43ae-8324-e62a82ca2059",
+"subtype": "microhood",
+"name": "Modhubag",
+"name_local": "মধুবাগ",
+"lat": 23.758358,
+"lng": 90.411278
+},
+{
+"id": "9e10536b-f5a8-4f4e-96d0-53f6bb9ddfbf",
+"subtype": "microhood",
+"name": "Begunbari",
+"name_local": "বেগুনবাড়ী",
+"lat": 23.760445,
+"lng": 90.405045
+},
+{
+"id": "5e2edba3-d1b0-4090-b971-bd8ba44414af",
+"subtype": "microhood",
+"name": "Kunipara",
+"name_local": "কুনীপাড়া",
+"lat": 23.762821,
+"lng": 90.408104
+},
+{
+"id": "5c13b0d4-af3d-4569-bb9f-79d4698f671d",
+"subtype": "microhood",
+"name": "Tejkunipara",
+"name_local": "তেজকুনিপাড়া",
+"lat": 23.761814,
+"lng": 90.392426
+},
+{
+"id": "445b6c0f-cd08-460f-acd1-57803e684bc6",
+"subtype": "macrohood",
+"name": "Tejkunipara",
+"name_local": "Tejkunipara",
+"lat": 23.762224,
+"lng": 90.391975
+},
+{
+"id": "8ad4c83f-d814-4304-96ba-6550551dc5f1",
+"subtype": "macrohood",
+"name": "Tejgaon",
+"name_local": "তেজগাঁও",
+"lat": 23.762819,
+"lng": 90.391304
+},
+{
+"id": "c959c6e4-376e-497d-ad39-e27eb7a0b71b",
+"subtype": "microhood",
+"name": "Elenbari",
+"name_local": "এলেনবাড়ী",
+"lat": 23.765619,
+"lng": 90.390793
+},
+{
+"id": "1cf27f77-aba5-4a1c-81a9-56ee0bfac7b8",
+"subtype": "microhood",
+"name": "West Nakhalpara",
+"name_local": "পশ্চিম নাখালপাড়া",
+"lat": 23.769848,
+"lng": 90.393421
+},
+{
+"id": "80b9c4e0-1a84-4245-8ca3-e95d460d2186",
+"subtype": "macrohood",
+"name": "Nakhalpara",
+"name_local": "নাখালপাড়া",
+"lat": 23.768837,
+"lng": 90.396015
+},
+{
+"id": "06443641-72ee-49af-85a4-aec9dd3f7602",
+"subtype": "macrohood",
+"name": "Tejgaon Industrial Area",
+"name_local": "তেজগাঁও শিল্প এলাকা",
+"lat": 23.764877,
+"lng": 90.405792
+},
+{
+"id": "af08de82-6971-46bc-a42e-09629eb79d21",
+"subtype": "microhood",
+"name": "Mohanagar",
+"name_local": "মহানগর",
+"lat": 23.765409,
+"lng": 90.414825
+},
+{
+"id": "8af7c4fb-30ec-4921-8ca7-98bf0b211454",
+"subtype": "microhood",
+"name": "Ulon",
+"name_local": "উলন",
+"lat": 23.766695,
+"lng": 90.418053
+},
+{
+"id": "eb914a53-84e4-4e11-a570-87f5b0b96351",
+"subtype": "neighborhood",
+"name": "Daspara",
+"name_local": "দাসপাড়া",
+"lat": 23.767389,
+"lng": 90.421352
+},
+{
+"id": "e3cdc121-a4a4-43d1-a4d6-2411a2df35fa",
+"subtype": "microhood",
+"name": "Block A",
+"name_local": "Block A",
+"lat": 23.765076,
+"lng": 90.425949
+},
+{
+"id": "325e2953-d96c-46db-a5fa-fb2ab7d1a883",
+"subtype": "microhood",
+"name": "Block B",
+"name_local": "Block B",
+"lat": 23.763929,
+"lng": 90.427521
+},
+{
+"id": "891c15b0-2940-411b-8e5d-8f29a0eb93e7",
+"subtype": "microhood",
+"name": "Block E",
+"name_local": "ব্লক ই",
+"lat": 23.761358,
+"lng": 90.435116
+},
+{
+"id": "2b2ce019-9acf-42c3-b800-ebfa9232ba2f",
+"subtype": "macrohood",
+"name": "Banasree",
+"name_local": "বনশ্রী",
+"lat": 23.761711,
+"lng": 90.431282
+},
+{
+"id": "d7eb4945-7ea5-4631-8255-f21e3e070a20",
+"subtype": "microhood",
+"name": "Block D",
+"name_local": "Block D",
+"lat": 23.761932,
+"lng": 90.431938
+},
+{
+"id": "a2e746dc-a1a0-4cba-bb5e-a13990644e27",
+"subtype": "microhood",
+"name": "Block C",
+"name_local": "Block C",
+"lat": 23.762272,
+"lng": 90.42942
+},
+{
+"id": "968bda5f-e107-468a-bacb-a28790026eed",
+"subtype": "macrohood",
+"name": "Rampura",
+"name_local": "রামপুরা",
+"lat": 23.762611,
+"lng": 90.420563
+},
+{
+"id": "8b52e72c-ed45-4fcc-8658-802f4b85c655",
+"subtype": "neighborhood",
+"name": "Polashbagh",
+"name_local": "পলাশবাগ",
+"lat": 23.762747,
+"lng": 90.418991
+},
+{
+"id": "dbade8c5-e122-4bf4-8a88-b01475122a3c",
+"subtype": "neighborhood",
+"name": "Bagichartek",
+"name_local": "বাগিচারটেক",
+"lat": 23.763294,
+"lng": 90.413338
+},
+{
+"id": "98fab653-6ce5-44b0-b7f6-9c533e64546b",
+"subtype": "microhood",
+"name": "West Rampura",
+"name_local": "পশ্চিম রামপুরা",
+"lat": 23.762342,
+"lng": 90.417427
+},
+{
+"id": "8e05968f-36e7-40e7-862f-5811b03e0990",
+"subtype": "microhood",
+"name": "East Rampura",
+"name_local": "পূর্ব রামপুরা",
+"lat": 23.761803,
+"lng": 90.422211
+},
+{
+"id": "d2a69ae6-c532-4397-9e35-0462ada4010c",
+"subtype": "microhood",
+"name": "Mirbag",
+"name_local": "মীরবাগ",
+"lat": 23.759142,
+"lng": 90.413437
+},
+{
+"id": "02b15bb8-d459-44fc-82ed-202de17552ff",
+"subtype": "neighborhood",
+"name": "Pashchim Hajipara",
+"name_local": "পশ্চিম হাজিপাড়া",
+"lat": 23.757862,
+"lng": 90.415726
+},
+{
+"id": "257d4e01-752d-4f13-aee6-dead553d24c4",
+"subtype": "microhood",
+"name": "Hajipara",
+"name_local": "হাজীপাড়া",
+"lat": 23.758011,
+"lng": 90.417843
+},
+{
+"id": "f8769d50-6dd1-4cdb-95ff-51e353178289",
+"subtype": "neighborhood",
+"name": "East Hajipara",
+"name_local": "পূর্ব হাজিপাড়া",
+"lat": 23.75812,
+"lng": 90.42025
+},
+{
+"id": "d9882e6e-dbb3-4c4c-9900-3982409e38ae",
+"subtype": "microhood",
+"name": "Block F",
+"name_local": "ব্লক এফ",
+"lat": 23.76116,
+"lng": 90.437416
+},
+{
+"id": "6ca3611a-77f6-46eb-a201-31f9db514dbb",
+"subtype": "microhood",
+"name": "Angarjora",
+"name_local": "আঙ্গারজোড়া",
+"lat": 23.761017,
+"lng": 90.448315
+},
+{
+"id": "baf6bed2-8cf8-4d66-b6d2-e86ae8510098",
+"subtype": "microhood",
+"name": "Tekpara",
+"name_local": "টেকপাড়া",
+"lat": 23.759237,
+"lng": 90.45274
+},
+{
+"id": "f7d307c2-5d1d-4129-835d-6b2f5c1896a3",
+"subtype": "locality",
+"name": "Gouranagar",
+"name_local": "গৌড়নগর",
+"lat": 23.760101,
+"lng": 90.470192
+},
+{
+"id": "af3202f3-7be6-4913-9b7b-a88f776bab4b",
+"subtype": "locality",
+"name": "Dasherkandi",
+"name_local": "দাসেরকান্দি",
+"lat": 23.765594,
+"lng": 90.466095
+},
+{
+"id": "c25f9074-99a8-406f-8b1d-88046631450a",
+"subtype": "microhood",
+"name": "Balurpar",
+"name_local": "বালুরপাড়",
+"lat": 23.76458,
+"lng": 90.481499
+},
+{
+"id": "9e128239-17d9-4fd9-9fd8-fdc4e48e59ac",
+"subtype": "macrohood",
+"name": "Aftabnagar",
+"name_local": "আফতাবনগর",
+"lat": 23.765751,
+"lng": 90.445194
+},
+{
+"id": "59b84696-c4e0-43a3-a6bf-61c698b6afe7",
+"subtype": "microhood",
+"name": "Tekpara",
+"name_local": "টেকপাড়া",
+"lat": 23.781738,
+"lng": 90.43399
+},
+{
+"id": "c00c75de-171d-43db-8594-a6df4c63cf40",
+"subtype": "microhood",
+"name": "Middle Badda",
+"name_local": "মধ্য বাড্ডা",
+"lat": 23.780794,
+"lng": 90.426262
+},
+{
+"id": "58e191ff-f897-487f-b492-5d047a2d4bb4",
+"subtype": "microhood",
+"name": "Gulshan 1",
+"name_local": "গুলশান ১",
+"lat": 23.780552,
+"lng": 90.416897
+},
+{
+"id": "3e8b7dec-c8f2-46f6-923d-cdaa6d15b1ba",
+"subtype": "microhood",
+"name": "Sonakatra",
+"name_local": "সোনাকাটরা",
+"lat": 23.77511,
+"lng": 90.435986
+},
+{
+"id": "a62fa289-3bab-4e8e-b9eb-6e53b6c5d2fa",
+"subtype": "microhood",
+"name": "Ananda Nagar",
+"name_local": "আনন্দ নগর",
+"lat": 23.771036,
+"lng": 90.431931
+},
+{
+"id": "45062de8-c074-4ae1-a352-70045405134c",
+"subtype": "microhood",
+"name": "Merul Badda",
+"name_local": "মেরুল বাড্ডা",
+"lat": 23.772213,
+"lng": 90.426071
+},
+{
+"id": "b9553898-5813-4bc3-96f6-56cdd76ff03b",
+"subtype": "microhood",
+"name": "South Badda",
+"name_local": "দক্ষিণ বাড্ডা",
+"lat": 23.775087,
+"lng": 90.421761
+},
+{
+"id": "64f5abfa-3bd8-46bb-87ed-a88ff72b3fd4",
+"subtype": "macrohood",
+"name": "Niketan",
+"name_local": "নিকেতন",
+"lat": 23.773317,
+"lng": 90.40976
+},
+{
+"id": "af1a5419-70ca-4269-a1ab-6a4710f823c7",
+"subtype": "microhood",
+"name": "East Nakhalpara",
+"name_local": "পূর্ব নাখালপাড়া",
+"lat": 23.77108,
+"lng": 90.398647
+},
+{
+"id": "30f36270-fc53-4ca9-b2ee-a4467693bfa2",
+"subtype": "microhood",
+"name": "Shaheenbag",
+"name_local": "শাহীনবাগ",
+"lat": 23.7728,
+"lng": 90.392918
+},
+{
+"id": "d81e6c27-0646-483c-a3f1-aec6d391fdce",
+"subtype": "microhood",
+"name": "Arjotpara",
+"name_local": "আরজতপাড়া",
+"lat": 23.776609,
+"lng": 90.396103
+},
+{
+"id": "fb3aa503-430d-4fec-81e3-60e8127c355f",
+"subtype": "macrohood",
+"name": "Mohakhali",
+"name_local": "মহাখালী",
+"lat": 23.779467,
+"lng": 90.404625
+},
+{
+"id": "3230b5f7-3014-43b2-aff8-69c277a13792",
+"subtype": "microhood",
+"name": "Korail",
+"name_local": "কড়াইল",
+"lat": 23.786259,
+"lng": 90.409081
+},
+{
+"id": "d24c2a80-1970-46a5-96cb-322ca007299b",
+"subtype": "neighborhood",
+"name": "Chairman Bari",
+"name_local": "চেয়ারম্যান বাড়ি",
+"lat": 23.788149,
+"lng": 90.400997
+},
+{
+"id": "69670318-46cf-4e3b-98ed-204eb40b03c4",
+"subtype": "macrohood",
+"name": "Banani",
+"name_local": "বনানী",
+"lat": 23.790319,
+"lng": 90.407692
+},
+{
+"id": "1c0da08a-2f98-4cdb-bf71-a5f7bae2d788",
+"subtype": "macrohood",
+"name": "Gulshan",
+"name_local": "গুলশান",
+"lat": 23.792175,
+"lng": 90.415558
+},
+{
+"id": "317b5b0b-5703-4960-8d16-5783432e33ca",
+"subtype": "macrohood",
+"name": "Shahjadpur",
+"name_local": "শাহজাদপুর",
+"lat": 23.791912,
+"lng": 90.424286
+},
+{
+"id": "18959939-a9da-4909-a1e2-11ce2003d784",
+"subtype": "microhood",
+"name": "Khilbarirtek",
+"name_local": "খিলবাড়িরটেক",
+"lat": 23.793188,
+"lng": 90.429138
+},
+{
+"id": "485c1404-59bf-4995-bdd8-33bdcc9f0b70",
+"subtype": "microhood",
+"name": "North Badda",
+"name_local": "উত্তর বাড্ডা",
+"lat": 23.785416,
+"lng": 90.42791
+},
+{
+"id": "ae7d254e-996a-41f3-b973-83c010ee91cb",
+"subtype": "neighborhood",
+"name": "Gupipara",
+"name_local": "গুপিপাড়া",
+"lat": 23.786444,
+"lng": 90.424324
+},
+{
+"id": "0a6b3e2a-bad9-42bb-b116-0d3eb2ed7d97",
+"subtype": "macrohood",
+"name": "Badda",
+"name_local": "বাড্ডা",
+"lat": 23.784214,
+"lng": 90.430511
+},
+{
+"id": "ebf22e84-ccb8-4b48-8d92-d37cb5490ff0",
+"subtype": "macrohood",
+"name": "Satarkul",
+"name_local": "সাতারকুল",
+"lat": 23.786064,
+"lng": 90.445992
+},
+{
+"id": "297a3f95-4ede-4028-83a3-8352300b72e3",
+"subtype": "microhood",
+"name": "East Nurer Chala",
+"name_local": "পূর্ব নুরের চালা",
+"lat": 23.79217,
+"lng": 90.437637
+},
+{
+"id": "41e56d2e-7236-46f0-a3e4-a58612c75467",
+"subtype": "neighborhood",
+"name": "Chinadipara",
+"name_local": "চিনাদিপাড়া",
+"lat": 23.797544,
+"lng": 90.4786
+},
+{
+"id": "32068653-9843-445b-a475-b53b659336c4",
+"subtype": "macrohood",
+"name": "Beraid",
+"name_local": "বেরাইদ",
+"lat": 23.799984,
+"lng": 90.475731
+},
+{
+"id": "bb7f12f7-ff55-44cf-82ec-a98a0e07fbe7",
+"subtype": "locality",
+"name": "Panchkhola",
+"name_local": "পাঁচখোলা",
+"lat": 23.800146,
+"lng": 90.463493
+},
+{
+"id": "49bb92af-afc1-40f1-8902-8f7f0c7d1884",
+"subtype": "microhood",
+"name": "Panchdirtek",
+"name_local": "পাঁচদীরটেক",
+"lat": 23.805927,
+"lng": 90.47168
+},
+{
+"id": "50c2965e-a3d4-4a77-826b-0c7b696d64cd",
+"subtype": "macrohood",
+"name": "Solmaid",
+"name_local": "সোলমাইদ",
+"lat": 23.805668,
+"lng": 90.433441
+},
+{
+"id": "31866336-18ef-4d3b-817d-8864d335531a",
+"subtype": "microhood",
+"name": "Noyanagar",
+"name_local": "নয়ানগর",
+"lat": 23.804314,
+"lng": 90.428356
+},
+{
+"id": "e653567e-ba9e-4e77-a203-91fc11f55084",
+"subtype": "macrohood",
+"name": "Baridhara",
+"name_local": "Baridhara",
+"lat": 23.802868,
+"lng": 90.419601
+},
+{
+"id": "791f822f-5d69-43a2-bac5-2e2e08230403",
+"subtype": "macrohood",
+"name": "Bhatara",
+"name_local": "ভাটারা",
+"lat": 23.799723,
+"lng": 90.431274
+},
+{
+"id": "f2d65061-93ec-440b-86fa-004f298acc1b",
+"subtype": "macrohood",
+"name": "Nurer Chala",
+"name_local": "নুরের চালা",
+"lat": 23.795706,
+"lng": 90.433167
+},
+{
+"id": "6e3529d1-aedc-4195-a86f-adabcabd041d",
+"subtype": "microhood",
+"name": "Gulshan 2",
+"name_local": "গুলশান ২",
+"lat": 23.794718,
+"lng": 90.413704
+},
+{
+"id": "79dbd5ba-1a3a-4600-822a-9481f9bda2cb",
+"subtype": "microhood",
+"name": "Notun Bazar",
+"name_local": "নতুন বাজার",
+"lat": 23.798296,
+"lng": 90.423965
+},
+{
+"id": "3c06af95-acac-42f2-935b-74c2029bb311",
+"subtype": "neighborhood",
+"name": "Lalsorai",
+"name_local": "লালসরাই",
+"lat": 23.803131,
+"lng": 90.389809
+},
+{
+"id": "ee52f862-2172-4916-a218-087ecc36c35b",
+"subtype": "macrohood",
+"name": "Dhaka Cantonment",
+"name_local": "ঢাকা সেনানিবাস",
+"lat": 23.804794,
+"lng": 90.398697
+},
+{
+"id": "b779cff1-27a4-43d0-a08f-42441e41d46e",
+"subtype": "microhood",
+"name": "Mirpur 15",
+"name_local": "মিরপুর ১৫",
+"lat": 23.80554,
+"lng": 90.383209
+},
+{
+"id": "6ded9c82-57dd-4743-8911-51045b5ce772",
+"subtype": "macrohood",
+"name": "Monipur",
+"name_local": "মনিপুর",
+"lat": 23.800756,
+"lng": 90.36665
+},
+{
+"id": "0f19a29c-529b-45f8-9f5f-41d68416633a",
+"subtype": "microhood",
+"name": "East Monipur",
+"name_local": "পূর্ব মনিপুর",
+"lat": 23.802153,
+"lng": 90.368599
+},
+{
+"id": "7c25c2c5-04fc-477a-9ff4-5210d8e3e443",
+"subtype": "neighborhood",
+"name": "Christian Para",
+"name_local": "খৃষ্টান পাড়া",
+"lat": 23.80442,
+"lng": 90.3675
+},
+{
+"id": "7ac60c2f-2f62-4cef-adcb-2527ed13634d",
+"subtype": "macrohood",
+"name": "Senpara Porbota",
+"name_local": "সেনপাড়া পর্বতা",
+"lat": 23.804153,
+"lng": 90.371933
+},
+{
+"id": "a25f3e51-2d97-4b3e-b05f-3427493067d6",
+"subtype": "microhood",
+"name": "Mirpur 13",
+"name_local": "মিরপুর ১৩",
+"lat": 23.806398,
+"lng": 90.377655
+},
+{
+"id": "d4966270-a97f-4653-b20c-701abdafb8a2",
+"subtype": "neighborhood",
+"name": "Folpotti",
+"name_local": "ফলপট্টি",
+"lat": 23.806118,
+"lng": 90.368057
+},
+{
+"id": "96b036f3-8c34-4355-b001-db0035e9cf58",
+"subtype": "microhood",
+"name": "Mirpur 2",
+"name_local": "মিরপুর ২",
+"lat": 23.805044,
+"lng": 90.358521
+},
+{
+"id": "4f7061b0-7e64-4b9d-a893-d91c5b374375",
+"subtype": "neighborhood",
+"name": "Mirpur 2",
+"name_local": "Mirpur 2",
+"lat": 23.806341,
+"lng": 90.357033
+},
+{
+"id": "1e688d59-ae7c-4e74-9817-83255599fbe5",
+"subtype": "microhood",
+"name": "Kazi Furi",
+"name_local": "কাজি ফুরি",
+"lat": 23.805428,
+"lng": 90.346733
+},
+{
+"id": "89d79bd8-aea3-4a6c-b7aa-13d1a2572e90",
+"subtype": "microhood",
+"name": "Mirpur 1",
+"name_local": "মিরপুর ১",
+"lat": 23.801926,
+"lng": 90.352341
+},
+{
+"id": "a3b9a25a-75e9-41ee-9881-f7b23992a63f",
+"subtype": "macrohood",
+"name": "Borobagh",
+"name_local": "বড়বাগ",
+"lat": 23.802486,
+"lng": 90.362053
+},
+{
+"id": "3e13ad25-6832-4ea9-8954-f0dc8441073a",
+"subtype": "microhood",
+"name": "Middle Monipur",
+"name_local": "মধ্য মনিপুর",
+"lat": 23.79958,
+"lng": 90.365967
+},
+{
+"id": "c86172a6-a1d6-4a60-8cdb-54ca2bffcf3a",
+"subtype": "microhood",
+"name": "Janata Housing",
+"name_local": "জনতা হাউজিং",
+"lat": 23.799515,
+"lng": 90.35804
+},
+{
+"id": "69d0bd79-7df3-4005-a925-c72455bede45",
+"subtype": "neighborhood",
+"name": "Basati Housing",
+"name_local": "বসতি হাউজিং",
+"lat": 23.800371,
+"lng": 90.360313
+},
+{
+"id": "256d5e51-bf49-4fc9-b43e-af5021f4922b",
+"subtype": "microhood",
+"name": "North Bishil",
+"name_local": "উত্তর বিশিল",
+"lat": 23.79982,
+"lng": 90.346207
+},
+{
+"id": "c5b54082-2b62-4b48-8384-bcd738b5ae76",
+"subtype": "neighborhood",
+"name": "Kolwala Para",
+"name_local": "কলওয়ালা পাড়া",
+"lat": 23.798272,
+"lng": 90.35437
+},
+{
+"id": "e3c82788-fb56-4662-9540-ff4a0dc8f63a",
+"subtype": "macrohood",
+"name": "Bishil",
+"name_local": "বিশিল",
+"lat": 23.796272,
+"lng": 90.34993
+},
+{
+"id": "d28e5142-7db0-4597-9437-e69a2301820e",
+"subtype": "microhood",
+"name": "South Bishil",
+"name_local": "দক্ষিণ বিশিল",
+"lat": 23.795055,
+"lng": 90.351624
+},
+{
+"id": "b8edd08b-3af7-4bca-b671-ac5137ad7ea6",
+"subtype": "macrohood",
+"name": "Shah Ali Bagh",
+"name_local": "শাহ আলী বাগ",
+"lat": 23.797472,
+"lng": 90.356361
+},
+{
+"id": "3d4e7e3f-4621-4348-a522-5242cc8da0e4",
+"subtype": "microhood",
+"name": "West Monipur",
+"name_local": "পশ্চিম মনিপুর",
+"lat": 23.797026,
+"lng": 90.364349
+},
+{
+"id": "bc537189-1544-4b5d-be50-cbe3a808b6a4",
+"subtype": "neighborhood",
+"name": "Mollapara",
+"name_local": "মোল্লাপাড়া",
+"lat": 23.795229,
+"lng": 90.364433
+},
+{
+"id": "74ae659e-a4c8-4402-bc66-c5223ac3d722",
+"subtype": "microhood",
+"name": "South Monipur",
+"name_local": "দক্ষিণ মনিপুর",
+"lat": 23.795437,
+"lng": 90.367386
+},
+{
+"id": "36818471-a4b9-4329-9385-d2c9e6d493a4",
+"subtype": "microhood",
+"name": "West Kazipara",
+"name_local": "পশ্চিম কাজিপাড়া",
+"lat": 23.798721,
+"lng": 90.370308
+},
+{
+"id": "b6a8c686-df38-4015-9939-41ccbb488937",
+"subtype": "macrohood",
+"name": "Kazipara",
+"name_local": "কাজীপাড়া",
+"lat": 23.799248,
+"lng": 90.372597
+},
+{
+"id": "ca0b6834-7dc3-4945-a6f8-88d3a7dfd477",
+"subtype": "microhood",
+"name": "East Kazipara",
+"name_local": "পূর্ব কাজীপাড়া",
+"lat": 23.799232,
+"lng": 90.376045
+},
+{
+"id": "571698a8-e2a2-491e-8a71-67ebbfe27edd",
+"subtype": "microhood",
+"name": "Mirpur 14",
+"name_local": "মিরপুর ১৪",
+"lat": 23.798841,
+"lng": 90.384708
+},
+{
+"id": "52231fb2-66a0-40c4-9e87-0ded0a10cfbb",
+"subtype": "neighborhood",
+"name": "Senapolli",
+"name_local": "সেনাপল্লী",
+"lat": 23.798128,
+"lng": 90.38937
+},
+{
+"id": "d0ba829e-8389-484a-ba0f-07f6d8572e09",
+"subtype": "microhood",
+"name": "Kochukhet",
+"name_local": "কচুক্ষেত",
+"lat": 23.796024,
+"lng": 90.389107
+},
+{
+"id": "8d348e83-db9a-4241-98e2-cd2ac124b443",
+"subtype": "microhood",
+"name": "North Ibrahimpur",
+"name_local": "উত্তর ইব্রাহিমপুর",
+"lat": 23.797421,
+"lng": 90.383244
+},
+{
+"id": "ef611c3b-a941-4fa1-92eb-97de5592ad3d",
+"subtype": "macrohood",
+"name": "Ibrahimpur",
+"name_local": "ইব্রাহিমপুর",
+"lat": 23.795393,
+"lng": 90.384338
+},
+{
+"id": "9c9953a3-0799-4d8f-b867-dd043f0d46b5",
+"subtype": "microhood",
+"name": "South Ibrahimpur",
+"name_local": "দক্ষিণ ইব্রাহিমপুর",
+"lat": 23.793623,
+"lng": 90.385017
+},
+{
+"id": "53d631ef-37e1-460e-a2af-9636b2de6f97",
+"subtype": "microhood",
+"name": "East Shewrapara",
+"name_local": "পূর্ব শেওড়াপাড়া",
+"lat": 23.794275,
+"lng": 90.377041
+},
+{
+"id": "caa9d8f2-a635-4e08-babb-b0f9070cb31d",
+"subtype": "macrohood",
+"name": "Shewrapara",
+"name_local": "শেওড়াপাড়া",
+"lat": 23.792433,
+"lng": 90.37516
+},
+{
+"id": "48c3852f-5e7e-4c8c-972c-da64668c4013",
+"subtype": "microhood",
+"name": "West Shewrapara",
+"name_local": "পশ্চিম শেওড়াপাড়া",
+"lat": 23.790104,
+"lng": 90.372864
+},
+{
+"id": "ff84d2da-d34a-4e3a-aed9-b70e549bb8f5",
+"subtype": "macrohood",
+"name": "Pirerbag",
+"name_local": "পীরেরবাগ",
+"lat": 23.790176,
+"lng": 90.366615
+},
+{
+"id": "65ba8360-6b10-4829-a722-826464792e8a",
+"subtype": "neighborhood",
+"name": "Oli Miar Tek",
+"name_local": "অলি মিয়ার টেক",
+"lat": 23.789528,
+"lng": 90.370472
+},
+{
+"id": "66aff3bb-1b78-48cb-b371-0279fb07dc59",
+"subtype": "microhood",
+"name": "Middle Pirerbag",
+"name_local": "মধ্য পীরেরবাগ",
+"lat": 23.788887,
+"lng": 90.366676
+},
+{
+"id": "6d29e4ce-b841-427e-a938-d375c5ed1ffc",
+"subtype": "microhood",
+"name": "North Kafrul",
+"name_local": "উত্তর কাফরুল",
+"lat": 23.79133,
+"lng": 90.384274
+},
+{
+"id": "cdaebcf9-50d3-4097-9d37-d6b6e6144dce",
+"subtype": "macrohood",
+"name": "Kafrul",
+"name_local": "কাফরুল",
+"lat": 23.789158,
+"lng": 90.385628
+},
+{
+"id": "5adf748b-dd56-44fa-b139-91b13188dd0d",
+"subtype": "neighborhood",
+"name": "East Kafrul",
+"name_local": "পূর্ব কাফরুল",
+"lat": 23.787529,
+"lng": 90.387402
+},
+{
+"id": "e1966f8a-c067-477d-b883-59462a2e22f0",
+"subtype": "microhood",
+"name": "South Kafrul",
+"name_local": "দক্ষিণ কাফরুল",
+"lat": 23.786053,
+"lng": 90.38459
+},
+{
+"id": "f367f123-dd6d-4162-b946-7d948ef9e7c8",
+"subtype": "neighborhood",
+"name": "Rojonigondha",
+"name_local": "রজনীগন্ধা",
+"lat": 23.786705,
+"lng": 90.389565
+},
+{
+"id": "b573890e-39bb-4177-bd52-69bbef10b317",
+"subtype": "microhood",
+"name": "West Kafrul",
+"name_local": "পশ্চিম কাফরুল",
+"lat": 23.784914,
+"lng": 90.375595
+},
+{
+"id": "74f13cbf-4c7b-4c81-8833-012f8255b64d",
+"subtype": "neighborhood",
+"name": "Taltola",
+"name_local": "তালতলা",
+"lat": 23.783716,
+"lng": 90.375099
+},
+{
+"id": "55dcf69c-6ed4-4312-a0b5-43edd85c692b",
+"subtype": "neighborhood",
+"name": "Amtola",
+"name_local": "আমতলা",
+"lat": 23.784676,
+"lng": 90.367676
+},
+{
+"id": "04ace7f1-1928-4141-abed-9fb451e4e207",
+"subtype": "microhood",
+"name": "South Pirerbag",
+"name_local": "দক্ষিণ পীরেরবাগ",
+"lat": 23.78598,
+"lng": 90.369217
+},
+{
+"id": "0b061fd2-af1e-442a-a559-f1538f321f84",
+"subtype": "neighborhood",
+"name": "Mukti Housing",
+"name_local": "মুক্তি হাউজিং",
+"lat": 23.785807,
+"lng": 90.371696
+},
+{
+"id": "0d3ae6d4-f884-4f8e-8c01-028a98b3c0fd",
+"subtype": "neighborhood",
+"name": "Jhilpar",
+"name_local": "ঝিলপাড়",
+"lat": 23.787085,
+"lng": 90.365036
+},
+{
+"id": "bc7dbeec-f5cb-4bf2-bcda-7245b0fe3270",
+"subtype": "neighborhood",
+"name": "Sonali Nagar",
+"name_local": "সোনালি নগর",
+"lat": 23.787415,
+"lng": 90.363846
+},
+{
+"id": "134bf343-8ba1-4058-90af-45eb2b63f437",
+"subtype": "neighborhood",
+"name": "Bottola",
+"name_local": "বটতলা",
+"lat": 23.787611,
+"lng": 90.363121
+},
+{
+"id": "9f6e73a2-01d5-4fe2-8c4a-7e553a8854ea",
+"subtype": "microhood",
+"name": "Road Research Lab",
+"name_local": "সড়ক গবেষণাগার",
+"lat": 23.786589,
+"lng": 90.356285
+},
+{
+"id": "20db8d8b-2cbc-46cb-be84-59dde78b2a90",
+"subtype": "microhood",
+"name": "South Paikpara",
+"name_local": "দক্ষিণ পাইকপাড়া",
+"lat": 23.785791,
+"lng": 90.362045
+},
+{
+"id": "faccf324-4f39-4a05-95f3-c14ba87aaf82",
+"subtype": "neighborhood",
+"name": "Nonderbag",
+"name_local": "নন্দেরবাগ",
+"lat": 23.783468,
+"lng": 90.348846
+},
+{
+"id": "7f4df7fe-ad6f-4c89-8539-98ae6416732f",
+"subtype": "macrohood",
+"name": "Gabtali",
+"name_local": "গাবতলী",
+"lat": 23.782772,
+"lng": 90.343731
+},
+{
+"id": "10e3a87d-5054-4682-aa4d-b1d29e7c5c2b",
+"subtype": "neighborhood",
+"name": "Basupara",
+"name_local": "বাসুপাড়া",
+"lat": 23.78528,
+"lng": 90.344799
+},
+{
+"id": "17ca1f07-245f-49ab-8a54-aa80529bebce",
+"subtype": "microhood",
+"name": "1st Colony",
+"name_local": "১ম কলোনী",
+"lat": 23.786194,
+"lng": 90.346901
+},
+{
+"id": "3d150beb-83aa-42c0-8423-98a718eb56b4",
+"subtype": "neighborhood",
+"name": "Baten Nagar",
+"name_local": "বাতেন নগর",
+"lat": 23.786472,
+"lng": 90.348759
+},
+{
+"id": "f80bd138-cfb7-4c51-bbed-f5062a720d35",
+"subtype": "microhood",
+"name": "3rd Colony",
+"name_local": "৩য় কলোনী",
+"lat": 23.788816,
+"lng": 90.344891
+},
+{
+"id": "b3bc9beb-1b21-4674-9767-011e9047c491",
+"subtype": "macrohood",
+"name": "Lalkuthi",
+"name_local": "লালকুঠি",
+"lat": 23.789482,
+"lng": 90.34655
+},
+{
+"id": "f32e2c27-0868-41ac-8752-45bd187ac011",
+"subtype": "microhood",
+"name": "Bardhanbari",
+"name_local": "বর্ধনবাড়ী",
+"lat": 23.790884,
+"lng": 90.344452
+},
+{
+"id": "f3f008d9-189a-49e7-a2eb-4928d10e6425",
+"subtype": "neighborhood",
+"name": "Staff Quarrter",
+"name_local": "স্টাফ কোয়ার্টার",
+"lat": 23.790173,
+"lng": 90.352982
+},
+{
+"id": "231a2f15-8214-491f-a7da-e9f27c1a80df",
+"subtype": "macrohood",
+"name": "Tolarbag",
+"name_local": "টোলারবাগ",
+"lat": 23.789101,
+"lng": 90.352051
+},
+{
+"id": "90b1e911-ae9c-4083-b01f-8efdaf3ada05",
+"subtype": "neighborhood",
+"name": "Shah Shaheb Nogor",
+"name_local": "শাহ সাহেব নগর",
+"lat": 23.789263,
+"lng": 90.356705
+},
+{
+"id": "1e0b449d-0241-4bca-b38f-6aa43fb85c28",
+"subtype": "macrohood",
+"name": "Paikpara",
+"name_local": "পাইকপাড়া",
+"lat": 23.788439,
+"lng": 90.361099
+},
+{
+"id": "733a616f-7b31-4573-8477-4d15a12a08dd",
+"subtype": "neighborhood",
+"name": "Bow Bazar",
+"name_local": "বউ বাজার",
+"lat": 23.789083,
+"lng": 90.361988
+},
+{
+"id": "9c56e510-d83c-41a1-b2b8-241a445b9217",
+"subtype": "neighborhood",
+"name": "Shimultola",
+"name_local": "শিমুলতলা",
+"lat": 23.788574,
+"lng": 90.365486
+},
+{
+"id": "15fc60e0-fb65-44e6-94b0-e23595003cdc",
+"subtype": "neighborhood",
+"name": "West Pirerbag",
+"name_local": "পশ্চিম পীরেরবাগ",
+"lat": 23.789284,
+"lng": 90.364212
+},
+{
+"id": "c294b69e-3e4a-4c01-9b51-7a0a45efb84b",
+"subtype": "microhood",
+"name": "Middle Paikpara",
+"name_local": "মধ্য পাইকপাড়া",
+"lat": 23.790051,
+"lng": 90.359825
+},
+{
+"id": "fe22239b-bece-4364-bf61-ac8bc24e2f52",
+"subtype": "microhood",
+"name": "Biharipara",
+"name_local": "বিহারিপাড়া",
+"lat": 23.790543,
+"lng": 90.356342
+},
+{
+"id": "9f0449ef-ca02-4329-97c2-4142b84b0fd5",
+"subtype": "neighborhood",
+"name": "Habuler Pukurpar",
+"name_local": "হাবুলের পুকুরপাড়",
+"lat": 23.79295,
+"lng": 90.360298
+},
+{
+"id": "20cbc5b3-02ef-4774-bcf5-f20b247ff322",
+"subtype": "microhood",
+"name": "North Pirerbag",
+"name_local": "উত্তর পীরেরবাগ",
+"lat": 23.791927,
+"lng": 90.36536
+},
+{
+"id": "0f15d6c4-e962-4c0a-9718-a4a81b3ae334",
+"subtype": "macrohood",
+"name": "Ahmed Nagar",
+"name_local": "আহমেদ নগর",
+"lat": 23.793628,
+"lng": 90.360077
+},
+{
+"id": "1ffcbfbb-3507-4e93-b5f3-33af4b195af4",
+"subtype": "microhood",
+"name": "2nd Colony",
+"name_local": "২য় কলোনী",
+"lat": 23.792349,
+"lng": 90.348396
+},
+{
+"id": "bad6ffcf-2405-48fb-8bd3-0d85eef5a0f7",
+"subtype": "microhood",
+"name": "Golartek",
+"name_local": "গোলারটেক",
+"lat": 23.792894,
+"lng": 90.341614
+},
+{
+"id": "07bd7803-cad0-4a27-b733-0ae0461f7aee",
+"subtype": "neighborhood",
+"name": "Jahanabad",
+"name_local": "জাহানাবাদ",
+"lat": 23.791473,
+"lng": 90.34063
+},
+{
+"id": "6a9ec00d-e19c-46b7-be80-c5757f94f381",
+"subtype": "locality",
+"name": "Salehpur",
+"name_local": "সালেহপুর",
+"lat": 23.788712,
+"lng": 90.324173
+},
+{
+"id": "ba2b6d2c-be0b-41fb-a840-8e671bf567fb",
+"subtype": "locality",
+"name": "Isakabad",
+"name_local": "ইসাকাবাদ",
+"lat": 23.788542,
+"lng": 90.335262
+},
+{
+"id": "5656c8c5-cbae-42d8-b575-a607bcc1d4c5",
+"subtype": "locality",
+"name": "Melartek",
+"name_local": "মেলারটেক",
+"lat": 23.790499,
+"lng": 90.336678
+},
+{
+"id": "75c2bd31-3a84-4f7f-bb7f-9e75e98a7fbc",
+"subtype": "microhood",
+"name": "Harirampur",
+"name_local": "হরিরামপুর",
+"lat": 23.789579,
+"lng": 90.340912
+},
+{
+"id": "18fe0caf-5a64-470e-b520-511db06ba22e",
+"subtype": "microhood",
+"name": "Anandanagar",
+"name_local": "আনন্দনগর",
+"lat": 23.788177,
+"lng": 90.34243
+},
+{
+"id": "9b0691b4-4980-4db8-808f-f96b1d8c7d2c",
+"subtype": "microhood",
+"name": "Boro Bazar",
+"name_local": "বড় বাজার",
+"lat": 23.787086,
+"lng": 90.340271
+},
+{
+"id": "f8d45550-96c5-4b95-91f9-dc7378dd37d9",
+"subtype": "microhood",
+"name": "Hijla",
+"name_local": "হিজলা",
+"lat": 23.786604,
+"lng": 90.333305
+},
+{
+"id": "cab903dc-661f-414e-a0c1-8f8856749bca",
+"subtype": "microhood",
+"name": "Kotbari",
+"name_local": "কোটবাড়ী",
+"lat": 23.78474,
+"lng": 90.339317
+},
+{
+"id": "ef53ef78-ccda-4d9e-8914-6fb2d8adc95a",
+"subtype": "microhood",
+"name": "Bagbari",
+"name_local": "বাগবাড়ী",
+"lat": 23.784204,
+"lng": 90.342178
+},
+{
+"id": "9e159355-f5be-4907-b1f0-f037d9a12683",
+"subtype": "locality",
+"name": "Bordeshi",
+"name_local": "বরদেশী",
+"lat": 23.783754,
+"lng": 90.329384
+},
+{
+"id": "bf5059a1-712c-459f-bc6b-649ef8477a8f",
+"subtype": "microhood",
+"name": "Aminbazar",
+"name_local": "আমিনবাজার",
+"lat": 23.786495,
+"lng": 90.330177
+},
+{
+"id": "01e816eb-1519-4a72-9478-7709b9f4c165",
+"subtype": "microhood",
+"name": "Begunbari",
+"name_local": "বেগুনবাড়ী",
+"lat": 23.787844,
+"lng": 90.330994
+},
+{
+"id": "524df852-3bec-4c3f-b69e-d3b914228e5d",
+"subtype": "macrohood",
+"name": "Modhumoti Model Town",
+"name_local": "মধুমতি মডেল টাউন",
+"lat": 23.78607,
+"lng": 90.302269
+},
+{
+"id": "4e9a6dff-829c-4dcd-9cdd-5186143132ee",
+"subtype": "microhood",
+"name": "Chhoto Diabari",
+"name_local": "ছোট দিয়াবাড়ী",
+"lat": 23.797201,
+"lng": 90.341305
+},
+{
+"id": "f74d0d31-7336-47fd-a296-c95d88e1f0e3",
+"subtype": "locality",
+"name": "Kaundia",
+"name_local": "কাউন্দিয়া",
+"lat": 23.798288,
+"lng": 90.335777
+},
+{
+"id": "88b2b9c9-7c65-4c4e-bda0-8415b4c60d78",
+"subtype": "locality",
+"name": "Baghsatra",
+"name_local": "বাঘসাত্রা",
+"lat": 23.800879,
+"lng": 90.340294
+},
+{
+"id": "2bcf0eec-137d-4cb9-8f98-a171d689a43a",
+"subtype": "macrohood",
+"name": "Nobaberbag",
+"name_local": "নবাবেরবাগ",
+"lat": 23.808958,
+"lng": 90.341324
+},
+{
+"id": "b6482933-f334-4861-89c3-cf5a65b90c7e",
+"subtype": "locality",
+"name": "Banagram",
+"name_local": "বনগ্রাম",
+"lat": 23.817387,
+"lng": 90.311047
+},
+{
+"id": "5040cabc-f284-4b9e-97ba-4c85ad8a479c",
+"subtype": "microhood",
+"name": "Goran Chatbari",
+"name_local": "গোড়ান চটবাড়ী",
+"lat": 23.821003,
+"lng": 90.342407
+},
+{
+"id": "f791d500-0641-45da-b920-fb6414561e6d",
+"subtype": "microhood",
+"name": "Extended Pallabi",
+"name_local": "বর্ধিত পল্লবী",
+"lat": 23.823231,
+"lng": 90.359917
+},
+{
+"id": "0c99e984-4cf2-4924-b644-227b474f48ae",
+"subtype": "macrohood",
+"name": "Pallabi",
+"name_local": "পল্লবী",
+"lat": 23.824995,
+"lng": 90.357975
+},
+{
+"id": "e14a9688-dc94-4c2b-a19b-5ec4670a33b2",
+"subtype": "microhood",
+"name": "Pallabi 2",
+"name_local": "পল্লবী ২",
+"lat": 23.823505,
+"lng": 90.353111
+},
+{
+"id": "42af66a4-ba66-47d6-9542-8fc1dd2d820e",
+"subtype": "microhood",
+"name": "Eastern Housing",
+"name_local": "ইস্টার্ন হাউজিং",
+"lat": 23.830582,
+"lng": 90.350788
+},
+{
+"id": "d88c384a-0d89-45fe-998a-374f5ab42faa",
+"subtype": "microhood",
+"name": "Duaripara",
+"name_local": "দুয়ারিপাড়া",
+"lat": 23.827265,
+"lng": 90.356544
+},
+{
+"id": "4f1b9124-590b-4483-8e60-d82a11a11c5b",
+"subtype": "microhood",
+"name": "Mirpur 12",
+"name_local": "মিরপুর ১২",
+"lat": 23.825378,
+"lng": 90.369713
+},
+{
+"id": "b4ed65b6-e138-4f54-889b-3e075bc79bec",
+"subtype": "microhood",
+"name": "Mastertek",
+"name_local": "মাস্টারটেক",
+"lat": 23.827751,
+"lng": 90.385887
+},
+{
+"id": "9e4874f0-fa9f-48a7-be75-be8952ab8902",
+"subtype": "microhood",
+"name": "Namapara",
+"name_local": "নামাপাড়া",
+"lat": 23.822197,
+"lng": 90.388359
+},
+{
+"id": "4904b28f-169d-4986-9744-22c7acc7b0f3",
+"subtype": "microhood",
+"name": "Kalshi",
+"name_local": "কালশী",
+"lat": 23.821825,
+"lng": 90.377365
+},
+{
+"id": "3eee93ce-ee6c-4419-ad80-4271d8414c63",
+"subtype": "microhood",
+"name": "Bauniabad",
+"name_local": "বাউনিয়াবাদ",
+"lat": 23.820843,
+"lng": 90.380623
+},
+{
+"id": "c4559bc9-4cdc-41de-b3f5-ec5b86c16a92",
+"subtype": "microhood",
+"name": "Polash Nagar",
+"name_local": "পলাশ নগর",
+"lat": 23.814632,
+"lng": 90.381775
+},
+{
+"id": "9a576e14-43c9-4ccc-a106-3b70c8ef2e80",
+"subtype": "neighborhood",
+"name": "Lalmati",
+"name_local": "লালমাটি",
+"lat": 23.818316,
+"lng": 90.377731
+},
+{
+"id": "e79514ec-aa3f-495e-ad6b-b22acdd5a1c3",
+"subtype": "microhood",
+"name": "Mirpur 11",
+"name_local": "মিরপুর ১১",
+"lat": 23.817925,
+"lng": 90.372131
+},
+{
+"id": "9cfa1047-b7b7-4f6c-b137-9dc044e4d738",
+"subtype": "microhood",
+"name": "Mirpur 7",
+"name_local": "মিরপুর ৭",
+"lat": 23.818343,
+"lng": 90.36306
+},
+{
+"id": "ac77dec0-bce0-4f58-b47e-a8e5c239ac65",
+"subtype": "microhood",
+"name": "Rupnagar",
+"name_local": "রূপনগর",
+"lat": 23.814671,
+"lng": 90.354565
+},
+{
+"id": "2db8377f-3b67-4af2-9a02-019ad5d14d7f",
+"subtype": "macrohood",
+"name": "Mirpur",
+"name_local": "মিরপুর",
+"lat": 23.812365,
+"lng": 90.364082
+},
+{
+"id": "f31f7e3c-0b4b-472d-a75c-fdc3f3509657",
+"subtype": "microhood",
+"name": "Mirpur 6",
+"name_local": "মিরপুর ৬",
+"lat": 23.810507,
+"lng": 90.363552
+},
+{
+"id": "68c5cd19-c2d5-4aca-8358-434a61d0f636",
+"subtype": "microhood",
+"name": "Shialbari",
+"name_local": "শিয়ালবাড়ী",
+"lat": 23.809931,
+"lng": 90.35791
+},
+{
+"id": "a49a2b91-58be-4136-9d18-e75ddfcf367f",
+"subtype": "microhood",
+"name": "Mirpur 3",
+"name_local": "মিরপুর ৩",
+"lat": 23.808125,
+"lng": 90.354523
+},
+{
+"id": "966dda56-d6ab-409c-8e2f-5f8464ce63a8",
+"subtype": "microhood",
+"name": "Mirpur 10",
+"name_local": "মিরপুর ১০",
+"lat": 23.810406,
+"lng": 90.371468
+},
+{
+"id": "38ce31b3-65fc-4c17-8d2d-153e0afd4368",
+"subtype": "microhood",
+"name": "Baishteki",
+"name_local": "বাইশটেকি",
+"lat": 23.809647,
+"lng": 90.380112
+},
+{
+"id": "68898f2a-8432-49d1-9b88-de8699fdbc96",
+"subtype": "microhood",
+"name": "Dhamalkot",
+"name_local": "ধামালকোট",
+"lat": 23.807302,
+"lng": 90.386841
+},
+{
+"id": "8b778f5f-a605-4725-971a-b7fd292df9b0",
+"subtype": "microhood",
+"name": "Nirjhor Residential",
+"name_local": "নির্ঝর আবাসিক",
+"lat": 23.808233,
+"lng": 90.393242
+},
+{
+"id": "c1dcb2a4-9a57-4f29-9a8c-986790fcb630",
+"subtype": "macrohood",
+"name": "Bhashantek",
+"name_local": "ভাষানটেক",
+"lat": 23.813585,
+"lng": 90.389824
+},
+{
+"id": "c9e12829-e630-4cad-9550-31db9f496253",
+"subtype": "macrohood",
+"name": "Matikata",
+"name_local": "মাটিকাটা",
+"lat": 23.818377,
+"lng": 90.395267
+},
+{
+"id": "f99b7776-998b-47b0-9878-c9a347416dc4",
+"subtype": "neighborhood",
+"name": "Zia Colony",
+"name_local": "জিয়া কলোনি",
+"lat": 23.818597,
+"lng": 90.406868
+},
+{
+"id": "5e0301e7-7f8e-4443-a336-1f7a1b3b069b",
+"subtype": "microhood",
+"name": "Baridhara DOHS",
+"name_local": "বারিধারা ডিওএইচএস",
+"lat": 23.813118,
+"lng": 90.413124
+},
+{
+"id": "f48f5436-59a7-4ec0-827d-119200653ef0",
+"subtype": "macrohood",
+"name": "Joar Sahara",
+"name_local": "জোয়ার সাহারা",
+"lat": 23.815168,
+"lng": 90.417648
+},
+{
+"id": "91f396c0-ae95-44bb-9805-b52df048f261",
+"subtype": "macrohood",
+"name": "Kuril",
+"name_local": "কুড়িল",
+"lat": 23.818136,
+"lng": 90.422134
+},
+{
+"id": "e05a5d78-23db-4995-9029-4d87d3ff044c",
+"subtype": "microhood",
+"name": "Block C",
+"name_local": "ব্লক সি",
+"lat": 23.81839,
+"lng": 90.427776
+},
+{
+"id": "df9ddf22-a4d6-444f-a4f3-9f81952a78de",
+"subtype": "microhood",
+"name": "Block D",
+"name_local": "ব্লক ডি",
+"lat": 23.815985,
+"lng": 90.433258
+},
+{
+"id": "394d2d70-6962-42d6-bc4f-769611e924f1",
+"subtype": "microhood",
+"name": "Block B",
+"name_local": "ব্লক বি",
+"lat": 23.814398,
+"lng": 90.428162
+},
+{
+"id": "577fcf2e-e4f4-4f5f-b657-1c7f385cdfdd",
+"subtype": "microhood",
+"name": "Block E",
+"name_local": "ব্লক ই",
+"lat": 23.811237,
+"lng": 90.432709
+},
+{
+"id": "62824f74-2e8b-4ba7-a550-4b20ac396bd7",
+"subtype": "microhood",
+"name": "Block A",
+"name_local": "ব্লক এ",
+"lat": 23.811087,
+"lng": 90.428299
+},
+{
+"id": "edba0139-965a-48bb-bd19-fa07692eb7c2",
+"subtype": "microhood",
+"name": "Nadda",
+"name_local": "নদ্দা",
+"lat": 23.810371,
+"lng": 90.419518
+},
+{
+"id": "01ed244d-eab1-4f0b-bf9c-d5706a447282",
+"subtype": "microhood",
+"name": "Kalachandpur",
+"name_local": "কালাচাঁদপুর",
+"lat": 23.808966,
+"lng": 90.416611
+},
+{
+"id": "d3c811d2-2b52-47ef-8d12-1a1b56d5d2b7",
+"subtype": "microhood",
+"name": "Nasirertek",
+"name_local": "নাসিরেরটেক",
+"lat": 23.807491,
+"lng": 90.437473
+},
+{
+"id": "2d140f49-b610-4f04-b85a-7700ee956274",
+"subtype": "microhood",
+"name": "Kathaldia",
+"name_local": "কাঁঠালদিয়া",
+"lat": 23.806835,
+"lng": 90.456596
+},
+{
+"id": "3a108306-5cbf-4067-ba93-22ba0f24d803",
+"subtype": "microhood",
+"name": "Block P",
+"name_local": "ব্লক পি",
+"lat": 23.815632,
+"lng": 90.472763
+},
+{
+"id": "abba9469-d9d9-4972-89c7-3becc51bd298",
+"subtype": "microhood",
+"name": "Block I",
+"name_local": "ব্লক আই",
+"lat": 23.817394,
+"lng": 90.440048
+},
+{
+"id": "3faede20-76eb-40d1-9a8e-3b0022e1ba87",
+"subtype": "macrohood",
+"name": "Bashundhara Residential Area",
+"name_local": "বসুন্ধরা আবাসিক এলাকা",
+"lat": 23.818928,
+"lng": 90.436829
+},
+{
+"id": "5384667a-4307-4230-8649-95ccf9020157",
+"subtype": "microhood",
+"name": "Block H",
+"name_local": "ব্লক এইচ",
+"lat": 23.82473,
+"lng": 90.439545
+},
+{
+"id": "43723a90-e3ba-45d4-9d09-09c76b299f0f",
+"subtype": "microhood",
+"name": "Block K",
+"name_local": "ব্লক কে",
+"lat": 23.823086,
+"lng": 90.446098
+},
+{
+"id": "1fc7ce23-bafb-48f4-a421-a50f0dccd288",
+"subtype": "microhood",
+"name": "Block J",
+"name_local": "ব্লক জে",
+"lat": 23.822784,
+"lng": 90.442574
+},
+{
+"id": "6ca6cf96-731e-40d8-b308-c854d840014d",
+"subtype": "microhood",
+"name": "Block M",
+"name_local": "ব্লক এম",
+"lat": 23.821917,
+"lng": 90.455597
+},
+{
+"id": "e26d8c97-ced6-4510-9633-54cff99c63b6",
+"subtype": "microhood",
+"name": "Block L",
+"name_local": "ব্লক এল",
+"lat": 23.821561,
+"lng": 90.450626
+},
+{
+"id": "f664c8bd-e955-489b-9a85-4f6faec7157f",
+"subtype": "neighborhood",
+"name": "Nur Para",
+"name_local": "নুরপাড়া",
+"lat": 23.824369,
+"lng": 90.47263
+},
+{
+"id": "d104557f-ba96-42a2-8c22-96caf1a19dd9",
+"subtype": "microhood",
+"name": "Block N",
+"name_local": "ব্লক এন",
+"lat": 23.822469,
+"lng": 90.462406
+},
+{
+"id": "5150e9b5-2d84-4863-8788-833b0b1da3d0",
+"subtype": "neighborhood",
+"name": "Paschim Hajipara",
+"name_local": "পশ্চিম হাজি পাড়া",
+"lat": 23.828537,
+"lng": 90.472366
+},
+{
+"id": "bc652996-cea9-4e3c-a561-bd73d74f6df5",
+"subtype": "locality",
+"name": "Bepari Para",
+"name_local": "বেপারী পাড়া",
+"lat": 23.828739,
+"lng": 90.475082
+},
+{
+"id": "9b0f16b7-b41f-430e-b72d-4a27411f54d0",
+"subtype": "microhood",
+"name": "Nikunja",
+"name_local": "নিকুঞ্জ",
+"lat": 23.830256,
+"lng": 90.417877
+},
+{
+"id": "ea822ef5-7718-4776-a25f-92b85b6f2d4b",
+"subtype": "microhood",
+"name": "Tanpara",
+"name_local": "টানপাড়া",
+"lat": 23.827202,
+"lng": 90.414398
+},
+{
+"id": "49961b44-b863-4bcb-ab0c-6a27ae13d344",
+"subtype": "microhood",
+"name": "Block G",
+"name_local": "ব্লক জি",
+"lat": 23.824453,
+"lng": 90.433498
+},
+{
+"id": "67b56a2c-c625-4245-8ff6-6dbb2bcf8e1a",
+"subtype": "microhood",
+"name": "Block F",
+"name_local": "ব্লক এফ",
+"lat": 23.820282,
+"lng": 90.433578
+},
+{
+"id": "03dc03ea-33be-444c-b1e2-782fd9949ec6",
+"subtype": "neighborhood",
+"name": "Nikunja 1",
+"name_local": "নিকুঞ্জ ১",
+"lat": 23.824278,
+"lng": 90.419174
+},
+{
+"id": "384d1db0-7cce-4d50-a728-4e6f4a65bc77",
+"subtype": "microhood",
+"name": "Kuratoli",
+"name_local": "কুরাতলি",
+"lat": 23.823793,
+"lng": 90.423687
+},
+{
+"id": "88e8ff53-57c2-4e85-a701-42e7afaeaa7b",
+"subtype": "macrohood",
+"name": "Manikdi",
+"name_local": "মানিকদি",
+"lat": 23.826223,
+"lng": 90.391808
+},
+{
+"id": "c111e429-9a70-4ef8-9642-2532c32a302a",
+"subtype": "macrohood",
+"name": "Kurmitola",
+"name_local": "কুর্মিটোলা",
+"lat": 23.825184,
+"lng": 90.4058
+},
+{
+"id": "c573779d-0891-43f5-b076-719155a456fb",
+"subtype": "neighborhood",
+"name": "Balughat",
+"name_local": "বালুঘাট",
+"lat": 23.828936,
+"lng": 90.390415
+},
+{
+"id": "3218344d-189d-4f4e-833a-ca6442378ccf",
+"subtype": "microhood",
+"name": "Namapara",
+"name_local": "নামাপাড়া",
+"lat": 23.834801,
+"lng": 90.431656
+},
+{
+"id": "9e156635-8356-4643-9f00-04c347f7ba69",
+"subtype": "neighborhood",
+"name": "Khanpara",
+"name_local": "খানপাড়া",
+"lat": 23.834244,
+"lng": 90.421883
+},
+{
+"id": "12903be2-ee8b-461b-8fdb-92e07dfa3493",
+"subtype": "neighborhood",
+"name": "Nikunja 2",
+"name_local": "নিকুঞ্জ ২",
+"lat": 23.832296,
+"lng": 90.417164
+},
+{
+"id": "9f5e1e77-adfb-48f0-9b9a-9ac4d7805fd0",
+"subtype": "macrohood",
+"name": "Khilkhet",
+"name_local": "খিলক্ষেত",
+"lat": 23.831669,
+"lng": 90.424828
+},
+{
+"id": "d9b466b9-da5f-4647-878c-763124365cda",
+"subtype": "macrohood",
+"name": "Dumni",
+"name_local": "ডুমনী",
+"lat": 23.831329,
+"lng": 90.471909
+},
+{
+"id": "5cd92cd7-6a2b-47cc-8387-c3d691013196",
+"subtype": "neighborhood",
+"name": "Mastul",
+"name_local": "মাস্তুল",
+"lat": 23.838755,
+"lng": 90.471725
+},
+{
+"id": "4d15643a-c44a-47b5-a2bf-6094a60bbf9b",
+"subtype": "microhood",
+"name": "Sector 13",
+"name_local": "সেক্টর ১৩",
+"lat": 23.842192,
+"lng": 90.480682
+},
+{
+"id": "9e40e27d-0798-4e2d-8438-6b2fabdd8bdc",
+"subtype": "macrohood",
+"name": "Borua",
+"name_local": "বরুয়া",
+"lat": 23.839174,
+"lng": 90.443901
+},
+{
+"id": "30295ea2-d7be-490a-871f-745ecaf8eefe",
+"subtype": "microhood",
+"name": "Sector 14",
+"name_local": "সেক্টর ১৪",
+"lat": 23.84466,
+"lng": 90.475319
+},
+{
+"id": "0d187807-e358-4f89-b505-d112c7da6eab",
+"subtype": "microhood",
+"name": "Sector 15",
+"name_local": "সেক্টর ১৫",
+"lat": 23.852478,
+"lng": 90.478485
+},
+{
+"id": "94efa749-b1be-4015-94cc-518825e83324",
+"subtype": "microhood",
+"name": "Baothar",
+"name_local": "বাওথার",
+"lat": 23.853674,
+"lng": 90.459198
+},
+{
+"id": "8a1d518b-4389-4eea-b297-e20bdc20043e",
+"subtype": "neighborhood",
+"name": "Taltola",
+"name_local": "তালতলা",
+"lat": 23.855131,
+"lng": 90.424278
+},
+{
+"id": "2fcd829f-5ba1-4b11-8d51-938d3a0967cf",
+"subtype": "microhood",
+"name": "Ashkona",
+"name_local": "আশকোনা",
+"lat": 23.851717,
+"lng": 90.418884
+},
+{
+"id": "74762d28-408d-40cb-8fd6-c8df63157f3f",
+"subtype": "microhood",
+"name": "Holan",
+"name_local": "হলান",
+"lat": 23.851999,
+"lng": 90.430908
+},
+{
+"id": "5dd11b91-3df3-495e-a78d-7392b9eabb45",
+"subtype": "microhood",
+"name": "Ashiyan City",
+"name_local": "আশিয়ান সিটি",
+"lat": 23.847771,
+"lng": 90.427902
+},
+{
+"id": "016675a3-8f68-48dd-9559-6aa07f8467f2",
+"subtype": "microhood",
+"name": "Kaola",
+"name_local": "কাওলা",
+"lat": 23.846128,
+"lng": 90.422302
+},
+{
+"id": "5d8674b3-cf4d-466f-99cb-c93288a3e5d4",
+"subtype": "neighborhood",
+"name": "CAAB Colony",
+"name_local": "ক্যাব কলোনি",
+"lat": 23.845327,
+"lng": 90.416714
+},
+{
+"id": "5b8cb8d3-9863-447d-96d7-cae121b00d0f",
+"subtype": "microhood",
+"name": "Badaldi",
+"name_local": "বাদলদি",
+"lat": 23.854702,
+"lng": 90.380768
+},
+{
+"id": "c3472582-b4f2-4ccc-bd77-f9a2e755cd9b",
+"subtype": "macrohood",
+"name": "Baunia",
+"name_local": "বাউনিয়া",
+"lat": 23.849642,
+"lng": 90.387005
+},
+{
+"id": "4cb97d6b-0e0c-4207-af86-65f0ab5951ea",
+"subtype": "microhood",
+"name": "Tafalia",
+"name_local": "তাফালিয়া",
+"lat": 23.85149,
+"lng": 90.377563
+},
+{
+"id": "e8a869af-b396-4479-9f49-ffe5ae658649",
+"subtype": "microhood",
+"name": "Sector 18",
+"name_local": "সেক্টর ১৮",
+"lat": 23.854094,
+"lng": 90.358757
+},
+{
+"id": "a5347943-41b8-4720-897c-5bcb9bdaf8ad",
+"subtype": "microhood",
+"name": "Sector 17",
+"name_local": "সেক্টর ১৭",
+"lat": 23.847641,
+"lng": 90.371857
+},
+{
+"id": "2f404b3e-98ca-4224-9948-fc0612d93f41",
+"subtype": "microhood",
+"name": "Baigertek",
+"name_local": "বাইগারটেক",
+"lat": 23.836704,
+"lng": 90.383511
+},
+{
+"id": "c47fa3e6-170d-43af-913b-8a76bd0b0035",
+"subtype": "neighborhood",
+"name": "Taltola",
+"name_local": "তালতলা",
+"lat": 23.833773,
+"lng": 90.385185
+},
+{
+"id": "ffe9be0d-fcfa-4f54-b5eb-1aad357701b5",
+"subtype": "microhood",
+"name": "Barontek",
+"name_local": "বারুনটেক",
+"lat": 23.831287,
+"lng": 90.385693
+},
+{
+"id": "47164c36-7e55-41c1-85f5-bcdc967dd6c8",
+"subtype": "microhood",
+"name": "Shagufta",
+"name_local": "সাগুফতা",
+"lat": 23.833607,
+"lng": 90.378151
+},
+{
+"id": "24441aa1-9bbd-40f8-99e9-f913f8600ec6",
+"subtype": "microhood",
+"name": "Mirpur 9",
+"name_local": "মিরপুর ৯",
+"lat": 23.832054,
+"lng": 90.374447
+},
+{
+"id": "a57b1c29-4d8b-4e89-9ec7-7fa99f056656",
+"subtype": "microhood",
+"name": "Mirpur DOHS",
+"name_local": "মিরপুর ডিওএইচএস",
+"lat": 23.836981,
+"lng": 90.369358
+},
+{
+"id": "8048e6d8-11f4-4911-a5d6-95bbdd47199f",
+"subtype": "microhood",
+"name": "Mirpur DOHS",
+"name_local": "মিরপুর ডিওএইচএস",
+"lat": 23.837187,
+"lng": 90.368988
+},
+{
+"id": "a855425a-4c5b-4188-8a99-b9fdd1331c3a",
+"subtype": "microhood",
+"name": "Alubdi",
+"name_local": "আলুব্দি",
+"lat": 23.835217,
+"lng": 90.353676
+},
+{
+"id": "0866b312-40bb-4db5-8918-bf3e2b77fda3",
+"subtype": "macrohood",
+"name": "Mirpur Cantonment",
+"name_local": "মিরপুর সেনানিবাস",
+"lat": 23.83898,
+"lng": 90.359604
+},
+{
+"id": "3b98c3d7-aff3-43a5-9a22-63b7cf769b3b",
+"subtype": "locality",
+"name": "Sadullapur",
+"name_local": "সাদুল্লাপুর",
+"lat": 23.837044,
+"lng": 90.32095
+},
+{
+"id": "0bd40270-41a5-4dd3-8301-c88b3a619046",
+"subtype": "neighborhood",
+"name": "Dakhina City",
+"name_local": "Dakhina City",
+"lat": 23.834314,
+"lng": 90.317455
+},
+{
+"id": "f3761e4a-295a-4e24-a8cb-680ee0d5c530",
+"subtype": "locality",
+"name": "Birulia",
+"name_local": "বিরুলিয়া",
+"lat": 23.850164,
+"lng": 90.333939
+},
+{
+"id": "796a6f11-2feb-4935-9825-3090789efa7d",
+"subtype": "locality",
+"name": "Rajason",
+"name_local": "রাজাসন",
+"lat": 23.847151,
+"lng": 90.275978
+},
+{
+"id": "ea0a175d-7a69-4536-bb23-35890fc23658",
+"subtype": "locality",
+"name": "Savar",
+"name_local": "সাভার",
+"lat": 23.847698,
+"lng": 90.258705
+},
+{
+"id": "bad0caa8-0873-4cbb-b161-55190416d294",
+"subtype": "microhood",
+"name": "Dogormora",
+"name_local": "ডগরমোড়া",
+"lat": 23.852259,
+"lng": 90.263107
+},
+{
+"id": "89bd3bab-3927-4dcd-b7ee-3e3e221ce245",
+"subtype": "macrohood",
+"name": "Boktarpur",
+"name_local": "বক্তারপুর",
+"lat": 23.851212,
+"lng": 90.244148
+},
+{
+"id": "87717f8e-0f11-4710-9878-0ae870c80529",
+"subtype": "macrohood",
+"name": "Dokkhinpara",
+"name_local": "দক্ষিণপাড়া",
+"lat": 23.841402,
+"lng": 90.247307
+},
+{
+"id": "29047afe-fdc4-4dd7-877b-4ffab191618a",
+"subtype": "neighborhood",
+"name": "Dokkhin Para",
+"name_local": "দক্ষিণ পাড়া",
+"lat": 23.841853,
+"lng": 90.248131
+},
+{
+"id": "3288a982-7ffc-4117-93d1-fd99f919c609",
+"subtype": "neighborhood",
+"name": "Bhagolpur",
+"name_local": "ভাগলপুর",
+"lat": 23.835939,
+"lng": 90.249352
+},
+{
+"id": "caf11d01-2265-47b3-b1c8-b69a1c1b9ba0",
+"subtype": "macrohood",
+"name": "Bank Town",
+"name_local": "ব্যাংক টাউন",
+"lat": 23.820904,
+"lng": 90.259521
+},
+{
+"id": "ee5577f2-5038-4822-9dd5-b50a34db486a",
+"subtype": "locality",
+"name": "Rowail",
+"name_local": "Rowail",
+"lat": 23.84543,
+"lng": 90.179485
+},
+{
+"id": "af6c7f28-dcd6-49c9-a516-be07810a67a6",
+"subtype": "neighborhood",
+"name": "C&B",
+"name_local": "সিএন্ডবি",
+"lat": 23.872189,
+"lng": 90.273411
+},
+{
+"id": "2d47b9b8-d47d-4d39-bb6c-f76baff3a46c",
+"subtype": "locality",
+"name": "Kulla",
+"name_local": "কুল্লা",
+"lat": 23.877142,
+"lng": 90.213829
+},
+{
+"id": "c5873ea2-ca6f-45a6-b8e8-2049609ad5f4",
+"subtype": "microhood",
+"name": "Department of Geography and Environment",
+"name_local": "ভূগোল ও পরিবেশ বিভাগ",
+"lat": 23.880596,
+"lng": 90.270702
+},
+{
+"id": "0b2f36fc-740f-46e4-a0e7-0706f61e638f",
+"subtype": "macrohood",
+"name": "Bishmile",
+"name_local": "বিশমাইল",
+"lat": 23.896173,
+"lng": 90.270149
+},
+{
+"id": "3ac9cd62-93e7-43ea-8578-84c939c4c352",
+"subtype": "locality",
+"name": "Nannar",
+"name_local": "Nannar",
+"lat": 23.88339,
+"lng": 90.175903
+},
+{
+"id": "28f48f8a-2ae5-47d4-93f3-988b23832ed4",
+"subtype": "locality",
+"name": "Joypura",
+"name_local": "Joypura",
+"lat": 23.911936,
+"lng": 90.186409
+},
+{
+"id": "6f77e4ca-b555-4c18-a605-0c0431a878b3",
+"subtype": "locality",
+"name": "Sombhag",
+"name_local": "সোমভাগ",
+"lat": 23.930954,
+"lng": 90.176464
+},
+{
+"id": "fc823fa2-1c13-4e01-a879-b0f08d69ac71",
+"subtype": "locality",
+"name": "Nalām",
+"name_local": "নলাম",
+"lat": 23.936554,
+"lng": 90.23391
+},
+{
+"id": "f13899d5-23eb-414b-8946-4ab0fb196ae2",
+"subtype": "macrohood",
+"name": "Baipail",
+"name_local": "বাইপাইল",
+"lat": 23.938347,
+"lng": 90.271233
+},
+{
+"id": "e73a5eae-f975-4be3-bced-bc20593cfe99",
+"subtype": "microhood",
+"name": "Savar DOHS",
+"name_local": "সাভার ডিওএইচএস",
+"lat": 23.917345,
+"lng": 90.257889
+},
+{
+"id": "24690a18-c2e5-4f1c-83dc-40174c6fc5b8",
+"subtype": "locality",
+"name": "Dhamrai",
+"name_local": "ধামরাই",
+"lat": 23.918346,
+"lng": 90.214203
+},
+{
+"id": "b120e323-7b59-46ba-8f0a-ca37c6677838",
+"subtype": "locality",
+"name": "Islampur",
+"name_local": "ইসলামপুর",
+"lat": 23.910873,
+"lng": 90.227219
+},
+{
+"id": "9efdb193-c791-4214-b073-995eb63cbbf5",
+"subtype": "locality",
+"name": "Nabinagar",
+"name_local": "নবীনগর",
+"lat": 23.912367,
+"lng": 90.260521
+},
+{
+"id": "61e73124-43e1-4920-a8b0-94bc4d0c568e",
+"subtype": "macrohood",
+"name": "Savar Cantonment",
+"name_local": "সাভার ক্যান্টনমেন্ট",
+"lat": 23.91654,
+"lng": 90.270332
+},
+{
+"id": "55dff1aa-bf6f-4dbb-ad60-aa6b41fe3ea4",
+"subtype": "macrohood",
+"name": "Jirabo",
+"name_local": "জিরাবো",
+"lat": 23.912836,
+"lng": 90.318695
+},
+{
+"id": "653ad5e2-fd63-4651-9098-81bc3582f4ff",
+"subtype": "macrohood",
+"name": "Norshinghpur",
+"name_local": "নরসিংহপুর",
+"lat": 23.93178,
+"lng": 90.30793
+},
+{
+"id": "dbd7f62c-038e-487d-8d73-06bcc3319484",
+"subtype": "macrohood",
+"name": "Board Bazar",
+"name_local": "বোর্ড বাজার",
+"lat": 23.945206,
+"lng": 90.382523
+},
+{
+"id": "cfcd51e7-6576-492d-8d7d-2d44c5173563",
+"subtype": "locality",
+"name": "Pubail",
+"name_local": "পুবাইল",
+"lat": 23.935228,
+"lng": 90.476532
+},
+{
+"id": "56fb5c20-d0cd-4007-8f94-1c369131fd34",
+"subtype": "microhood",
+"name": "Mirer Bazar",
+"name_local": "মীরের বাজার",
+"lat": 23.929472,
+"lng": 90.453003
+},
+{
+"id": "0927906b-36cf-4859-b099-2440759c8490",
+"subtype": "macrohood",
+"name": "Gazipura",
+"name_local": "গাজীপুরা",
+"lat": 23.921333,
+"lng": 90.391983
+},
+{
+"id": "f0e72aa4-17be-4318-8c42-507f3809fd65",
+"subtype": "locality",
+"name": "Tongi",
+"name_local": "টঙ্গী",
+"lat": 23.908495,
+"lng": 90.39801
+},
+{
+"id": "06c8af9d-981f-437e-a674-b5ba4121ba5a",
+"subtype": "macrohood",
+"name": "Cherag Ali",
+"name_local": "চেরাগ আলী",
+"lat": 23.905775,
+"lng": 90.399113
+},
+{
+"id": "adea2d3f-ba5e-4a5f-9423-79b0e193ea44",
+"subtype": "macrohood",
+"name": "Mausaid",
+"name_local": "মাউসাইদ",
+"lat": 23.894205,
+"lng": 90.4412
+},
+{
+"id": "744331cf-6d08-4baa-8924-796277d0b890",
+"subtype": "microhood",
+"name": "Moinartek",
+"name_local": "মৈনারটেক",
+"lat": 23.88143,
+"lng": 90.442493
+},
+{
+"id": "cf3f275f-d66e-46f4-9eb9-81f9cfa98d46",
+"subtype": "microhood",
+"name": "Noyakhola",
+"name_local": "নয়াখোলা",
+"lat": 23.891727,
+"lng": 90.455055
+},
+{
+"id": "9b69db29-6a9c-44b3-aacb-724abdaa658a",
+"subtype": "neighborhood",
+"name": "Miraspur",
+"name_local": "মিরাসপাড়া",
+"lat": 23.892025,
+"lng": 90.418373
+},
+{
+"id": "3b364674-39c0-4852-93c9-9754d352fe9c",
+"subtype": "microhood",
+"name": "Munda",
+"name_local": "মুন্ডা",
+"lat": 23.889254,
+"lng": 90.429855
+},
+{
+"id": "adb90e80-b41a-42c4-83ca-4c0abb0840d5",
+"subtype": "microhood",
+"name": "Rajabari",
+"name_local": "রাজাবাড়ী",
+"lat": 23.882759,
+"lng": 90.418186
+},
+{
+"id": "52d99e26-fe9a-4da9-ae94-d271765fa07c",
+"subtype": "microhood",
+"name": "Borobag",
+"name_local": "বড়বাগ",
+"lat": 23.883383,
+"lng": 90.422981
+},
+{
+"id": "d2f7884d-2c95-48af-a5cb-f5f7d969f989",
+"subtype": "neighborhood",
+"name": "Kotbari Bazar",
+"name_local": "কোটবাড়ী বাজার",
+"lat": 23.880981,
+"lng": 90.407249
+},
+{
+"id": "624c77bd-47ae-412d-8580-f75cb6c35b63",
+"subtype": "microhood",
+"name": "Abdullahpur",
+"name_local": "আব্দুল্লাহপুর",
+"lat": 23.880686,
+"lng": 90.40184
+},
+{
+"id": "ef13d3ed-3c43-4d2c-8541-73c3dad06125",
+"subtype": "neighborhood",
+"name": "My Neighbourhood, Sector 10",
+"name_local": "My Neighbourhood, Sector 10",
+"lat": 23.884317,
+"lng": 90.389824
+},
+{
+"id": "337310c6-0d6d-4ec0-9b8a-651cbf37ef5c",
+"subtype": "neighborhood",
+"name": "East Arishpur",
+"name_local": "পূর্ব আর্শিপুর",
+"lat": 23.887974,
+"lng": 90.409798
+},
+{
+"id": "72555157-cc8c-4964-adca-c64be665b049",
+"subtype": "neighborhood",
+"name": "Purbo Arichpur",
+"name_local": "পূর্ব আরিচপুর",
+"lat": 23.888506,
+"lng": 90.405411
+},
+{
+"id": "24d8223c-9c30-4dd9-98f6-71cfe50065a5",
+"subtype": "neighborhood",
+"name": "National Tubes Colony",
+"name_local": "National Tubes Colony",
+"lat": 23.900398,
+"lng": 90.40324
+},
+{
+"id": "ea597ab7-fbbf-43e5-96c6-958e60e50cea",
+"subtype": "macrohood",
+"name": "Bhatulia",
+"name_local": "ভাটুলিয়া",
+"lat": 23.895081,
+"lng": 90.381638
+},
+{
+"id": "e1222253-7ded-4c65-b5fe-a2304d9c75aa",
+"subtype": "macrohood",
+"name": "Ashulia",
+"name_local": "আশুলিয়া",
+"lat": 23.896988,
+"lng": 90.328964
+},
+{
+"id": "7cd2feb4-8966-41f8-bb6e-f4de6b30a9ef",
+"subtype": "locality",
+"name": "Sujabad",
+"name_local": "সুজাবাদ",
+"lat": 23.886543,
+"lng": 90.323723
+},
+{
+"id": "d8241265-f526-480f-b83c-ace236e62f75",
+"subtype": "locality",
+"name": "Dosaid",
+"name_local": "দোসাইদ",
+"lat": 23.888556,
+"lng": 90.301498
+},
+{
+"id": "a945eac7-5463-448a-b614-86423f520dc4",
+"subtype": "locality",
+"name": "Gauripur",
+"name_local": "গৌরিপুর",
+"lat": 23.888906,
+"lng": 90.315937
+},
+{
+"id": "aa29bf40-442b-484b-9ad0-f8058720a597",
+"subtype": "locality",
+"name": "Basaid",
+"name_local": "বাসাইদ",
+"lat": 23.88335,
+"lng": 90.30455
+},
+{
+"id": "b964dc43-e963-45a2-996e-1ab53f3afe14",
+"subtype": "locality",
+"name": "Chandgaon",
+"name_local": "চাঁদগাঁও",
+"lat": 23.882463,
+"lng": 90.324844
+},
+{
+"id": "bf7937e0-faa0-4496-ad6a-403ef4bb58ad",
+"subtype": "locality",
+"name": "Sadhupara",
+"name_local": "সাধুপাড়া",
+"lat": 23.883671,
+"lng": 90.332031
+},
+{
+"id": "dbba46cc-449c-49a1-a78c-5a6fe6e59e7a",
+"subtype": "macrohood",
+"name": "Dhour",
+"name_local": "ধউর",
+"lat": 23.89119,
+"lng": 90.371872
+},
+{
+"id": "27ce9f65-f5e0-4869-8194-3441ee1458d9",
+"subtype": "neighborhood",
+"name": "Rajabari",
+"name_local": "রাজাবাড়ী",
+"lat": 23.89101,
+"lng": 90.378426
+},
+{
+"id": "b395b3de-99d6-403a-af82-197d596aab55",
+"subtype": "microhood",
+"name": "Kamarpara",
+"name_local": "কামারপাড়া",
+"lat": 23.890604,
+"lng": 90.383934
+},
+{
+"id": "0b229b59-7979-46c1-a93b-3b798f2b397d",
+"subtype": "microhood",
+"name": "Bamnartek",
+"name_local": "বামনারটেক",
+"lat": 23.886551,
+"lng": 90.379822
+},
+{
+"id": "03f3d228-9495-498f-84be-44107e6590fd",
+"subtype": "microhood",
+"name": "Ranabhola",
+"name_local": "রানাভোলা",
+"lat": 23.884031,
+"lng": 90.384247
+},
+{
+"id": "297a45d9-9d85-4054-81e6-2bd4fadce00f",
+"subtype": "microhood",
+"name": "Naya Nagar",
+"name_local": "নয়া নগর",
+"lat": 23.883415,
+"lng": 90.372711
+},
+{
+"id": "fbcd3c68-1f2b-4745-9a75-1ab58dfde96d",
+"subtype": "microhood",
+"name": "Dhorongartek",
+"name_local": "ধরাংগারটেক",
+"lat": 23.883165,
+"lng": 90.377647
+},
+{
+"id": "73f21189-ee4b-4c63-b0c2-2be14405cc9c",
+"subtype": "microhood",
+"name": "Sector 10",
+"name_local": "সেক্টর ১০",
+"lat": 23.882339,
+"lng": 90.389381
+},
+{
+"id": "5ca16abf-10a0-4ba6-862a-9cce3e2266f5",
+"subtype": "microhood",
+"name": "Fulbari",
+"name_local": "ফুলবাড়ি",
+"lat": 23.879253,
+"lng": 90.384228
+},
+{
+"id": "69cc1826-b258-40f4-954c-45f39a7b5dcc",
+"subtype": "macrohood",
+"name": "Nalbhog",
+"name_local": "নলভোগ",
+"lat": 23.877489,
+"lng": 90.375511
+},
+{
+"id": "f0c714a3-c122-4c59-86fe-a2bf458a58d9",
+"subtype": "microhood",
+"name": "Sector 12",
+"name_local": "সেক্টর ১২",
+"lat": 23.871655,
+"lng": 90.381599
+},
+{
+"id": "dc2f1199-54ae-413a-89dc-48ede7297c97",
+"subtype": "microhood",
+"name": "Sector 13",
+"name_local": "সেক্টর ১৩",
+"lat": 23.871342,
+"lng": 90.38755
+},
+{
+"id": "a4f29e35-9cb5-4b36-8bfc-d652a98216bd",
+"subtype": "microhood",
+"name": "Chandalbhog",
+"name_local": "চন্ডালভোগ",
+"lat": 23.872511,
+"lng": 90.374115
+},
+{
+"id": "6a3fb8e4-9187-47f7-b43e-1208d8c993a4",
+"subtype": "macrohood",
+"name": "Diabari",
+"name_local": "দিয়াবাড়ি",
+"lat": 23.873848,
+"lng": 90.367424
+},
+{
+"id": "59e946ba-2dcf-405f-8584-4f10879bc97d",
+"subtype": "locality",
+"name": "Binodpur",
+"name_local": "বিনোদপুর",
+"lat": 23.873419,
+"lng": 90.345757
+},
+{
+"id": "414c38d1-f3a2-456e-ba32-ab76e3d940cc",
+"subtype": "locality",
+"name": "Rustompur",
+"name_local": "রুস্তমপুর",
+"lat": 23.875292,
+"lng": 90.347958
+},
+{
+"id": "d8c2b8f4-6b30-48c5-97f6-7d08a205bdbf",
+"subtype": "locality",
+"name": "Paragaon",
+"name_local": "পাড়াগাঁও",
+"lat": 23.879017,
+"lng": 90.335999
+},
+{
+"id": "1e1481b7-cc68-4a93-864d-12bdfff5bd64",
+"subtype": "locality",
+"name": "Khagan",
+"name_local": "খাগান",
+"lat": 23.874975,
+"lng": 90.310452
+},
+{
+"id": "b4138f79-8c56-4b96-a3d2-0df32f61e738",
+"subtype": "locality",
+"name": "Dattapata",
+"name_local": "দত্তপাড়া",
+"lat": 23.872585,
+"lng": 90.319542
+},
+{
+"id": "dc2a8964-3094-4367-b4af-89d6c0c9a48c",
+"subtype": "macrohood",
+"name": "Ashulia Model Town",
+"name_local": "আশুলিয়া মডেল টাউন",
+"lat": 23.870916,
+"lng": 90.317528
+},
+{
+"id": "0b7055ce-a3eb-4f73-ab8a-c6f35449aa66",
+"subtype": "locality",
+"name": "Deul",
+"name_local": "দেউল",
+"lat": 23.870676,
+"lng": 90.342552
+},
+{
+"id": "b3882535-c946-4cfa-b939-99a1e6b7d746",
+"subtype": "locality",
+"name": "Saipara",
+"name_local": "সাইপাড়া",
+"lat": 23.867405,
+"lng": 90.337566
+},
+{
+"id": "c2bdb799-ab16-4437-b66f-874b8b14e66b",
+"subtype": "locality",
+"name": "Dampara",
+"name_local": "দামপাড়া",
+"lat": 23.866526,
+"lng": 90.332489
+},
+{
+"id": "23f6c6bf-e4a6-44a7-8ecd-f0419733a745",
+"subtype": "microhood",
+"name": "Navy Co-operative Housing",
+"name_local": "নেভি কো-অপারেটিভ হাউজিং",
+"lat": 23.859171,
+"lng": 90.297264
+},
+{
+"id": "57a55dea-1852-4ff9-986c-9e7756c47e7a",
+"subtype": "microhood",
+"name": "Navy Co-operative Housing",
+"name_local": "নেভি কো-অপারেটিভ হাউজিং",
+"lat": 23.859119,
+"lng": 90.297325
+},
+{
+"id": "03548887-aeb4-4eae-a4bc-5e7b85e8c1fa",
+"subtype": "locality",
+"name": "Akran",
+"name_local": "আকরান",
+"lat": 23.859074,
+"lng": 90.308388
+},
+{
+"id": "78c6b11f-6b35-45a3-b2da-83200eb45d09",
+"subtype": "microhood",
+"name": "Sector 16",
+"name_local": "সেক্টর ১৬",
+"lat": 23.866697,
+"lng": 90.355881
+},
+{
+"id": "5c15f107-f8d5-40a8-9479-98d68551140f",
+"subtype": "microhood",
+"name": "Sector 15",
+"name_local": "সেক্টর ১৫",
+"lat": 23.866236,
+"lng": 90.368256
+},
+{
+"id": "2e400544-2c97-4a15-be72-58ae195d2799",
+"subtype": "neighborhood",
+"name": "Khantek",
+"name_local": "খানটেক",
+"lat": 23.865478,
+"lng": 90.381008
+},
+{
+"id": "a1c1ce8b-ca5d-4076-aaf3-76d8899c93c8",
+"subtype": "microhood",
+"name": "Sector 14",
+"name_local": "সেক্টর ১৪",
+"lat": 23.867195,
+"lng": 90.389473
+},
+{
+"id": "de1b7bdb-8819-4347-8183-680f9fdf1ede",
+"subtype": "microhood",
+"name": "Pakuria",
+"name_local": "পাকুরিয়া",
+"lat": 23.864182,
+"lng": 90.379063
+},
+{
+"id": "c64d2060-c383-4b6a-8c37-b576c5fb11cd",
+"subtype": "microhood",
+"name": "Ahalia",
+"name_local": "আহালিয়া",
+"lat": 23.862839,
+"lng": 90.384415
+},
+{
+"id": "ad7819d1-9543-4570-81d8-882c0052f8ad",
+"subtype": "microhood",
+"name": "Dholipara",
+"name_local": "ধলিপাড়া",
+"lat": 23.860525,
+"lng": 90.387825
+},
+{
+"id": "8d38fa88-f027-4244-bfa7-c91bbed528b4",
+"subtype": "microhood",
+"name": "Uludaha",
+"name_local": "উলুদহ",
+"lat": 23.856964,
+"lng": 90.374336
+},
+{
+"id": "dc619591-b1d3-45b0-8f51-5553a38939f7",
+"subtype": "microhood",
+"name": "Sector 1",
+"name_local": "সেক্টর ১",
+"lat": 23.858068,
+"lng": 90.401134
+},
+{
+"id": "5dbddc8e-9d96-4d5d-941d-1befbdf286fe",
+"subtype": "microhood",
+"name": "Sector 2",
+"name_local": "সেক্টর ২",
+"lat": 23.859682,
+"lng": 90.403496
+},
+{
+"id": "d1e0ed76-d11a-41c6-9011-65e892c5a4d4",
+"subtype": "microhood",
+"name": "Mollartek",
+"name_local": "মোল্লারটেক",
+"lat": 23.858913,
+"lng": 90.411316
+},
+{
+"id": "6348486e-0fc7-47a5-806e-6e79a08d6112",
+"subtype": "microhood",
+"name": "Koshaibari",
+"name_local": "কসাইবাড়ী",
+"lat": 23.858025,
+"lng": 90.406883
+},
+{
+"id": "e4c908c2-74bd-4eaf-afb8-2653c3a601e5",
+"subtype": "neighborhood",
+"name": "Prembagan",
+"name_local": "প্রেমবাগান",
+"lat": 23.856972,
+"lng": 90.413246
+},
+{
+"id": "3dc0b2a2-66c3-4174-848d-77651f1a3f74",
+"subtype": "neighborhood",
+"name": "Ainusbag",
+"name_local": "আইনুসবাগ",
+"lat": 23.857836,
+"lng": 90.424126
+},
+{
+"id": "b4c7da1e-f340-4e11-a8ea-7a2c90e5ce9f",
+"subtype": "microhood",
+"name": "Naddapara",
+"name_local": "নদ্দাপাড়া",
+"lat": 23.856777,
+"lng": 90.427765
+},
+{
+"id": "de83fdbc-609e-4f14-9f79-d29af6923f47",
+"subtype": "neighborhood",
+"name": "Amtola",
+"name_local": "আমতলা",
+"lat": 23.858276,
+"lng": 90.425381
+},
+{
+"id": "c3eed14a-0d1f-47e6-9f43-8453b02735df",
+"subtype": "microhood",
+"name": "Sonakhola",
+"name_local": "সোনাখোলা",
+"lat": 23.859261,
+"lng": 90.432747
+},
+{
+"id": "abd64e49-5588-455d-9728-4f662911f2bb",
+"subtype": "microhood",
+"name": "Dhaskin khan Union parishod",
+"name_local": "Dhaskin khan Union parishod",
+"lat": 23.860538,
+"lng": 90.424339
+},
+{
+"id": "b3c9af56-88a2-4f5f-9f2c-df963dc0cbb3",
+"subtype": "macrohood",
+"name": "Dokkhin Khan",
+"name_local": "দক্ষিণ খান",
+"lat": 23.859858,
+"lng": 90.422798
+},
+{
+"id": "a9eac38d-62c6-46d1-a4b9-77d9f199b3f8",
+"subtype": "microhood",
+"name": "Gawair",
+"name_local": "গাওয়াইর",
+"lat": 23.859074,
+"lng": 90.416939
+},
+{
+"id": "57e393f3-68c0-4c77-ac6c-6947a2884a97",
+"subtype": "microhood",
+"name": "Hazipara",
+"name_local": "হাজিপাড়া",
+"lat": 23.863281,
+"lng": 90.414719
+},
+{
+"id": "ff6d4327-f417-404a-92c5-82da688f3385",
+"subtype": "microhood",
+"name": "Nogoria Bari",
+"name_local": "নগরিয়া বাড়ি",
+"lat": 23.864735,
+"lng": 90.420616
+},
+{
+"id": "12b650d5-bf94-4d2b-92d7-f0e60be0add5",
+"subtype": "microhood",
+"name": "Kazibari",
+"name_local": "কাজিবাড়ি",
+"lat": 23.862808,
+"lng": 90.419128
+},
+{
+"id": "4ed5fb0e-9f79-445f-bfe3-54bb63590af2",
+"subtype": "microhood",
+"name": "Anurbag",
+"name_local": "অনুরবাগ",
+"lat": 23.86203,
+"lng": 90.424
+},
+{
+"id": "0c57ef83-3bf1-42de-8460-b25292e85c14",
+"subtype": "microhood",
+"name": "Nowapara",
+"name_local": "নোয়াপাড়া",
+"lat": 23.862604,
+"lng": 90.427338
+},
+{
+"id": "4b9fe36c-ca16-467d-b3fc-6ba536f9669b",
+"subtype": "microhood",
+"name": "Madhyapara",
+"name_local": "মধ্যপাড়া",
+"lat": 23.86595,
+"lng": 90.428612
+},
+{
+"id": "68e06d03-4f26-4aed-8667-85e3cb42b85f",
+"subtype": "microhood",
+"name": "Mollapara",
+"name_local": "মোল্লাপাড়া",
+"lat": 23.865917,
+"lng": 90.424004
+},
+{
+"id": "ce47da33-5c10-4e42-95d2-ccf9563cc562",
+"subtype": "microhood",
+"name": "Chalabon",
+"name_local": "চালাবন",
+"lat": 23.865093,
+"lng": 90.416931
+},
+{
+"id": "1c43ef23-8c7c-4f56-a426-adb3e4a51cf8",
+"subtype": "macrohood",
+"name": "Azampur",
+"name_local": "আজমপুর",
+"lat": 23.866549,
+"lng": 90.410004
+},
+{
+"id": "e41395cc-6149-4a86-ac17-4acf2e047bee",
+"subtype": "microhood",
+"name": "South Azampur",
+"name_local": "দক্ষিণ আজমপুর",
+"lat": 23.862621,
+"lng": 90.409119
+},
+{
+"id": "775895d0-7fee-4847-94c5-64cd164467ab",
+"subtype": "microhood",
+"name": "Sector 4",
+"name_local": "সেক্টর ৪",
+"lat": 23.864199,
+"lng": 90.402809
+},
+{
+"id": "047f2533-d4f0-4f0c-88d2-7488fbaaaa10",
+"subtype": "microhood",
+"name": "Sector 3",
+"name_local": "সেক্টর ৩",
+"lat": 23.864182,
+"lng": 90.396149
+},
+{
+"id": "075e7c92-a642-45b9-89d1-d371298ff6e1",
+"subtype": "neighborhood",
+"name": "Badshartek",
+"name_local": "বাদশারটেক",
+"lat": 23.862034,
+"lng": 90.392887
+},
+{
+"id": "dd3e4a25-996e-46c0-bfac-93a5d1d624f3",
+"subtype": "microhood",
+"name": "Sector 5",
+"name_local": "সেক্টর ৫",
+"lat": 23.863497,
+"lng": 90.390305
+},
+{
+"id": "83324e18-7160-430d-a519-acd893c172d1",
+"subtype": "macrohood",
+"name": "Uttara",
+"name_local": "উত্তরা",
+"lat": 23.869326,
+"lng": 90.392685
+},
+{
+"id": "598d76d1-7c45-4c76-886e-79a3ea7c62e2",
+"subtype": "microhood",
+"name": "Sector 7",
+"name_local": "সেক্টর ৭",
+"lat": 23.869961,
+"lng": 90.397331
+},
+{
+"id": "4e0597c2-48cb-4315-95a8-370068fa4085",
+"subtype": "microhood",
+"name": "Dewanpara",
+"name_local": "দেওয়ানপাড়া",
+"lat": 23.872591,
+"lng": 90.408951
+},
+{
+"id": "c65cd15e-dcd6-4211-babe-52915af515ae",
+"subtype": "microhood",
+"name": "Sector 6",
+"name_local": "সেক্টর ৬",
+"lat": 23.8729,
+"lng": 90.403008
+},
+{
+"id": "8c38bd8d-5ce5-4e6d-ac9f-dec117da66a7",
+"subtype": "microhood",
+"name": "Sector 11",
+"name_local": "সেক্টর ১১",
+"lat": 23.877384,
+"lng": 90.390472
+},
+{
+"id": "8a9bde49-c8b5-4bd2-b2a1-9f2c4ccadc0e",
+"subtype": "microhood",
+"name": "Sector 9",
+"name_local": "সেক্টর ৯",
+"lat": 23.877443,
+"lng": 90.398186
+},
+{
+"id": "01c0aafa-43ec-450f-8614-0d5c1a240dfd",
+"subtype": "microhood",
+"name": "Sector 8",
+"name_local": "সেক্টর ৮",
+"lat": 23.877728,
+"lng": 90.403839
+},
+{
+"id": "d6946aea-7c65-45f2-b909-f992f9d8cd59",
+"subtype": "neighborhood",
+"name": "Goaltek",
+"name_local": "গোয়ালটেক",
+"lat": 23.877636,
+"lng": 90.406914
+},
+{
+"id": "7b35349e-cc4b-4ec8-901f-c8bd48c51a31",
+"subtype": "macrohood",
+"name": "Faydabad",
+"name_local": "ফায়দাবাদ",
+"lat": 23.877573,
+"lng": 90.412178
+},
+{
+"id": "f748370b-80a9-4929-86b6-b68bedd1a525",
+"subtype": "microhood",
+"name": "Chanbari",
+"name_local": "চানবাড়ি",
+"lat": 23.875647,
+"lng": 90.420395
+},
+{
+"id": "cecf6236-a214-472a-907e-86d79f891694",
+"subtype": "microhood",
+"name": "Atipara",
+"name_local": "আটিপাড়া",
+"lat": 23.879869,
+"lng": 90.420158
+},
+{
+"id": "86ee6881-0741-44f5-9116-c0e1cbe3d7e4",
+"subtype": "microhood",
+"name": "Masterpara",
+"name_local": "মাস্টারপাড়া",
+"lat": 23.879333,
+"lng": 90.427917
+},
+{
+"id": "115d2462-8920-40e5-936f-0dc6b8407764",
+"subtype": "macrohood",
+"name": "Uttar Khan",
+"name_local": "উত্তর খান",
+"lat": 23.873152,
+"lng": 90.434906
+},
+{
+"id": "bedd18db-551e-45b3-9e79-7194452aaa4a",
+"subtype": "microhood",
+"name": "Madarbari",
+"name_local": "মাদারবাড়ী",
+"lat": 23.872101,
+"lng": 90.429352
+},
+{
+"id": "9e8d8132-830c-4153-ad24-719f76a88bc6",
+"subtype": "neighborhood",
+"name": "Bhuiyan Para",
+"name_local": "ভূঁইয়া পাড়া",
+"lat": 23.870983,
+"lng": 90.424187
+},
+{
+"id": "d37ddd3d-ac7d-4118-ae9c-14c0324f51ae",
+"subtype": "microhood",
+"name": "Chalabon",
+"name_local": "চালাবন",
+"lat": 23.870136,
+"lng": 90.414978
+},
+{
+"id": "9ae12542-dc4d-4d1f-9f9e-b8c74bcc3b6d",
+"subtype": "microhood",
+"name": "Madarbari",
+"name_local": "মাদারবাড়ি",
+"lat": 23.868574,
+"lng": 90.427887
+},
+{
+"id": "3752473c-cb50-4a8d-9f08-273d127ffc95",
+"subtype": "microhood",
+"name": "Chamurkhan",
+"name_local": "চামুরখান",
+"lat": 23.872185,
+"lng": 90.450264
+},
+{
+"id": "7e4606c1-2297-4e18-9700-4fd8fb74d01e",
+"subtype": "microhood",
+"name": "Gobindapur",
+"name_local": "গোবিন্দপুর",
+"lat": 23.876364,
+"lng": 90.445732
+},
+{
+"id": "72fcd1d0-64f8-438c-9586-0ea8072ca3a8",
+"subtype": "neighborhood",
+"name": "Amaia",
+"name_local": "আমাইয়া",
+"lat": 23.869326,
+"lng": 90.459465
+},
+{
+"id": "bbf16e8e-860b-40d2-98f5-00daee16aa7e",
+"subtype": "neighborhood",
+"name": "Polashia",
+"name_local": "পলাশিয়া",
+"lat": 23.866222,
+"lng": 90.46273
+},
+{
+"id": "a0716f25-d182-4c9b-9c02-c62a64d8a83c",
+"subtype": "neighborhood",
+"name": "Poradia",
+"name_local": "পোড়াদিয়া",
+"lat": 23.865387,
+"lng": 90.459183
+},
+{
+"id": "0b2f0441-11ce-4838-92db-0a2216f44b1f",
+"subtype": "microhood",
+"name": "Kanchkura",
+"name_local": "কাঁচকুড়া",
+"lat": 23.862804,
+"lng": 90.456451
+},
+{
+"id": "b11f8ddf-f12b-4d4a-8d92-0388e20a5a51",
+"subtype": "neighborhood",
+"name": "Bepari Para",
+"name_local": "বেপারী পাড়া",
+"lat": 23.861979,
+"lng": 90.454849
+},
+{
+"id": "ca9d457b-a437-401c-bbb5-5996c7c0bfa1",
+"subtype": "locality",
+"name": "Bepari Bari",
+"name_local": "বেপারী বাড়ী",
+"lat": 23.860533,
+"lng": 90.456978
+},
+{
+"id": "66e36c82-4e8a-48ba-9074-5df0615925be",
+"subtype": "neighborhood",
+"name": "Gulgula",
+"name_local": "গুলগুলা",
+"lat": 23.860151,
+"lng": 90.46035
+},
+{
+"id": "c52a02f1-ef6f-43ea-96fc-20e5db78de00",
+"subtype": "microhood",
+"name": "Bhaturia",
+"name_local": "ভাটুরিয়া",
+"lat": 23.860991,
+"lng": 90.466911
+},
+{
+"id": "a915ee93-de24-4ef0-b416-092bc8299836",
+"subtype": "microhood",
+"name": "Sector 26",
+"name_local": "সেক্টর ২৬",
+"lat": 23.859718,
+"lng": 90.480583
+},
+{
+"id": "4331b8d7-f647-48b5-b6a0-1ef5398622e5",
+"subtype": "microhood",
+"name": "Sector 25",
+"name_local": "সেক্টর ২৫",
+"lat": 23.859989,
+"lng": 90.488621
+},
+{
+"id": "7520fd0a-59c7-498a-ae38-a17ed077114e",
+"subtype": "microhood",
+"name": "Sector 24",
+"name_local": "সেক্টর ২৪",
+"lat": 23.859835,
+"lng": 90.498878
+},
+{
+"id": "52c1431e-e5a9-406c-bfd5-7188f5aad1c3",
+"subtype": "microhood",
+"name": "Sector 23",
+"name_local": "সেক্টর ২৩",
+"lat": 23.85848,
+"lng": 90.509792
+},
+{
+"id": "3fda4b87-da8b-4ca7-a0e5-cf1d357e93aa",
+"subtype": "microhood",
+"name": "Sector 22",
+"name_local": "সেক্টর ২২",
+"lat": 23.859798,
+"lng": 90.514984
+},
+{
+"id": "79a41603-32aa-4e79-b407-0760413c4636",
+"subtype": "microhood",
+"name": "Sector 29",
+"name_local": "সেক্টর ২৯",
+"lat": 23.86639,
+"lng": 90.509468
+},
+{
+"id": "45de2409-9440-4af2-9743-f719e6bdffbc",
+"subtype": "microhood",
+"name": "Sector 28",
+"name_local": "সেক্টর ২৮",
+"lat": 23.867638,
+"lng": 90.498947
+},
+{
+"id": "9c7d4de4-e6df-4e63-b0a1-ffb31082b71b",
+"subtype": "microhood",
+"name": "Sector 27",
+"name_local": "সেক্টর ২৭",
+"lat": 23.867132,
+"lng": 90.488655
+},
+{
+"id": "be657c1d-a3c7-4035-8341-7857bb2341ba",
+"subtype": "microhood",
+"name": "Sector 30",
+"name_local": "সেক্টর ৩০",
+"lat": 23.872183,
+"lng": 90.508999
+},
+{
+"id": "0b462f86-838a-4f75-a75c-62a70966ad52",
+"subtype": "locality",
+"name": "Kaliganj",
+"name_local": "কালিগঞ্জ",
+"lat": 23.921511,
+"lng": 90.565224
+},
+{
+"id": "c2041d35-5cbe-42a6-9e10-889cf2ff5a33",
+"subtype": "macrohood",
+"name": "American City",
+"name_local": "আমেরিকান সিটি",
+"lat": 23.831501,
+"lng": 90.582565
+},
+{
+"id": "1dd430ee-795b-4818-af20-4bd85a604e17",
+"subtype": "microhood",
+"name": "Bhramankandi",
+"name_local": "ব্রাহ্মণকান্দি",
+"lat": 23.845392,
+"lng": 90.539967
+},
+{
+"id": "4787c936-6899-449d-a141-73205d0879a4",
+"subtype": "microhood",
+"name": "Sector 21",
+"name_local": "সেক্টর ২১",
+"lat": 23.849962,
+"lng": 90.531078
+},
+{
+"id": "07abb6aa-fd66-4563-a50e-14247bd48dab",
+"subtype": "microhood",
+"name": "Sector 20",
+"name_local": "সেক্টর ২০",
+"lat": 23.851473,
+"lng": 90.51947
+},
+{
+"id": "d49bb527-219f-40a4-9eec-cdc12d465e84",
+"subtype": "microhood",
+"name": "Sector 19",
+"name_local": "সেক্টর ১৯",
+"lat": 23.850241,
+"lng": 90.510124
+},
+{
+"id": "eeb3d97e-37d8-4c8e-a798-78aca82e6b98",
+"subtype": "locality",
+"name": "Purbachal",
+"name_local": "পূর্বাচল",
+"lat": 23.853424,
+"lng": 90.501427
+},
+{
+"id": "26750214-c472-4b17-80a2-15bc5312691e",
+"subtype": "microhood",
+"name": "Sector 16",
+"name_local": "সেক্টর ১৬",
+"lat": 23.851665,
+"lng": 90.486237
+},
+{
+"id": "e9eec476-80ad-4f2b-953e-ae59986ef543",
+"subtype": "microhood",
+"name": "Sector 17",
+"name_local": "সেক্টর ১৭",
+"lat": 23.849924,
+"lng": 90.492378
+},
+{
+"id": "bb5ac01d-b074-4b99-ae19-c762306dc586",
+"subtype": "microhood",
+"name": "Sector 18",
+"name_local": "সেক্টর ১৮",
+"lat": 23.852081,
+"lng": 90.499702
+},
+{
+"id": "85f361c3-4ecb-49bb-a5f2-ea454c3d07f6",
+"subtype": "microhood",
+"name": "Sector 12",
+"name_local": "সেক্টর ১২",
+"lat": 23.84437,
+"lng": 90.485588
+},
+{
+"id": "dc87190b-8f2c-43c9-8364-748cec6a3368",
+"subtype": "microhood",
+"name": "Sector 8",
+"name_local": "সেক্টর ৮",
+"lat": 23.844862,
+"lng": 90.5205
+},
+{
+"id": "0a6d9daa-8dd1-4dd3-829a-e2c9e0e57f3a",
+"subtype": "microhood",
+"name": "Sector 6",
+"name_local": "সেক্টর ৬",
+"lat": 23.844431,
+"lng": 90.528366
+},
+{
+"id": "2baeee38-c79e-4ccf-90f8-300102ded6b0",
+"subtype": "microhood",
+"name": "Sector 7",
+"name_local": "সেক্টর ৭",
+"lat": 23.839384,
+"lng": 90.520653
+},
+{
+"id": "0e93f3a8-33f4-4334-a7ad-50c05a49f569",
+"subtype": "microhood",
+"name": "Sector 9",
+"name_local": "সেক্টর ৯",
+"lat": 23.842184,
+"lng": 90.51054
+},
+{
+"id": "bf6444d3-78f7-486c-879f-1c3eb3587215",
+"subtype": "microhood",
+"name": "Sector 10",
+"name_local": "সেক্টর ১০",
+"lat": 23.842293,
+"lng": 90.501015
+},
+{
+"id": "a503e769-7ab1-48bf-b767-53c19b8b5749",
+"subtype": "microhood",
+"name": "Sector 11",
+"name_local": "সেক্টর ১১",
+"lat": 23.841446,
+"lng": 90.493385
+},
+{
+"id": "3be71b45-ee08-4233-9d05-6b3b5a73060f",
+"subtype": "microhood",
+"name": "Sector 1",
+"name_local": "সেক্টর ১",
+"lat": 23.834753,
+"lng": 90.48822
+},
+{
+"id": "941a3aaf-a110-403d-a0ea-4b645531f7b5",
+"subtype": "microhood",
+"name": "Sector 2",
+"name_local": "সেক্টর ২",
+"lat": 23.835232,
+"lng": 90.505928
+},
+{
+"id": "a68e751d-b008-4fa3-bd1e-aa9a91b9aca3",
+"subtype": "microhood",
+"name": "Sector 3",
+"name_local": "সেক্টর ৩",
+"lat": 23.833637,
+"lng": 90.522331
+},
+{
+"id": "cf8518f4-eedc-4881-9397-22a4a54c2900",
+"subtype": "microhood",
+"name": "Sector 5",
+"name_local": "সেক্টর ৫",
+"lat": 23.837778,
+"lng": 90.531357
+},
+{
+"id": "5a4046ce-d59f-4c34-b877-30cf23408b08",
+"subtype": "microhood",
+"name": "Sector 4",
+"name_local": "সেক্টর ৪",
+"lat": 23.838482,
+"lng": 90.540337
+},
+{
+"id": "4e4d043d-d902-4e6d-803b-6e4ce6b9b35c",
+"subtype": "locality",
+"name": "Kanchon",
+"name_local": "কাঞ্চন",
+"lat": 23.829628,
+"lng": 90.555626
+},
+{
+"id": "e25f568e-0859-4c64-889a-5f4d3c9b82a8",
+"subtype": "locality",
+"name": "Pitalganj",
+"name_local": "পিতলগঞ্জ",
+"lat": 23.82793,
+"lng": 90.549896
+},
+{
+"id": "2e9623fb-a265-468b-a38a-462db3561b85",
+"subtype": "locality",
+"name": "Modhukhali",
+"name_local": "মধুখালী",
+"lat": 23.8291,
+"lng": 90.536682
+},
+{
+"id": "1e28d786-18a5-425e-a23d-070255df6606",
+"subtype": "locality",
+"name": "Agarpara",
+"name_local": "আগরপাড়া",
+"lat": 23.825603,
+"lng": 90.523331
+},
+{
+"id": "24d3ce29-9e66-4e5a-99cb-542e3c169d12",
+"subtype": "macrohood",
+"name": "Patira",
+"name_local": "পাতিরা",
+"lat": 23.826254,
+"lng": 90.483002
+},
+{
+"id": "7be0ff54-68f2-4732-ab12-40d7e49e4ac9",
+"subtype": "macrohood",
+"name": "Jolshiri Abashon",
+"name_local": "জলসিঁড়ি আবাসন",
+"lat": 23.807133,
+"lng": 90.504688
+},
+{
+"id": "5b7d236c-a1b8-4b18-8d9a-3ffbee0cf7b9",
+"subtype": "locality",
+"name": "Bhingrab",
+"name_local": "ভিংরাব",
+"lat": 23.809969,
+"lng": 90.531311
+},
+{
+"id": "1626caa8-4998-433e-91e2-05d66cd65c04",
+"subtype": "locality",
+"name": "Mushurigram",
+"name_local": "মুশুরিগ্রাম",
+"lat": 23.806234,
+"lng": 90.522469
+},
+{
+"id": "a7d173c3-2b79-4cea-b46a-eb86d98203f7",
+"subtype": "macrohood",
+"name": "Nobogram",
+"name_local": "নবগ্রাম",
+"lat": 23.796864,
+"lng": 90.523834
+},
+{
+"id": "da173209-1c5d-4601-a06f-45ece2654229",
+"subtype": "locality",
+"name": "Rupganj",
+"name_local": "রূপগঞ্জ",
+"lat": 23.792366,
+"lng": 90.52034
+},
+{
+"id": "fffefaba-bbe1-4004-aa8d-4de101612d00",
+"subtype": "locality",
+"name": "Bhulta",
+"name_local": "ভুলতা",
+"lat": 23.783674,
+"lng": 90.567345
+},
+{
+"id": "b99df6a3-d749-4a41-896f-4f669611b015",
+"subtype": "locality",
+"name": "Murapara",
+"name_local": "মুড়াপাড়া",
+"lat": 23.77651,
+"lng": 90.526787
+},
+{
+"id": "9b89721d-2309-440d-907b-8db3deb1f172",
+"subtype": "neighborhood",
+"name": "Nogorpara",
+"name_local": "নগরপাড়া",
+"lat": 23.773626,
+"lng": 90.488777
+},
+{
+"id": "00423cfc-50fa-4349-9232-fdb25f9629d4",
+"subtype": "locality",
+"name": "Kayetpara",
+"name_local": "কায়েতপাড়া",
+"lat": 23.772827,
+"lng": 90.492672
+},
+{
+"id": "24aba5e7-4387-4bef-b6da-7db8eed1d1b3",
+"subtype": "locality",
+"name": "Gazipur",
+"name_local": "গাজীপুর",
+"lat": 23.999718,
+"lng": 90.4184
+},
+{
+"id": "dc15ceb7-7f48-4342-81d5-38e135fc56e3",
+"subtype": "macrohood",
+"name": "Bhogra",
+"name_local": "ভোগড়া",
+"lat": 23.97772,
+"lng": 90.38105
+},
+{
+"id": "08a37d4c-8e6b-452f-adcd-c5a6f3b6c47a",
+"subtype": "locality",
+"name": "Kashimpur",
+"name_local": "কাশিমপুর",
+"lat": 23.987947,
+"lng": 90.317108
+},
+{
+"id": "86bf3771-5ce8-4143-914e-efc9135305b1",
+"subtype": "macrohood",
+"name": "Chandona",
+"name_local": "চান্দনা",
+"lat": 23.989038,
+"lng": 90.382515
+},
+{
+"id": "d95d6794-f811-44ce-81cd-fd2945dbb742",
+"subtype": "locality",
+"name": "Kodda",
+"name_local": "কড্ডা",
+"lat": 23.993629,
+"lng": 90.350056
+},
+{
+"id": "aff90c85-0ff5-455c-a2f2-79d3bfa20333",
+"subtype": "locality",
+"name": "Bhabanipur",
+"name_local": "ভবানীপুর",
+"lat": 23.992956,
+"lng": 90.277702
+},
+{
+"id": "9063ab3b-9d67-4dc8-9b37-88d729c58040",
+"subtype": "locality",
+"name": "Zirani",
+"name_local": "জিরানী",
+"lat": 23.993362,
+"lng": 90.253754
+},
+{
+"id": "65be3c08-9d2c-4324-bc0c-e7409b19cca5",
+"subtype": "locality",
+"name": "Bhararia",
+"name_local": "ভাড়ারিয়া",
+"lat": 23.955471,
+"lng": 90.201309
+}
+]
+}
