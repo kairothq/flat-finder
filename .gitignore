@@ -16,3 +16,4 @@ dhaka/pipeline/cache/
 dhaka/web/node_modules
 pipeline/out/dhaka/
 dhaka/pipeline/cache_*.log
+dhaka/pipeline/out/*/buildings.json
