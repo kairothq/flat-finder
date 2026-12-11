@@ -14,3 +14,4 @@ data/verified/*-ai.json.bak
 # Dhaka copy
 dhaka/pipeline/cache/
 dhaka/web/node_modules
+pipeline/out/dhaka/
