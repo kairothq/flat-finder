@@ -5,7 +5,18 @@
   "tolet": {
    "division": "dhaka",
    "district": "dhaka",
-   "min_id": 120000
+   "min_id": 120000,
+   "areas": [
+    "dhanmondi",
+    "mirpur",
+    "mohammadpur",
+    "shahbag",
+    "kalabagan",
+    "badda"
+   ],
+   "subareas": [
+    "shahjahanpur/malibag"
+   ]
   },
   "bbox": [
    23.66,

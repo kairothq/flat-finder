@@ -51,9 +51,10 @@ def fetch(url, ajax=False):
     return None
 
 
-def area_pages(slug):
-    """Yield the cards of every page of one area: page 1 is HTML, later pages are the site's JSON."""
-    url = f"{BASE}/property-area/{CFG['division']}/{CFG['district']}/{slug}"
+def area_pages(slug, kind="property-area"):
+    """Yield the cards of every page of one area (or "area/sub-area" with kind="property-subarea"):
+    page 1 is HTML, later pages are the site's JSON."""
+    url = f"{BASE}/{kind}/{CFG['division']}/{CFG['district']}/{slug}"
     first = fetch(url)
     yield tolet_parse.parse_cards(first)
     for n in range(2, MAX_PAGES + 1):
@@ -73,14 +74,17 @@ def area_pages(slug):
 def crawl():
     district = fetch(f"{BASE}/property-district/{CFG['division']}/{CFG['district']}")
     slugs = tolet_parse.area_links(district, CFG["division"], CFG["district"])
-    print(len(slugs), "areas", flush=True)
+    if CFG.get("areas"):  # a chosen few thanas only, e.g. while trying the city out
+        slugs = [s for s in slugs if s in CFG["areas"]]
+    jobs = [(s, "property-area") for s in slugs] + [(s, "property-subarea") for s in CFG.get("subareas", [])]
+    print(len(jobs), "areas and sub-areas", flush=True)
     listings = {}
-    for i, slug in enumerate(slugs, 1):
+    for i, (slug, kind) in enumerate(jobs, 1):
         before = len(listings)
-        for cards in area_pages(slug):
+        for cards in area_pages(slug, kind):
             for c in cards:
                 listings[c["id"]] = c
-        print(f"area {i}/{len(slugs)} {slug}: +{len(listings) - before} ({len(listings)} total)", flush=True)
+        print(f"area {i}/{len(jobs)} {slug}: +{len(listings) - before} ({len(listings)} total)", flush=True)
         OUT.mkdir(parents=True, exist_ok=True)
         (OUT / "tolet_listings.json").write_text(json.dumps(list(listings.values()), indent=0, ensure_ascii=False))
     print("collected", len(listings), "listings")

@@ -29,6 +29,7 @@ BASE = "https://www.thetolet.com/bd"
 
 RENT_MIN, RENT_MAX = 3000, 1_500_000  # BDT a month for a family flat; outside this is a typo or a sale
 AREA_RADIUS_KM = 6.0                   # a sub-area must sit this close to its thana's place
+SUB_ALIASES = {"niketon": "Niketan"}    # sub-area spellings key() cannot bridge (o/a vowel swaps)
 OWN_ENTRY_MIN = 10                     # an unmapped sub-area with this many listings keeps its own entry
 ALIASES = {  # The Tolet area slug -> place name where spelling differs beyond what key() absorbs
     "sherebanglanagar": "Agargaon", "tejgaon-i-a": "Tejgaon Industrial Area", "airport": "Kawla",
@@ -192,7 +193,7 @@ def build():
         unmapped = defaultdict(list)
         for r in rows:
             sub = (r.get("sub_area") or "").strip()
-            p = gaz.find(sub, near=apt) if sub and apt else None
+            p = gaz.find(SUB_ALIASES.get(sub.lower(), sub), near=apt) if sub and apt else None
             if p:
                 groups[(p["id"], p["name"], (p["lat"], p["lng"]), "place")].append(r)
             elif apt:
