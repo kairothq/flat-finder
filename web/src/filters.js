@@ -169,15 +169,9 @@ export function priceFor(s, mode, bhk = []) {
   return best;
 }
 
-// India and Bangladesh both count in lakh and crore; only the symbol differs.
-const SYMBOLS = { INR: '₹', BDT: '৳' };
-let symbol = '₹';
-export function setCurrency(code) { symbol = SYMBOLS[code] || '₹'; }
-export function currencySymbol() { return symbol; }
-
 export function formatINR(r) {
   if (r == null) return '';
-  if (r >= 1e7) return `${symbol}${(r / 1e7).toFixed(2).replace(/\.?0+$/, '')} Cr`;
-  if (r >= 1e5) return `${symbol}${(r / 1e5).toFixed(1).replace(/\.0$/, '')} L`;
-  return `${symbol}${Math.round(r / 1000)}k`;
+  if (r >= 1e7) return `₹${(r / 1e7).toFixed(2).replace(/\.?0+$/, '')} Cr`;
+  if (r >= 1e5) return `₹${(r / 1e5).toFixed(1).replace(/\.0$/, '')} L`;
+  return `₹${Math.round(r / 1000)}k`;
 }

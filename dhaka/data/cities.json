@@ -1,0 +1,22 @@
+{
+ "dhaka": {
+  "name": "Dhaka",
+  "currency": "BDT",
+  "tolet": {
+   "division": "dhaka",
+   "district": "dhaka",
+   "min_id": 120000
+  },
+  "bbox": [
+   23.66,
+   90.25,
+   23.92,
+   90.52
+  ],
+  "center": [
+   90.4,
+   23.78
+  ],
+  "zoom": 11.6
+ }
+}

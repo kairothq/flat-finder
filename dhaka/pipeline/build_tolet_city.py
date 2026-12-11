@@ -111,6 +111,56 @@ def circle(lat, lng, r_m=230, n=20):
     return [ring + [ring[0]]]
 
 
+def nearby(lat, lng, pois):
+    """Closest place of each kind, and how many sit within 1 km: the same shape Gurugram's cards use."""
+    out = {}
+    for kind, pts in pois.items():
+        best, n = None, 0
+        for p in pts:
+            if abs(p["lat"] - lat) > 0.05 or abs(p["lng"] - lng) > 0.05:
+                continue
+            d = km((lat, lng), (p["lat"], p["lng"])) * 1000
+            n += d <= 1000
+            if best is None or d < best[0]:
+                best = (d, p["name"])
+        if best:
+            out[kind] = {"m": round(best[0], -1), "name": best[1], "n": n}
+    return out
+
+
+BUILDING_RADIUS_M = 250
+BUILDING_H = 18.0  # visual height (m) when Overture has none: shapes are not data
+
+
+def building_features(entries):
+    """Overture/OSM footprints around each neighbourhood placed on a real map point (none for approximate ones)."""
+    f = OUT / "buildings.json"
+    if not f.exists():
+        return []
+    placed = [s for s in entries if s["shape"] == "place"]
+    cell = 0.003
+    grid = defaultdict(list)
+    for s in placed:
+        grid[(round(s["lat"] / cell), round(s["lng"] / cell))].append(s)
+    feats = []
+    for b in json.loads(f.read_text())["buildings"]:
+        ring = b["ring"]
+        lng = sum(p[0] for p in ring) / len(ring)
+        lat = sum(p[1] for p in ring) / len(ring)
+        cy, cx = round(lat / cell), round(lng / cell)
+        best = None
+        for i in (-2, -1, 0, 1, 2):
+            for j in (-2, -1, 0, 1, 2):
+                for s in grid.get((cy + i, cx + j), []):
+                    d = km((lat, lng), (s["lat"], s["lng"])) * 1000
+                    if d <= BUILDING_RADIUS_M and (best is None or d < best[0]):
+                        best = (d, s["id"])
+        if best:
+            feats.append({"type": "Feature", "properties": {"sid": best[1], "role": "bld", "h": b["h"] or BUILDING_H, "shape": "osm"},
+                          "geometry": {"type": "Polygon", "coordinates": [ring]}})
+    return feats
+
+
 def is_family_flat(r):
     return r["category"] == "family" and r["kind"] in ("flat", "duplex", "house")
 
@@ -119,6 +169,14 @@ def build():
     listings = json.loads((OUT / "tolet_listings.json").read_text())
     places = json.loads((OUT / "places.json").read_text())
     gaz = Gazetteer(places["places"])
+    pois = defaultdict(list)
+    poi_file = OUT / "pois.json"
+    poi_src = None
+    if poi_file.exists():
+        pj = json.loads(poi_file.read_text())
+        poi_src = pj["source"]
+        for p in pj["pois"]:
+            pois[p["kind"]].append(p)
     cutoff = CFG.get("tolet", {}).get("min_id")  # listings older than this id are left out (stale rents)
     fresh = [r for r in listings if not cutoff or r["id"] >= cutoff]
 
@@ -185,7 +243,8 @@ def build():
                 "rating": None, "rating_count": None, "review_count": None, "locality_rating": None,
                 "sale_count": 0, "rent_count": len(flats), "psf_now": None,
                 "gmaps": "https://www.google.com/maps/search/?api=1&query=" + urllib.parse.quote(f"{name}, {area_name}, Dhaka"),
-                "prices": prices, "ai_read": False, "nearby": {}, "score": None, "score_parts": {},
+                "prices": prices, "ai_read": False,
+                "nearby": nearby(lat, lng, pois) if located == "place" else {}, "score": None, "score_parts": {},
                 "shape": "place" if located == "place" else "area", "flagged_rents": flagged,
                 "listing_links": [r["url"] for r in sorted(flats, key=lambda r: -r["id"])[:8]],
             }
@@ -213,7 +272,7 @@ def build():
                  "currency": CFG.get("currency", "INR"), "modes": ["rent"], "unit": "neighbourhood",
                  "source": "The Tolet", "source_url": "https://www.thetolet.com/bd"},
         "price_model": {}, "room_model": {}, "counts": counts,
-        "sources": ["The Tolet rental listings (thetolet.com)", places["source"]],
+        "sources": ["The Tolet rental listings (thetolet.com)", places["source"]] + ([poi_src] if poi_src else []),
         "societies": entries, "events": events,
     }
     WEB.mkdir(parents=True, exist_ok=True)
@@ -222,6 +281,7 @@ def build():
         {"type": "Feature", "properties": {"sid": s["id"], "role": "site"},
          "geometry": {"type": "Polygon", "coordinates": circle(s["lat"], s["lng"], 230 if s["shape"] == "place" else 450)}}
         for s in entries]}
+    shapes["features"] += building_features(entries)
     (WEB / f"{CITY}-shapes.geojson").write_text(json.dumps(shapes, separators=(",", ":")))
     (WEB / f"{CITY}-details.json").write_text("{}")
     with open(WEB / f"{CITY}-societies.csv", "w", newline="", encoding="utf-8") as f:

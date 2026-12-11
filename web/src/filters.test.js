@@ -138,27 +138,3 @@ describe('flagged prices', () => {
     expect(priceFor(s, 'rent', [3])).toMatchObject({ value: 90100, estimated: true });
   });
 });
-
-import { setCurrency } from './filters.js';
-
-describe('currency', () => {
-  it('formats taka for Dhaka and goes back to rupees', () => {
-    setCurrency('BDT');
-    expect(formatINR(17000)).toBe('৳17k');
-    expect(formatINR(250000)).toBe('৳2.5 L');
-    setCurrency('INR');
-    expect(formatINR(70000)).toBe('₹70k');
-  });
-});
-
-describe('a Dhaka neighbourhood', () => {
-  const area = soc({ status: null, unit_types: [{ label: '2 bed flat', bhk: 2, bedrooms: [], rooms_complete: false }],
-    prices: { 2: { rent: { median: 18000, min: 14000, max: 25000, n: 9 } } } });
-  it('filters on rent and bedrooms', () => {
-    expect(matchSociety(area, { ...DEFAULT_CRITERIA, mode: 'rent', maxRent: 20000, bhk: [2] })).toBe('match');
-    expect(matchSociety(area, { ...DEFAULT_CRITERIA, mode: 'rent', maxRent: 15000, bhk: [2] })).toBe('no');
-  });
-  it('is never a room-size match, only not checked yet', () => {
-    expect(matchSociety(area, { ...DEFAULT_CRITERIA, mode: 'rent', room: ROOM, bhk: [2] })).toBe('unknown');
-  });
-});

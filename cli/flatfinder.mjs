@@ -2,7 +2,7 @@
 // flatfinder: search the Flat Finder data from a terminal. Same filter logic as the website.
 import { readFile, realpath } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
-import { DEFAULT_CRITERIA, feetLabel, formatINR, matchSociety, priceFor, setCurrency } from '../web/src/filters.js';
+import { DEFAULT_CRITERIA, feetLabel, formatINR, matchSociety, priceFor } from '../web/src/filters.js';
 
 const SITE = 'https://flat-finder.pages.dev';
 
@@ -10,7 +10,7 @@ const HELP = `flatfinder: find housing societies that fit
 
   npx github:kairothq/flat-finder [options]
 
-  --city <id>            gurgaon (default) or dhaka (rent only, taka, one row per neighbourhood)
+  --city <id>            gurgaon (default), more as they are added
   --bhk 3,4              BHK types
   --min-bedroom 11'3x12'3   every bedroom must clear both sides (also 11.25x12.25)
   --min-sqft 1620        minimum unit size (super area where known)
@@ -84,8 +84,6 @@ async function main() {
   const o = parseArgs(process.argv.slice(2));
   if (o.help) return console.log(HELP);
   const city = o.data ? JSON.parse(await readFile(o.data, 'utf8')) : await (await fetch(`${SITE}/data/${o.city}.json`)).json();
-  setCurrency(city.city.currency);
-  if (city.city.modes && !city.city.modes.includes('buy')) o.crit.mode = 'rent';
   const rows = search(city, o);
   if (o.json) return console.log(JSON.stringify(rows.slice(0, o.limit).map(({ s, v }) => ({ verdict: v, ...s })), null, 2));
   console.log(`${rows.length} societies in ${city.city.name}${o.likely ? ' (including likely)' : ''}\n`);

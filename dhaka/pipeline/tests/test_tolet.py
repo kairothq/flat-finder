@@ -60,3 +60,21 @@ def test_gazetteer_prefers_nearby_place():
     assert gaz.find("Paikpara", near=(23.80, 90.36))["id"] == "a"
     assert gaz.find("Paikpara", near=(23.63, 90.50))["id"] == "b"
     assert gaz.find("Paikpara", near=(23.95, 90.20)) is None  # nothing within the thana radius
+
+
+def test_nearby_closest_and_count():
+    pois = {"park": [{"name": "Near", "lat": 23.7800, "lng": 90.3600}, {"name": "Far", "lat": 23.7900, "lng": 90.3600}],
+            "metro": [{"name": "Agargaon", "lat": 23.7780, "lng": 90.3799}]}
+    n = b.nearby(23.7790, 90.3600, pois)
+    assert n["park"]["name"] == "Near" and n["park"]["n"] == 1  # "Far" is 1.2 km away and n["park"]["m"] == 110
+    assert n["metro"]["name"] == "Agargaon" and n["metro"]["n"] == 0
+
+
+def test_metro_station_names():
+    import overture_fetch as o
+    row = lambda name, cat: {"names": {"primary": name}, "basic_category": cat, "confidence": 0.9,  # noqa: E731
+                             "bbox": {"xmin": 90.35, "xmax": 90.35, "ymin": 23.76, "ymax": 23.76}}
+    assert o.poi(row("Farmgate Metro Rail Station - ফার্মগেট মেট্রোরেল স্টেশন", "b2b_transportation_and_storage_service")) == \
+        {"kind": "metro", "name": "Farmgate Metro Rail Station", "lat": 23.76, "lng": 90.35}
+    assert o.poi(row("Cafe Metro", "restaurant")) is None
+    assert o.poi(row("Kamalapur Railway Station", "train_station"))["kind"] == "rail"
