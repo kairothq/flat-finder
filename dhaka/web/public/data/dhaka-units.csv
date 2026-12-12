@@ -1,0 +1,218 @@
+id,neighbourhood,thana,bedrooms,listings,rent_median_bdt,rent_min_bdt,rent_max_bdt
+dbadda-aftabnagar,Aftabnagar,Badda,1,10,11000,6000,13000
+dbadda-aftabnagar,Aftabnagar,Badda,2,49,16350,10000,25000
+dbadda-aftabnagar,Aftabnagar,Badda,3,213,25000,15000,45000
+dbadda-aftabnagar,Aftabnagar,Badda,4,45,33000,22000,75000
+dbadda-aftabnagar,Aftabnagar,Badda,5,2,34500,24000,45000
+dbadda-badda,Badda,Badda,1,28,8600,6000,14050
+dbadda-badda,Badda,Badda,2,144,14000,7500,25000
+dbadda-badda,Badda,Badda,3,139,20000,12500,70000
+dbadda-badda,Badda,Badda,4,1,20000,20000,20000
+dbadda-badda,Badda,Badda,5,2,67500,65000,70000
+dbadda-middle-badda,Middle Badda,Badda,1,10,9000,4500,15500
+dbadda-middle-badda,Middle Badda,Badda,2,76,15000,9000,25000
+dbadda-middle-badda,Middle Badda,Badda,3,58,24000,13000,45000
+dbadda-middle-badda,Middle Badda,Badda,4,2,37500,35000,40000
+dbadda-merul-badda,Merul Badda,Badda,1,7,7000,6500,12000
+dbadda-merul-badda,Merul Badda,Badda,2,22,13250,7500,20000
+dbadda-merul-badda,Merul Badda,Badda,3,6,30000,18000,35000
+dbadda-khilbarirtek,Khilbarirtek,Badda,2,14,12750,8000,22000
+dbadda-khilbarirtek,Khilbarirtek,Badda,3,20,21800,16000,33500
+dbadda-satarkul,Satarkul,Badda,1,2,7000,7000,7000
+dbadda-satarkul,Satarkul,Badda,2,13,11000,8000,16000
+dbadda-satarkul,Satarkul,Badda,3,16,17500,9500,22000
+dbadda-badda-dit-project,Badda DIT Project,Badda,1,13,11000,9000,16000
+dbadda-badda-dit-project,Badda DIT Project,Badda,2,93,17000,9000,25000
+dbadda-badda-dit-project,Badda DIT Project,Badda,3,9,25000,18000,35000
+dbadda-adarsha-nagar,Adarsha Nagar,Badda,2,15,14250,9000,20000
+dbadda-adarsha-nagar,Adarsha Nagar,Badda,3,6,15000,14000,27500
+dbadda-adarsha-nagar,Adarsha Nagar,Badda,4,1,33000,33000,33000
+dbadda-badda-rest-of-thana,Badda (rest of thana),Badda,1,13,9000,6000,14000
+dbadda-badda-rest-of-thana,Badda (rest of thana),Badda,2,29,12500,5000,18000
+dbadda-badda-rest-of-thana,Badda (rest of thana),Badda,3,21,19000,12500,35000
+ddhanmondi-west-dhanmondi,West Dhanmondi,Dhanmondi,1,9,14000,5500,25000
+ddhanmondi-west-dhanmondi,West Dhanmondi,Dhanmondi,2,96,17000,10000,40000
+ddhanmondi-west-dhanmondi,West Dhanmondi,Dhanmondi,3,107,33000,13000,85000
+ddhanmondi-west-dhanmondi,West Dhanmondi,Dhanmondi,4,15,38000,22500,130000
+ddhanmondi-jigatola,Jigatola,Dhanmondi,1,8,11750,9000,14000
+ddhanmondi-jigatola,Jigatola,Dhanmondi,2,67,17000,11000,30000
+ddhanmondi-jigatola,Jigatola,Dhanmondi,3,39,26750,13500,45000
+ddhanmondi-jigatola,Jigatola,Dhanmondi,4,3,45000,30000,45000
+ddhanmondi-shankar,Shankar,Dhanmondi,1,2,10000,9000,11000
+ddhanmondi-shankar,Shankar,Dhanmondi,2,22,18000,10000,30000
+ddhanmondi-shankar,Shankar,Dhanmondi,3,26,29000,21000,60000
+ddhanmondi-shankar,Shankar,Dhanmondi,4,2,35500,35000,36000
+ddhanmondi-shankar,Shankar,Dhanmondi,5,1,40000,40000,40000
+ddhanmondi-modhubazar,Modhubazar,Dhanmondi,2,1,26000,26000,26000
+ddhanmondi-modhubazar,Modhubazar,Dhanmondi,3,5,22000,21000,25000
+ddhanmondi-sobhanbag,Sobhanbag,Dhanmondi,2,18,22000,14500,35000
+ddhanmondi-sobhanbag,Sobhanbag,Dhanmondi,3,23,30000,22000,60000
+ddhanmondi-sobhanbag,Sobhanbag,Dhanmondi,4,6,67500,42000,140000
+ddhanmondi-elephant-road,Elephant Road,Dhanmondi,1,1,10000,10000,10000
+ddhanmondi-elephant-road,Elephant Road,Dhanmondi,2,21,23000,15000,30000
+ddhanmondi-elephant-road,Elephant Road,Dhanmondi,3,33,32000,18000,60000
+ddhanmondi-elephant-road,Elephant Road,Dhanmondi,4,2,50000,50000,50000
+ddhanmondi-vuter-goli,Vuter Goli,Dhanmondi,1,1,10000,10000,10000
+ddhanmondi-vuter-goli,Vuter Goli,Dhanmondi,2,32,22000,15000,130000
+ddhanmondi-vuter-goli,Vuter Goli,Dhanmondi,3,19,32000,24000,45000
+ddhanmondi-vuter-goli,Vuter Goli,Dhanmondi,4,3,40000,40000,70000
+ddhanmondi-dhanmondi-rest-of-thana,Dhanmondi (rest of thana),Dhanmondi,1,6,12000,7500,25000
+ddhanmondi-dhanmondi-rest-of-thana,Dhanmondi (rest of thana),Dhanmondi,2,40,20000,8500,50000
+ddhanmondi-dhanmondi-rest-of-thana,Dhanmondi (rest of thana),Dhanmondi,3,54,35000,22000,150000
+ddhanmondi-dhanmondi-rest-of-thana,Dhanmondi (rest of thana),Dhanmondi,4,12,75000,26000,200000
+ddhanmondi-dhanmondi-rest-of-thana,Dhanmondi (rest of thana),Dhanmondi,5,1,55000,55000,55000
+dkalabagan-kathalbagan,Kathalbagan,Kalabagan,1,1,13000,13000,13000
+dkalabagan-kathalbagan,Kathalbagan,Kalabagan,2,6,19250,14000,22000
+dkalabagan-kathalbagan,Kathalbagan,Kalabagan,3,3,30000,28000,35000
+dkalabagan-kathalbagan,Kathalbagan,Kalabagan,4,1,50000,50000,50000
+dkalabagan-hatirpul,Hatirpul,Kalabagan,2,6,16000,15000,28000
+dkalabagan-hatirpul,Hatirpul,Kalabagan,3,3,32500,28000,37000
+dkalabagan-panthopath,Panthopath,Kalabagan,1,1,12000,12000,12000
+dkalabagan-panthopath,Panthopath,Kalabagan,3,1,27000,27000,27000
+dkalabagan-lake-circus,Lake Circus,Kalabagan,2,7,23000,22000,30000
+dkalabagan-lake-circus,Lake Circus,Kalabagan,3,11,30000,18500,45000
+dkalabagan-kalabagan-rest-of-thana,Kalabagan (rest of thana),Kalabagan,1,2,6500,6500,6500
+dkalabagan-kalabagan-rest-of-thana,Kalabagan (rest of thana),Kalabagan,2,12,20000,8500,25000
+dkalabagan-kalabagan-rest-of-thana,Kalabagan (rest of thana),Kalabagan,3,8,30000,27000,35000
+dkalabagan-kalabagan-rest-of-thana,Kalabagan (rest of thana),Kalabagan,4,2,71500,43000,100000
+dmirpur-mirpur,Mirpur,Mirpur,1,42,10000,5000,20000
+dmirpur-mirpur,Mirpur,Mirpur,2,426,15000,8000,26000
+dmirpur-mirpur,Mirpur,Mirpur,3,240,22000,6000,44000
+dmirpur-mirpur,Mirpur,Mirpur,4,13,26000,15100,45000
+dmirpur-pallabi,Pallabi,Mirpur,2,8,15000,9000,24000
+dmirpur-pallabi,Pallabi,Mirpur,3,4,22500,12500,25000
+dmirpur-pallabi,Pallabi,Mirpur,4,1,25000,25000,25000
+dmirpur-east-shewrapara,East Shewrapara,Mirpur,1,5,10500,7000,12000
+dmirpur-east-shewrapara,East Shewrapara,Mirpur,2,46,14000,9500,23000
+dmirpur-east-shewrapara,East Shewrapara,Mirpur,3,45,24000,18000,35500
+dmirpur-kallyanpur,Kallyanpur,Mirpur,1,5,8000,5500,14000
+dmirpur-kallyanpur,Kallyanpur,Mirpur,2,16,14500,8500,21000
+dmirpur-kallyanpur,Kallyanpur,Mirpur,3,30,23000,15000,30000
+dmirpur-kallyanpur,Kallyanpur,Mirpur,4,1,28000,28000,28000
+dmirpur-west-kazipara,West Kazipara,Mirpur,1,8,11000,5500,18000
+dmirpur-west-kazipara,West Kazipara,Mirpur,2,28,15500,10000,22000
+dmirpur-west-kazipara,West Kazipara,Mirpur,3,33,24000,7500,33000
+dmirpur-mirpur-dohs,Mirpur DOHS,Mirpur,3,3,27500,25000,30000
+dmirpur-east-monipur,East Monipur,Mirpur,1,7,8000,3500,17000
+dmirpur-east-monipur,East Monipur,Mirpur,2,70,16000,9000,22000
+dmirpur-east-monipur,East Monipur,Mirpur,3,67,22000,14000,30000
+dmirpur-east-monipur,East Monipur,Mirpur,4,2,33500,30000,37000
+dmirpur-rupnagar,Rupnagar,Mirpur,1,12,8900,5000,19000
+dmirpur-rupnagar,Rupnagar,Mirpur,2,25,17000,11500,24000
+dmirpur-rupnagar,Rupnagar,Mirpur,3,4,17500,15000,21500
+dmirpur-rupnagar,Rupnagar,Mirpur,4,1,45000,45000,45000
+dmirpur-eastern-housing,Eastern Housing,Mirpur,1,4,12500,8000,14000
+dmirpur-eastern-housing,Eastern Housing,Mirpur,2,10,15000,13000,23000
+dmirpur-eastern-housing,Eastern Housing,Mirpur,3,8,18500,18000,27000
+dmirpur-paikpara,Paikpara,Mirpur,1,5,7500,5500,9500
+dmirpur-paikpara,Paikpara,Mirpur,2,35,14000,7500,18000
+dmirpur-paikpara,Paikpara,Mirpur,3,37,20000,12000,27200
+dmirpur-paikpara,Paikpara,Mirpur,4,2,25000,22000,28000
+dmirpur-north-pirerbag,North Pirerbag,Mirpur,1,3,7500,7500,10000
+dmirpur-north-pirerbag,North Pirerbag,Mirpur,2,29,14000,8500,20000
+dmirpur-north-pirerbag,North Pirerbag,Mirpur,3,71,22000,15000,44000
+dmirpur-north-pirerbag,North Pirerbag,Mirpur,4,1,25000,25000,25000
+dmirpur-senpara-parbata,Senpara Parbata,Mirpur,1,3,12000,9000,13500
+dmirpur-senpara-parbata,Senpara Parbata,Mirpur,2,17,16500,13000,25000
+dmirpur-senpara-parbata,Senpara Parbata,Mirpur,3,14,22000,18000,30000
+dmirpur-60-feet-road,60 Feet Road,Mirpur,2,3,14000,12000,15000
+dmirpur-60-feet-road,60 Feet Road,Mirpur,3,7,25000,20000,40000
+dmirpur-60-feet-road,60 Feet Road,Mirpur,4,6,40000,40000,40000
+dmirpur-mirpur-rest-of-thana,Mirpur (rest of thana),Mirpur,1,2,11000,9000,13000
+dmirpur-mirpur-rest-of-thana,Mirpur (rest of thana),Mirpur,2,8,13500,9000,16000
+dmirpur-mirpur-rest-of-thana,Mirpur (rest of thana),Mirpur,3,10,25000,19000,30000
+dmirpur-mirpur-rest-of-thana,Mirpur (rest of thana),Mirpur,4,2,40000,40000,40000
+dmohammadpur-bosila,Bosila,Mohammadpur,1,9,7000,6000,9000
+dmohammadpur-bosila,Bosila,Mohammadpur,2,57,10000,6000,17000
+dmohammadpur-bosila,Bosila,Mohammadpur,3,82,15000,9000,22000
+dmohammadpur-bosila,Bosila,Mohammadpur,4,8,20000,15000,25000
+dmohammadpur-bosila,Bosila,Mohammadpur,5,1,26000,26000,26000
+dmohammadpur-chanmia-housing,Chanmia Housing,Mohammadpur,1,4,11000,10000,12500
+dmohammadpur-chanmia-housing,Chanmia Housing,Mohammadpur,2,31,15000,8000,22550
+dmohammadpur-chanmia-housing,Chanmia Housing,Mohammadpur,3,18,19000,10000,40000
+dmohammadpur-shyamoli,Shyamoli,Mohammadpur,1,6,10000,6000,11500
+dmohammadpur-shyamoli,Shyamoli,Mohammadpur,2,27,15000,10000,22000
+dmohammadpur-shyamoli,Shyamoli,Mohammadpur,3,77,24000,15000,50000
+dmohammadpur-shyamoli,Shyamoli,Mohammadpur,4,3,30000,16000,35000
+dmohammadpur-shyamoli,Shyamoli,Mohammadpur,5,1,50000,50000,50000
+dmohammadpur-mohammadia-housing-ltd,Mohammadia Housing Ltd.,Mohammadpur,1,7,9000,5000,13500
+dmohammadpur-mohammadia-housing-ltd,Mohammadia Housing Ltd.,Mohammadpur,2,110,15000,8500,25000
+dmohammadpur-mohammadia-housing-ltd,Mohammadia Housing Ltd.,Mohammadpur,3,114,22000,10500,35000
+dmohammadpur-mohammadia-housing-ltd,Mohammadia Housing Ltd.,Mohammadpur,4,2,30000,30000,30000
+dmohammadpur-mohammadia-housing-society,Mohammadia Housing Society,Mohammadpur,1,1,7800,7800,7800
+dmohammadpur-mohammadia-housing-society,Mohammadia Housing Society,Mohammadpur,2,36,16500,6500,23000
+dmohammadpur-mohammadia-housing-society,Mohammadia Housing Society,Mohammadpur,3,23,25000,5000,40000
+dmohammadpur-mohammadia-housing-society,Mohammadia Housing Society,Mohammadpur,5,1,65000,65000,65000
+dmohammadpur-shekhertek,Shekhertek,Mohammadpur,1,12,11000,8500,17000
+dmohammadpur-shekhertek,Shekhertek,Mohammadpur,2,197,15500,8500,23000
+dmohammadpur-shekhertek,Shekhertek,Mohammadpur,3,86,21000,11000,40500
+dmohammadpur-shekhertek,Shekhertek,Mohammadpur,4,3,28500,25000,32000
+dmohammadpur-shekhertek,Shekhertek,Mohammadpur,5,1,60000,60000,60000
+dmohammadpur-shekhertek,Shekhertek,Mohammadpur,6,1,80000,80000,80000
+dmohammadpur-chandrima-model-town,Chandrima Model Town,Mohammadpur,1,2,6750,5000,8500
+dmohammadpur-chandrima-model-town,Chandrima Model Town,Mohammadpur,2,46,11500,8000,16000
+dmohammadpur-chandrima-model-town,Chandrima Model Town,Mohammadpur,3,262,14000,9500,47000
+dmohammadpur-chandrima-model-town,Chandrima Model Town,Mohammadpur,4,28,20000,13000,40000
+dmohammadpur-chand-uddan,Chand Uddan,Mohammadpur,1,1,7000,7000,7000
+dmohammadpur-chand-uddan,Chand Uddan,Mohammadpur,2,12,11500,8500,14000
+dmohammadpur-chand-uddan,Chand Uddan,Mohammadpur,3,7,15500,11000,22000
+dmohammadpur-katasur,Katasur,Mohammadpur,1,4,8250,5000,13000
+dmohammadpur-katasur,Katasur,Mohammadpur,2,33,15000,11500,19000
+dmohammadpur-katasur,Katasur,Mohammadpur,3,18,22500,15000,32000
+dmohammadpur-katasur,Katasur,Mohammadpur,4,2,30000,30000,30000
+dmohammadpur-katasur,Katasur,Mohammadpur,5,1,70000,70000,70000
+dmohammadpur-geneva-camp,Geneva Camp,Mohammadpur,1,2,13250,11500,15000
+dmohammadpur-geneva-camp,Geneva Camp,Mohammadpur,2,4,15501,11500,25500
+dmohammadpur-geneva-camp,Geneva Camp,Mohammadpur,3,13,32000,19000,250000
+dmohammadpur-rayer-bazar,Rayer Bazar,Mohammadpur,1,1,7500,7500,7500
+dmohammadpur-rayer-bazar,Rayer Bazar,Mohammadpur,2,4,16500,13500,18400
+dmohammadpur-rayer-bazar,Rayer Bazar,Mohammadpur,3,18,22000,17000,32000
+dmohammadpur-nabinagar-housing,Nabinagar Housing,Mohammadpur,2,13,12000,9000,13000
+dmohammadpur-nabinagar-housing,Nabinagar Housing,Mohammadpur,3,11,15000,11500,19000
+dmohammadpur-dhaka-uddyan,Dhaka Uddyan,Mohammadpur,1,10,8250,5900,10000
+dmohammadpur-dhaka-uddyan,Dhaka Uddyan,Mohammadpur,2,59,11750,7000,15000
+dmohammadpur-dhaka-uddyan,Dhaka Uddyan,Mohammadpur,3,56,15000,12000,22000
+dmohammadpur-dhaka-uddyan,Dhaka Uddyan,Mohammadpur,4,2,20000,20000,20000
+dmohammadpur-tikkapara,Tikkapara,Mohammadpur,1,12,9000,7000,12500
+dmohammadpur-tikkapara,Tikkapara,Mohammadpur,2,73,16000,9000,25000
+dmohammadpur-tikkapara,Tikkapara,Mohammadpur,3,14,24500,15000,30000
+dmohammadpur-lalmatia,Lalmatia,Mohammadpur,2,23,20000,13000,52000
+dmohammadpur-lalmatia,Lalmatia,Mohammadpur,3,22,40000,15000,70000
+dmohammadpur-zafarabad,Zafarabad,Mohammadpur,2,14,17000,12000,24000
+dmohammadpur-zafarabad,Zafarabad,Mohammadpur,3,1,27000,27000,27000
+dmohammadpur-japan-garden-city,Japan Garden City,Mohammadpur,1,2,13500,13000,14000
+dmohammadpur-japan-garden-city,Japan Garden City,Mohammadpur,2,14,17250,12000,23000
+dmohammadpur-japan-garden-city,Japan Garden City,Mohammadpur,3,8,26500,18000,50000
+dmohammadpur-dhaka-housing,Dhaka Housing,Mohammadpur,1,1,11500,11500,11500
+dmohammadpur-dhaka-housing,Dhaka Housing,Mohammadpur,2,6,14500,11000,22000
+dmohammadpur-dhaka-housing,Dhaka Housing,Mohammadpur,3,12,20000,18000,27500
+dmohammadpur-sat-masjid-housing,Sat Masjid Housing,Mohammadpur,2,2,11750,11000,12500
+dmohammadpur-sat-masjid-housing,Sat Masjid Housing,Mohammadpur,3,2,17500,11000,24000
+dmohammadpur-town-hall,Town Hall,Mohammadpur,1,8,11000,5500,14500
+dmohammadpur-town-hall,Town Hall,Mohammadpur,2,144,17000,8500,26000
+dmohammadpur-town-hall,Town Hall,Mohammadpur,3,38,28000,14000,60000
+dmohammadpur-town-hall,Town Hall,Mohammadpur,4,1,50000,50000,50000
+dmohammadpur-town-hall,Town Hall,Mohammadpur,5,2,39500,24000,55000
+dmohammadpur-town-hall,Town Hall,Mohammadpur,6,1,60000,60000,60000
+dmohammadpur-kaderabad-housing-society,Kaderabad Housing Society,Mohammadpur,1,12,10000,7000,12000
+dmohammadpur-kaderabad-housing-society,Kaderabad Housing Society,Mohammadpur,2,49,16000,11000,22000
+dmohammadpur-kaderabad-housing-society,Kaderabad Housing Society,Mohammadpur,3,32,22000,13000,32000
+dmohammadpur-noboudoy-housing,Noboudoy Housing,Mohammadpur,1,3,7200,6500,8000
+dmohammadpur-noboudoy-housing,Noboudoy Housing,Mohammadpur,2,50,14000,8500,20000
+dmohammadpur-noboudoy-housing,Noboudoy Housing,Mohammadpur,3,49,19500,15000,25000
+dmohammadpur-noboudoy-housing,Noboudoy Housing,Mohammadpur,4,2,21500,18000,25000
+dmohammadpur-40-feet,40 Feet,Mohammadpur,1,2,8000,8000,8000
+dmohammadpur-40-feet,40 Feet,Mohammadpur,2,4,12500,10000,14500
+dmohammadpur-40-feet,40 Feet,Mohammadpur,3,8,14000,13000,18000
+dmohammadpur-future-town-housing,Future Town Housing,Mohammadpur,2,1,13000,13000,13000
+dmohammadpur-future-town-housing,Future Town Housing,Mohammadpur,3,14,14000,13500,19000
+dmohammadpur-future-town-housing,Future Town Housing,Mohammadpur,4,1,20000,20000,20000
+dmohammadpur-mohammadpur-rest-of-thana,Mohammadpur (rest of thana),Mohammadpur,1,15,9500,7500,20000
+dmohammadpur-mohammadpur-rest-of-thana,Mohammadpur (rest of thana),Mohammadpur,2,151,16000,6500,50000
+dmohammadpur-mohammadpur-rest-of-thana,Mohammadpur (rest of thana),Mohammadpur,3,98,25000,9000,50000
+dmohammadpur-mohammadpur-rest-of-thana,Mohammadpur (rest of thana),Mohammadpur,4,10,34000,18000,60000
+dshahbag-shahbag-rest-of-thana,Shahbag (rest of thana),Shahbag,3,2,28500,27000,30000
+dshahjahanpur-malibagh,Malibagh,Shahjahanpur,1,2,12750,12500,13000
+dshahjahanpur-malibagh,Malibagh,Shahjahanpur,2,12,16000,15000,17000
+dshahjahanpur-malibagh,Malibagh,Shahjahanpur,3,7,26750,26000,35000
+dshahjahanpur-malibagh,Malibagh,Shahjahanpur,4,1,24000,24000,24000
