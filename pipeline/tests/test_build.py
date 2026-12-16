@@ -65,3 +65,11 @@ def test_match_verified_needs_whole_name_and_sector():
     assert build_city.match_verified({"match": ["M3M Heights"], "sector": "65"}, ps)["mb_id"] == 2
     assert build_city.match_verified({"match": ["M3M St Andrews"], "sector": "65"}, ps)["mb_id"] == 4
     assert build_city.match_verified({"match": ["M3M Heights"], "sector": "65"}, ps, taken={2}) is None
+
+
+def test_chunk_splits_under_limit_and_keeps_order():
+    items = list(range(100))
+    runs = build_city.chunk(items, lambda x: "x" * 10, limit=50)
+    assert [x for r in runs for x in r] == items
+    assert all(len(r) * 13 <= 50 for r in runs)
+    assert build_city.chunk([], lambda x: x) == [[]]

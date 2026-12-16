@@ -35,7 +35,7 @@ Explain the verdicts: **match** (every bedroom read and passes), **likely** (roo
    python3 mb_crawl.py list <city>       # list pages, a few minutes
    python3 mb_crawl.py projects <city>   # every project page, ~1 hour for 3,000 projects
    python3 osm_fetch.py <city>           # OSM outlines; retries Overpass mirrors
-   python3 build_city.py <city>          # writes web/public/data/<city>.json, -shapes.geojson, cities.json
+   python3 build_city.py <city>          # writes web/public/data/<city>.json, -shapes.geojson, cities.json (files over 20 MB as .part1, .part2...)
    ```
 3. Check the printed counts: `not_located` should be small, and `other` kinds should be under 1%. Open `cd web && npm run dev` then `http://localhost:5173/?city=<city>` and confirm societies sit on the right neighbourhoods.
 4. Run tests: `cd pipeline && uv run --with pytest pytest` and `cd web && npx vitest run --root .. cli web/src`.

@@ -2,16 +2,26 @@
 // Runs as a Cloudflare Pages Function at /mcp and reads the same static data the website uses.
 import { DEFAULT_CRITERIA, NEAR, feetLabel, formatINR, hasAmenity, matchSociety, priceFor, unitSize } from '../src/filters.js';
 import { searchSocieties } from '../src/search.js';
+import { loadCityFile } from '../src/data.js';
 
 const PROTOCOL = '2025-06-18';
 const SITE = 'https://flat-finder.pages.dev';
 const cache = new Map();
 
+async function getData(env, origin, path) {
+  const res = await env.ASSETS.fetch(new Request(`${origin}/data/${path}`));
+  if (!res.ok) throw new Error(`${path}: ${res.status}`);
+  return res.json();
+}
+
 async function city(env, origin, id) {
   if (!cache.has(id)) {
-    const res = await env.ASSETS.fetch(new Request(`${origin}/data/${id}.json`));
-    if (!res.ok) throw new Error(`Unknown city "${id}"`);
-    cache.set(id, await res.json());
+    const index = await getData(env, origin, 'cities.json').catch(() => ({}));
+    if (!index[id]) throw new Error(`Unknown city "${id}"`);
+    const data = await loadCityFile((p) => getData(env, origin, p), id, 'main', index[id].parts);
+    data.parts = index[id].parts;
+    for (const s of data.societies) s.link = `${SITE}/?city=${id}&open=${s.id}`;
+    cache.set(id, data);
   }
   return cache.get(id);
 }
@@ -19,9 +29,9 @@ async function city(env, origin, id) {
 const KINDS = ['apartment', 'builder floor', 'villa', 'plot', 'commercial', 'other'];
 const PLACES = ['park', 'metro', 'rail', 'school', 'hospital', 'shopping'];
 const FILTERS = {
-  city: { type: 'string', description: 'City id, e.g. "gurgaon"', default: 'gurgaon' },
+  city: { type: 'string', description: 'City id: "gurgaon" (Gurugram) or "bangalore" (Bengaluru)', default: 'gurgaon' },
   mode: { type: 'string', enum: ['buy', 'rent'], default: 'buy', description: 'Which price the budget and price sorting use' },
-  localities: { type: 'array', items: { type: 'string' }, description: 'Sectors or localities, e.g. ["Sector 56", "Golf Course Road"] or ["56", "57"]. Matches the locality exactly, or as its start ("Sohna" also matches "Sohna Road"). Use list_localities to see names.' },
+  localities: { type: 'array', items: { type: 'string' }, description: 'Sectors or localities, e.g. ["Sector 56", "Golf Course Road"] or ["56", "57"] in Gurugram, ["Whitefield", "Sarjapur Road"] in Bengaluru. Matches the locality exactly, or as its start ("Sohna" also matches "Sohna Road"). Use list_localities to see names.' },
   name_contains: { type: 'string', description: 'Words that must appear in the society name, developer or locality, e.g. "DLF" or "Ireo"' },
   within_km_of: { type: 'object', properties: { lat: { type: 'number' }, lng: { type: 'number' }, km: { type: 'number' } }, required: ['lat', 'lng', 'km'], description: 'Only societies within km of a point, e.g. an office. Results then show distance_km.' },
   bhk: { type: 'array', items: { type: 'integer' }, description: 'BHK types, e.g. [3,4]' },
@@ -160,7 +170,7 @@ function summary(s, st, crit, d, allAmenities) {
     nearby: nearbyOut(s),
     amenities: allAmenities ? s.amenities : KEY_AMENITIES.filter((k) => hasAmenity(s, k)),
     towers: s.towers, units: s.units, acres: s.acres,
-    link: `${SITE}/?open=${s.id}`,
+    link: s.link,
   };
 }
 
@@ -197,8 +207,8 @@ function groupKeys(s, by, crit) {
 let detailsCache = null;
 async function details(env, origin, id, sid) {
   if (!detailsCache || detailsCache.id !== id) {
-    const res = await env.ASSETS.fetch(new Request(`${origin}/data/${id}-details.json`));
-    detailsCache = { id, data: res.ok ? await res.json() : {} };
+    const parts = (await city(env, origin, id)).parts;
+    detailsCache = { id, data: await loadCityFile((p) => getData(env, origin, p), id, 'details', parts).catch(() => ({})) };
   }
   return detailsCache.data[sid] || null;
 }
@@ -217,7 +227,7 @@ function detail(s, extra) {
     ratings_by_category: extra?.ratings || null,
     reviews: (extra?.reviews || []).slice(0, 8).map((r) => ({ title: r.title, text: r.text, date: r.date, by: r.by })),
     description: extra?.description || null,
-    nearby: s.nearby, amenities: s.amenities, brochure: s.brochure_url, magicbricks: s.url, google_maps: s.gmaps, flat_finder: `${SITE}/?open=${s.id}`,
+    nearby: s.nearby, amenities: s.amenities, brochure: s.brochure_url, magicbricks: s.url, google_maps: s.gmaps, flat_finder: s.link,
   };
 }
 

@@ -69,7 +69,7 @@ cd ../web && npm install && npm run dev
 
 Tests: `cd pipeline && uv run --with pytest pytest` and `cd web && npx vitest run --root .. cli web/src`.
 
-Cities live in `data/cities.json`. Gurugram is built; Bengaluru and Mumbai are configured and need the pipeline run (see the skill, Job 2).
+Cities live in `data/cities.json`. Gurugram and Bengaluru are built; Mumbai is configured and needs the pipeline run (see the skill, Job 2).
 
 Press `/` to search for a society. The Streets button switches to a street map with road and sector names.
 

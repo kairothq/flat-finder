@@ -3,6 +3,7 @@
 import { readFile, realpath } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { DEFAULT_CRITERIA, feetLabel, formatINR, matchSociety, priceFor } from '../web/src/filters.js';
+import { loadCityFile } from '../web/src/data.js';
 
 const SITE = 'https://flat-finder.pages.dev';
 
@@ -10,7 +11,7 @@ const HELP = `flatfinder: find housing societies that fit
 
   npx github:kairothq/flat-finder [options]
 
-  --city <id>            gurgaon (default), more as they are added
+  --city <id>            gurgaon (default) or bangalore
   --bhk 3,4              BHK types
   --min-bedroom 11'3x12'3   every bedroom must clear both sides (also 11.25x12.25)
   --min-sqft 1620        minimum unit size (super area where known)
@@ -83,7 +84,8 @@ const money = (p, mode) => (p ? `${p.estimated ? '~' : ''}${formatINR(p.value)}$
 async function main() {
   const o = parseArgs(process.argv.slice(2));
   if (o.help) return console.log(HELP);
-  const city = o.data ? JSON.parse(await readFile(o.data, 'utf8')) : await (await fetch(`${SITE}/data/${o.city}.json`)).json();
+  const getData = async (path) => { const r = await fetch(`${SITE}/data/${path}`); if (!r.ok) throw new Error(`${path}: ${r.status}`); return r.json(); };
+  const city = o.data ? JSON.parse(await readFile(o.data, 'utf8')) : await loadCityFile(getData, o.city, 'main', (await getData('cities.json'))[o.city]?.parts);
   const rows = search(city, o);
   if (o.json) return console.log(JSON.stringify(rows.slice(0, o.limit).map(({ s, v }) => ({ verdict: v, ...s })), null, 2));
   console.log(`${rows.length} societies in ${city.city.name}${o.likely ? ' (including likely)' : ''}\n`);

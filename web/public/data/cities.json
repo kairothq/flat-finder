@@ -1,1 +1,1 @@
-{"gurgaon": {"name": "Gurugram"}}
+{"bangalore": {"name": "Bengaluru", "parts": {"main": 4, "details": 3, "shapes": 2}}, "gurgaon": {"name": "Gurugram"}}

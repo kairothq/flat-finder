@@ -21,10 +21,38 @@ import verified
 ROOT = pathlib.Path(__file__).parent
 OUT = ROOT / "out"
 WEB = ROOT.parent / "web" / "public" / "data"
-GENERIC = {"the", "of", "at", "in", "sector", "gurgaon", "gurugram", "residency", "residences", "homes",
+GENERIC = {"the", "of", "at", "in", "sector", "gurgaon", "gurugram", "bangalore", "bengaluru", "mumbai", "residency", "residences", "homes",
            "apartments", "apartment", "towers", "tower", "heights", "city", "phase", "park", "estate",
            "floors", "society", "cghs", "group", "housing", "and", "by", "new", "greens", "green", "plaza"}
 TOWER_H = 55.0  # visual default height (m) for generated apartment towers; shapes are not data
+
+
+PART_BYTES = 20_000_000  # Cloudflare Pages serves at most 25 MiB per file
+
+
+def chunk(items, payload, limit=PART_BYTES):
+    """Split items into runs whose JSON stays under limit bytes."""
+    runs, run, size = [], [], 0
+    for it in items:
+        n = len(json.dumps(payload(it), separators=(",", ":"))) + 1
+        if run and size + n > limit:
+            runs.append(run)
+            run, size = [], 0
+        run.append(it)
+        size += n
+    return runs + [run] if run or not runs else runs
+
+
+def write_parts(base, ext, docs):
+    """One file <base><ext>, or <base>.part1<ext>, .part2... when it would pass the size limit. Returns the part count."""
+    for old in [WEB / f"{base}{ext}", *WEB.glob(f"{base}.part*{ext}")]:
+        old.unlink(missing_ok=True)
+    if len(docs) == 1:
+        (WEB / f"{base}{ext}").write_text(json.dumps(docs[0], separators=(",", ":")))
+    else:
+        for i, d in enumerate(docs, 1):
+            (WEB / f"{base}.part{i}{ext}").write_text(json.dumps(d, separators=(",", ":")))
+    return len(docs)
 
 
 def tokens(name):
@@ -115,15 +143,17 @@ def match_area(project, area_grid):
 
 def dedupe(projects):
     """Merge listings with the same name tokens less than 400 m apart (phases, duplicates)."""
-    kept = []
+    kept, by_tokens = [], {}
     for p in projects:
-        for q in kept:
-            if tokens(p["name"]) == tokens(q["name"]) and tokens(p["name"]) and \
-                    geo.dist_m((p["lng"], p["lat"]), (q["lng"], q["lat"])) < 400:
+        key = frozenset(tokens(p["name"]))
+        same = by_tokens.setdefault(key, []) if key else []
+        for q in same:
+            if geo.dist_m((p["lng"], p["lat"]), (q["lng"], q["lat"])) < 400:
                 q.setdefault("merged", []).append(p["url"])
                 break
         else:
             kept.append(p)
+            same.append(p)
     return kept
 
 
@@ -155,11 +185,11 @@ def match_verified(v, projects, taken=()):
     return best
 
 
-def events_for(s):
+def events_for(s, city_name="Gurgaon"):
     ev = []
     sid = s["id"]
     src = s.get("url")
-    ev.append({"sid": sid, "step": "Located on map", "finding": f"{s['locality'] or 'Gurgaon'} · {s['lat']:.4f}, {s['lng']:.4f}", "url": src})
+    ev.append({"sid": sid, "step": "Located on map", "finding": f"{s['locality'] or city_name} · {s['lat']:.4f}, {s['lng']:.4f}", "url": src})
     bits = [f"{int(s['towers'])} towers" if s.get("towers") else None, f"{int(s['units']):,} units" if s.get("units") else None,
             f"{s['acres']} acres" if s.get("acres") else None]
     if any(bits):
@@ -226,7 +256,9 @@ def main(city="gurgaon"):
     cfg = json.loads((ROOT.parent / "data" / "cities.json").read_text())[city]
     out = OUT / city
     raw = json.loads((out / "mb_projects.json").read_text())
-    located = [p for p in raw if p.get("lat") and p.get("lng") and 28.2 < p["lat"] < 28.7 and 76.7 < p["lng"] < 77.3]
+    south, west, north, east = cfg["bbox"]
+    m = 0.15  # degrees of slack: portal "city" listings spill a little past the map box
+    located = [p for p in raw if p.get("lat") and p.get("lng") and south - m < p["lat"] < north + m and west - m < p["lng"] < east + m]
     not_located = len(raw) - len(located)
     projects = dedupe(located)
     areas = json.loads((out / "osm_areas.geojson").read_text())["features"]
@@ -362,6 +394,11 @@ def main(city="gurgaon"):
 
     # smallest-bedroom lower bounds from unit size, for units whose plans are unread
     room_model = rooms_model.fit(ver)
+    if not room_model:  # a new city has few hand-checked plans yet: borrow every city's verified rows
+        pooled = [v for f in sorted(vdir.glob("*.json")) if re.fullmatch(r"[a-z]+", f.stem) for v in verified.load_verified(f)]
+        room_model = rooms_model.fit(pooled)
+        if room_model:
+            room_model["pooled"] = True
     for s in societies:
         for u in s["unit_types"]:
             if not u.get("bedrooms"):
@@ -432,7 +469,7 @@ def main(city="gurgaon"):
         f, shape = shapes_for(s, area, bld_grid, i)
         s["shape"] = shape
         shapes.extend(f)
-        events.extend(events_for(s))
+        events.extend(events_for(s, cfg["name"]))
 
     WEB.mkdir(parents=True, exist_ok=True)
     doc = {"city": {"id": city, "name": cfg["name"], "center": cfg["center"], "zoom": cfg["zoom"]},
@@ -442,13 +479,18 @@ def main(city="gurgaon"):
                        "ai_read": sum(1 for s in societies if s.get("ai_read")),
                        "for_sale": sum(s["sale_count"] or 0 for s in societies), "for_rent": sum(s["rent_count"] or 0 for s in societies),
                        "verified": sum(s["verified"] for s in societies)},
-            "sources": ["Magicbricks project pages", "OpenStreetMap contributors", "HRERA Gurugram", "Builder brochures (verified rows)"],
+            "sources": ["Magicbricks project pages", "OpenStreetMap contributors", cfg.get("rera", "State RERA"), "Builder brochures (verified rows)"],
             "societies": societies, "events": events}
     details = {}
     for s in societies:  # heavy per-society text, loaded only when a card opens
         details[s["id"]] = {k: s.pop(k) for k in ("reviews", "description", "trend", "ratings", "images")}
-    (WEB / f"{city}.json").write_text(json.dumps(doc, separators=(",", ":")))
-    (WEB / f"{city}-details.json").write_text(json.dumps(details, separators=(",", ":")))
+    parts = {}
+    head = {k: v for k, v in doc.items() if k not in ("societies", "events")}
+    items = [("societies", s) for s in societies] + [("events", e) for e in events]
+    parts["main"] = write_parts(city, ".json", [
+        {**(head if i == 0 else {}), "societies": [v for k, v in c if k == "societies"], "events": [v for k, v in c if k == "events"]}
+        for i, c in enumerate(chunk(items, lambda kv: kv[1]))])
+    parts["details"] = write_parts(f"{city}-details", ".json", [dict(c) for c in chunk(list(details.items()), lambda kv: kv)])
     for s in societies:
         s.update(details[s["id"]])
     write_csv(WEB / f"{city}-societies.csv", WEB / f"{city}-units.csv", societies)
@@ -456,11 +498,19 @@ def main(city="gurgaon"):
         f["geometry"]["coordinates"] = [[[round(x, 5), round(y, 5)] for x, y in r] for r in f["geometry"]["coordinates"]]
         if "h" in f["properties"]:
             f["properties"]["h"] = round(f["properties"]["h"])
-    (WEB / f"{city}-shapes.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": shapes}, separators=(",", ":")))
+    parts["shapes"] = write_parts(f"{city}-shapes", ".geojson", [{"type": "FeatureCollection", "features": c} for c in chunk(shapes, lambda f: f)])
     from collections import Counter
-    built = sorted(p.stem for p in WEB.glob("*.json") if p.stem != "cities")
     all_cfg = json.loads((ROOT.parent / "data" / "cities.json").read_text())
-    (WEB / "cities.json").write_text(json.dumps({c: {"name": all_cfg[c]["name"]} for c in built if c in all_cfg}))
+    index_path = WEB / "cities.json"
+    old = json.loads(index_path.read_text()) if index_path.exists() else {}
+    built = {p.name.split(".")[0] for p in WEB.glob("*.json")} & set(all_cfg)
+    index = {}
+    for c in sorted(built):
+        index[c] = {"name": all_cfg[c]["name"]}
+        p = parts if c == city else old.get(c, {}).get("parts")
+        if p and any(n > 1 for n in p.values()):
+            index[c]["parts"] = p
+    index_path.write_text(json.dumps(index))
     print(doc["counts"], Counter(s["shape"] for s in societies), Counter(s["kind"] for s in societies), "features", len(shapes))
 
 

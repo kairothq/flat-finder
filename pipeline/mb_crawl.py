@@ -10,6 +10,7 @@ import json
 import pathlib
 import sys
 import time
+import urllib.parse
 import urllib.request
 
 import mb_parse
@@ -33,7 +34,8 @@ def fetch(url):
         return gzip.decompress(f.read_bytes()).decode("utf-8", "ignore")
     for attempt in range(3):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            # some project URLs carry non-ASCII letters (e.g. "nishita’s"): percent-encode them for the request
+            req = urllib.request.Request(urllib.parse.quote(url, safe=":/?=&%#"), headers={"User-Agent": UA})
             html = urllib.request.urlopen(req, timeout=40).read().decode("utf-8", "ignore")
             f.write_bytes(gzip.compress(html.encode("utf-8"), 9))
             time.sleep(DELAY)
